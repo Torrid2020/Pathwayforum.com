@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-04T09:09:59.611Z",
+  "generatedAt": "2026-12-04T17:59:13.983Z",
   "targetRegions": [
     "Africa",
     "South America",
     "Asia"
   ],
-  "jobCount": 46,
+  "jobCount": 47,
   "sources": {
     "Jobicy anywhere": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=anywhere",
-    "Jobicy anywhere intern": "ok",
-    "Jobicy anywhere junior": "ok",
-    "Jobicy anywhere graduate": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=anywhere&tag=graduate",
-    "Jobicy apac": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=apac",
-    "Jobicy apac intern": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=apac&tag=intern",
+    "Jobicy anywhere intern": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=anywhere&tag=intern",
+    "Jobicy anywhere junior": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=anywhere&tag=junior",
+    "Jobicy anywhere graduate": "ok",
+    "Jobicy apac": "ok",
+    "Jobicy apac intern": "ok",
     "Jobicy apac junior": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=apac&tag=junior",
     "Jobicy apac graduate": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=apac&tag=graduate",
-    "Jobicy latam": "ok",
-    "Jobicy latam intern": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=latam&tag=intern",
-    "Jobicy latam junior": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=latam&tag=junior",
+    "Jobicy latam": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=latam",
+    "Jobicy latam intern": "ok",
+    "Jobicy latam junior": "ok",
     "Jobicy latam graduate": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=latam&tag=graduate",
-    "Jobicy emea": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=emea",
-    "Jobicy emea intern": "ok",
+    "Jobicy emea": "ok",
+    "Jobicy emea intern": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=emea&tag=intern",
     "Jobicy emea junior": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=emea&tag=junior",
-    "Jobicy emea graduate": "ok",
+    "Jobicy emea graduate": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=emea&tag=graduate",
     "Himalayas 1": "ok",
     "Himalayas 2": "ok",
     "Himalayas 3": "ok",
@@ -111,7 +111,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/1d6448625a26a1fb97ce6a960dba3c52.json",
       "pagePath": "jobs/remote/machine-learning-engineer-numrah/"
     },
@@ -193,7 +193,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/00669395084b0d920b5bcc353506a2ef.json",
       "pagePath": "jobs/remote/p-cpt-0025-real-estate-va-for-pooling-purposes-20four7va/"
     },
@@ -275,7 +275,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/818bf6ce449a6bc5d775283498f1cc17.json",
       "pagePath": "jobs/remote/p-cpt-0024-podcast-va-for-pooling-purposes-20four7va/"
     },
@@ -357,7 +357,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/2247125a53bbb596f9ad7d6a52a9420f.json",
       "pagePath": "jobs/remote/join-yiyi-today-teach-english-online-with-yiyionline-yiyienglish/"
     },
@@ -439,7 +439,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/e03c5529b2c650f4da7988b89b32980f.json",
       "pagePath": "jobs/remote/teach-english-online-join-yiyi-today-yiyienglish/"
     },
@@ -525,7 +525,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/2d7fc5552f280331a78e4276875968e5.json",
       "pagePath": "jobs/remote/sales-development-associate-clera-2d7fc555/"
     },
@@ -606,7 +606,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/268d1f5b9974ccb6fcffaef744d99cf2.json",
       "pagePath": "jobs/remote/entrepreneur-in-residence-intern-ops-focus-finmid/"
     },
@@ -687,7 +687,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/0b2ea5bfbed3f9241f6adc4e3df826eb.json",
       "pagePath": "jobs/remote/selfies-japan-telus-international-ai-inc/"
     },
@@ -768,7 +768,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/29806577d01f496fc7d2a7155b97b343.json",
       "pagePath": "jobs/remote/selfies-jordan-telus-international-ai-inc/"
     },
@@ -849,7 +849,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/f61725663dd75f8cf7aef2108b6da05a.json",
       "pagePath": "jobs/remote/selfies-georgia-telus-international-ai-inc/"
     },
@@ -930,7 +930,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/317f3ef758eb9b5c0d82c5f372133160.json",
       "pagePath": "jobs/remote/selfies-cyprus-telus-international-ai-inc/"
     },
@@ -1011,7 +1011,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/0355e72f22628797902e9ed1ad9dc0dd.json",
       "pagePath": "jobs/remote/selfies-bahrain-telus-international-ai-inc/"
     },
@@ -1092,7 +1092,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/826073e57629cf195147a344ba502437.json",
       "pagePath": "jobs/remote/selfies-azerbaijan-telus-international-ai-inc/"
     },
@@ -1173,7 +1173,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/26fe5a8cf9ae59e545254d9db6a41072.json",
       "pagePath": "jobs/remote/selfies-armenia-telus-international-ai-inc/"
     },
@@ -1254,7 +1254,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/f204c40df3ec6a94c0e12c489aab2aed.json",
       "pagePath": "jobs/remote/selfies-uruguay-telus-international-ai-inc/"
     },
@@ -1335,7 +1335,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/00f7e82138b63773b0330507448dc64f.json",
       "pagePath": "jobs/remote/selfies-suriname-telus-international-ai-inc/"
     },
@@ -1416,7 +1416,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/4f91147f39f5ed630bc1d6a4fa94874c.json",
       "pagePath": "jobs/remote/selfies-paraguay-telus-international-ai-inc/"
     },
@@ -1497,7 +1497,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/6e72acfbc16855a8258fa9fc9bd9ac80.json",
       "pagePath": "jobs/remote/selfies-ecuador-telus-international-ai-inc/"
     },
@@ -1578,7 +1578,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/7e06bb8152cf18b1130fa4aeb4a183f5.json",
       "pagePath": "jobs/remote/selfies-colombia-telus-international-ai-inc/"
     },
@@ -1659,7 +1659,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/718439e89fb1b51f431cc6337ac6f6e6.json",
       "pagePath": "jobs/remote/selfies-chile-telus-international-ai-inc/"
     },
@@ -1740,7 +1740,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/5eaad8a44e0459b8b530e360f016be7f.json",
       "pagePath": "jobs/remote/selfies-bolivia-telus-international-ai-inc/"
     },
@@ -1821,7 +1821,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/3b82c3b79c9b7b76ce96608c0577fc40.json",
       "pagePath": "jobs/remote/cpt-11837-executive-operations-virtual-assistant-20four7va/"
     },
@@ -1902,7 +1902,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/4b105b994b9ca68da6aa75c60ac1547e.json",
       "pagePath": "jobs/remote/cpt-11767-photoshop-graphic-design-photo-production-virtual-assistant-20four7va/"
     },
@@ -1988,7 +1988,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/e923aa046dd8a28ed3ff055b80733307.json",
       "pagePath": "jobs/remote/procurement-clerk-micro1/"
     },
@@ -2074,7 +2074,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/3bb76de9f3f8b3eb96885cc39da1d16b.json",
       "pagePath": "jobs/remote/electronics-sales-associate-micro1/"
     },
@@ -2160,7 +2160,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/66e37c822de69853d22617ffb8b0471c.json",
       "pagePath": "jobs/remote/grocery-store-associate-micro1/"
     },
@@ -2241,7 +2241,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/c4c830c68de641d83f7ac9fb7c7def72.json",
       "pagePath": "jobs/remote/p-cpt-0021-amazon-delivery-service-partner-dsp-for-pooling-purposes-20four7va/"
     },
@@ -2322,9 +2322,89 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/0861e05f5056782d5f2069b1cc7ea166.json",
       "pagePath": "jobs/remote/cpt-11092-bookkeeping-administrative-support-virtual-assistant-20four7va/"
+    },
+    {
+      "id": "himalayas:summa-linguae-technologies:https://himalayas.app/companies/summa-linguae-technologies/jobs/native-speakers-for-a-multilingual-voice-recording-transcription-project",
+      "source": "Himalayas",
+      "sourceId": "https://himalayas.app/companies/summa-linguae-technologies/jobs/native-speakers-for-a-multilingual-voice-recording-transcription-project",
+      "title": "NATIVE SPEAKERS FOR A MULTILINGUAL VOICE RECORDING & TRANSCRIPTION PROJECT",
+      "company": "Summa Linguae Technologies",
+      "logo": "https://cdn-images.himalayas.app/i72b4kadbfo9pldi08z2d6wpadnv",
+      "summary": "Greetings from DATAMUNDI! WE'RE INVITING NATIVE SPEAKERS FOR A LARGE-SCALE MULTILINGUAL VOICE RECORDING & TRANSCRIPTION PROJECT!",
+      "employmentType": "Contract",
+      "level": "Entry-level",
+      "salary": null,
+      "eligibility": {
+        "label": "Worldwide",
+        "regions": [
+          "africa",
+          "southAmerica",
+          "asia"
+        ],
+        "countries": [],
+        "confidence": "verified"
+      },
+      "timezoneRestrictions": [
+        -11,
+        -10,
+        -9.5,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3.5,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        3.5,
+        4,
+        4.5,
+        5,
+        5.5,
+        5.75,
+        6,
+        6.5,
+        7,
+        8,
+        8.75,
+        9,
+        9.5,
+        10,
+        10.5,
+        11,
+        12,
+        12.75,
+        13,
+        14
+      ],
+      "publishedAt": "2026-12-04T17:01:36.000Z",
+      "expiresAt": "2027-02-02T17:01:34.000Z",
+      "applicationUrl": "https://himalayas.app/companies/summa-linguae-technologies/jobs/native-speakers-for-a-multilingual-voice-recording-transcription-project?utm_source=api",
+      "sourceUrl": "https://himalayas.app/companies/summa-linguae-technologies/jobs/native-speakers-for-a-multilingual-voice-recording-transcription-project",
+      "studentFit": {
+        "score": 65,
+        "reasons": [
+          "Student or entry-level language"
+        ],
+        "maxYears": null,
+        "evidence": true
+      },
+      "safety": {
+        "status": "passed",
+        "flags": []
+      },
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
+      "descriptionPath": "data/jobs/remote/0e17a62a289f14d395a5a2b53b506846.json",
+      "pagePath": "jobs/remote/native-speakers-for-a-multilingual-voice-recording-transcription-project-summa-linguae-technologies/"
     },
     {
       "id": "himalayas:alignerr:https://himalayas.app/companies/alignerr/jobs/ai-trainer-specialist",
@@ -2402,7 +2482,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/c9a78defd21fdcad04af0349b3a5f7f8.json",
       "pagePath": "jobs/remote/ai-trainer-specialist-alignerr/"
     },
@@ -2482,7 +2562,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/f330a34cf8175b669583f2204cf34b80.json",
       "pagePath": "jobs/remote/ai-data-quality-analyst-alignerr/"
     },
@@ -2562,7 +2642,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/630cb1e4ebfda215bbc91ef7a337d954.json",
       "pagePath": "jobs/remote/video-annotation-specialist-alignerr/"
     },
@@ -2647,7 +2727,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/b8796823fe2ab611264643e7eca36873.json",
       "pagePath": "jobs/remote/vehicle-and-equipment-auction-inspector-micro1/"
     },
@@ -2732,7 +2812,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/178c19ed1cde5352ce3c10bba85c641b.json",
       "pagePath": "jobs/remote/parking-compliance-and-citation-review-specialist-micro1/"
     },
@@ -2817,7 +2897,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/dd19aba2ae3565158a9d8b1d6ab07796.json",
       "pagePath": "jobs/remote/parcel-delivery-claims-specialist-micro1/"
     },
@@ -2858,7 +2938,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/aaaa48ef7dc48f3e51d11bfd3e377817.json",
       "pagePath": "jobs/remote/web-engineer-js-ts-flutter-canonical/"
     },
@@ -2938,7 +3018,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/958325024ef47e7aa2cd8898355cccda.json",
       "pagePath": "jobs/remote/junior-creative-strategist-growthub-agency/"
     },
@@ -3018,7 +3098,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/d269fe2e47fe5a220a78e8e318cd18c4.json",
       "pagePath": "jobs/remote/entry-level-remote-job-generative-ai-content-reviewer-rise-data-labs/"
     },
@@ -3103,7 +3183,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/859faf58c2cb43bf2c8618e1a7bc746c.json",
       "pagePath": "jobs/remote/kinyarwanda-language-specialist-ai-trainer-invisible-technologies/"
     },
@@ -3183,7 +3263,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/355a231948d51ad7d730120d8fad2c7f.json",
       "pagePath": "jobs/remote/proud-voices-volunteer-proudzone/"
     },
@@ -3268,7 +3348,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/0a2cda66d6ab7984da92e0310d6f6c57.json",
       "pagePath": "jobs/remote/hospitality-worker-toast-pos-user-micro1-0a2cda66/"
     },
@@ -3348,7 +3428,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/1bcb521098e044cfef94077b102ab11c.json",
       "pagePath": "jobs/remote/retail-customer-support-specialist-micro1/"
     },
@@ -3433,7 +3513,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/9f2c9141e927503c9f5b26b61771574b.json",
       "pagePath": "jobs/remote/mathlib-contributor-micro1/"
     },
@@ -3513,7 +3593,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/1187c817182dd4f6b926a56d473bb675.json",
       "pagePath": "jobs/remote/video-data-entry-specialist-latam-micro1/"
     },
@@ -3593,7 +3673,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/cedf0358b0c583537f88b3cf8a1e3373.json",
       "pagePath": "jobs/remote/at-home-video-recorder-latam-micro1/"
     },
@@ -3673,7 +3753,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/2aa640f4cb16cfffaeb8d7e60bde8b9d.json",
       "pagePath": "jobs/remote/professional-shopper-micro1/"
     },
@@ -3760,7 +3840,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-04T09:09:59.611Z",
+      "lastSeenAt": "2026-12-04T17:59:13.983Z",
       "descriptionPath": "data/jobs/remote/d29b5d96f1fe0e07994721c99499ba3c.json",
       "pagePath": "jobs/remote/junior-transactional-attorney-micro1/"
     }

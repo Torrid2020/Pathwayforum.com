@@ -1,6 +1,7 @@
 import {createApplySuggestions} from './job-suggestions.mjs';
 import {createDescriptionView} from './job-description-view.mjs';
 import {trustMarkup} from './job-trust.mjs';
+import {cardShareButton,bindCardShares} from './job-share.mjs';
 import {normalizeDeadline} from './uganda-data.mjs';
 import {inferLevel,compareUgandaJobs} from './uganda-levels.mjs';
 const ugandaDate = value => new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Kampala',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(value));
@@ -45,6 +46,7 @@ function filtered() {
   ).sort(compareUgandaJobs);
 }
 
+bindCardShares(document.querySelector('#grid'));
 function render() {
   const list = filtered();
   $("#count").textContent = list.length;
@@ -55,6 +57,7 @@ function render() {
       <h3><a href="${esc(job.pagePath||'?job='+encodeURIComponent(job.id))}">${esc(job.title)}</a></h3>
       <div class="meta"><span class="tag">${esc(job.level)}</span><span class="tag">${esc(job.location)}</span><span class="tag">${esc(job.employmentType)}</span><span class="tag">${esc(job.category)}</span></div>
       ${trustMarkup(job)}
+      ${cardShareButton(job)}
       <div class="foot"><span>${esc(job.workplace)}</span><a class="view" href="${esc(job.pagePath||'?job='+encodeURIComponent(job.id))}">View details →</a></div>
     </article>`).join("") : '<div class="empty"><h3>No matching jobs right now.</h3><p>Clear a filter or check again after the next automatic update.</p></div>';
   if(!jobs.length){$("#count").parentElement.hidden=true;$("#grid").innerHTML='<div class="empty"><p>New jobs are checked daily. Join our WhatsApp group to hear first.</p><a class="button" href="https://chat.whatsapp.com/LSOORCNih13GDiMtwgfoce">Join WhatsApp</a></div>';}

@@ -54,3 +54,8 @@ body .hero h1,body .detail h2,body .article h2,body .toolbar h2,body .section-he
 /* Compact creator portraits retain their intrinsic 4:5 and square ratios. */
 .home-hero .portrait-card{margin-inline:auto}
 @media(max-width:700px){.home-hero .portrait-card{max-width:260px}.creator-symbol{width:96px}}
+/* Share button on job cards (job lists and category hubs) */
+.share-card{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin:14px 0 14px;padding:6px 12px;border:1px solid #cbd8eb;border-radius:999px;background:#fff;color:#075bea;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.share-card:hover{border-color:#075bea;background:#f2f7ff}
+.share-card .share-icon{width:16px;height:16px}
+.job-hub-list .share-card{margin-top:4px}

@@ -10,6 +10,7 @@ import {inferLevel,compareUgandaJobs} from '../assets/uganda-levels.mjs';
 import fs from "node:fs/promises";
 import {employerSources} from './uganda-source-registry.mjs';
 import {collectExtraSources,collectReliefWeb} from './uganda-extra-sources.mjs';
+import {listingProblem} from './employer-verification.mjs';
 
 const OUTPUT = new URL("../data/uganda-jobs.json", import.meta.url);
 const REVIEW = new URL("../data/uganda-jobs-review.json", import.meta.url);
@@ -234,10 +235,10 @@ async function main() {
   collected.push(...[...(previousFeed.jobs||[]),...(previousReviewFeed.jobs||[])].filter(job=>failedNames.has(job.source)&&Date.now()-Date.parse(job.lastCheckedAt)<72*3600000&&(!job.deadline||Date.parse(job.deadline)>Date.now())));
   let approved=[];try{approved=JSON.parse(await fs.readFile(new URL('../data/employer-jobs-approved.json',import.meta.url),'utf8')).jobs||[]}catch{}
   for(const entry of approved){
-    if(entry.status!=='approved'||!entry.approvedBy||!Number.isFinite(Date.parse(entry.approvedAt))||!entry.closesAt||Date.parse(entry.closesAt)<Date.now())continue;
-    if(!/^https:\/\//.test(entry.sourceUrl||'')||!/^https:\/\//.test(entry.applicationUrl||''))continue;
+    if(listingProblem(entry))continue;
     const job=officialJob({...entry,id:'employer:'+entry.id,source:'Employer submission reviewed by Pathway Forum'});
-    collected.push({...job,sourceId:'employer-reviewed',sector:entry.sector||'Other',sourceType:'employer-reviewed',verification:{...job.verification,label:'Employer listing reviewed'}});
+    const verifiedOn=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(entry.verification.verifiedAt));
+    collected.push({...job,sourceId:'employer-reviewed',sector:entry.sector||'Other',sourceType:'employer-reviewed',verification:{...job.verification,label:'Employer verified '+verifiedOn,level:'verified-employer',verifiedAt:entry.verification.verifiedAt,recheckBy:entry.verification.recheckBy}});
   }
   const unique = new Map();
   for (const raw of collected) {

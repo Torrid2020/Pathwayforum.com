@@ -1,0 +1,13 @@
+{
+  "reviewedOn": "YYYY-MM-DD",
+  "items": {
+    "senderReplied": false,
+    "domainMatches": false,
+    "registrationChecked": false,
+    "callbackDone": false,
+    "advertOnOfficialSite": false,
+    "noFeesOrRedFlags": false,
+    "basedInUganda": false
+  },
+  "notes": "Private. Registration number, who you spoke to, anything unusual."
+}

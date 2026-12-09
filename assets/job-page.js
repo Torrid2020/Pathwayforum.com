@@ -4,7 +4,9 @@ import {normalizeDeadline} from './uganda-data.mjs';
 import {checkedDate} from './job-trust.mjs';
 import {bindShareRow,shareText} from './job-share.mjs';
 const data=JSON.parse(document.querySelector('#job-page-data').textContent),job=data.job,root=new URL('../../../',location.href);
-createDescriptionView(document.querySelector('#page-description'),{baseUrl:root}).show(job);
+const descriptionBox=document.querySelector('#page-description');
+// Indexed pages ship the full description in the HTML; only fetch it when it is not there.
+if(!descriptionBox.hasAttribute('data-rendered'))createDescriptionView(descriptionBox,{baseUrl:root}).show(job);
 const suggestions=createApplySuggestions(document.querySelector('#page-apply-suggestions'),()=>job,()=>data.similar,id=>{const match=data.similar.find(j=>j.id===id);if(match)location.assign(new URL(match.pagePath,root))});
 document.querySelectorAll('[data-apply]').forEach(a=>a.addEventListener('click',()=>suggestions.show(document.querySelector('#page-apply-top'))));
 const first=document.querySelector('#page-apply-top'),sticky=document.querySelector('#sticky-apply');let closed=Boolean(job.closedAt);

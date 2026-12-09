@@ -58,7 +58,7 @@ UNICEF’s owner approval is listing-scoped because its full-page HTML changes i
 
 ## Employer correction and removal requests
 
-Respond promptly to requests sent to james.torrid1805@gmail.com. Add the exact vacancy ID to data/job-removals.json and run the affected sync; both the listing and its separate description file will be removed and future imports will skip it. Use an ID when an employer hosts several adverts on one URL. Correct source data or reviewed editorial text as appropriate, then commit and push. Detail views carry no ads or aggregated JobPosting markup; jobs.html stays noindex.
+Respond promptly to requests sent to james.torrid1805@gmail.com. Add the exact vacancy ID to data/job-removals.json and run the affected sync; both the listing and its separate description file will be removed and future imports will skip it. Use an ID when an employer hosts several adverts on one URL. Correct source data or reviewed editorial text as appropriate, then commit and push. Detail views carry no ads. Uganda job pages carry Google JobPosting markup only under the rules in "Google job details" below; jobs.html and the remote board stay noindex.
 
 ## Separate full descriptions
 
@@ -68,7 +68,7 @@ Public list feeds contain summary metadata and an optional descriptionPath, neve
 
 Both syncs call scripts/job-pages.mjs and commit their board manifest, generated pages and separate descriptions. Slugs remain stable by job ID even when titles change. Disappeared or expired adverts keep their page and existing description for 30 days, with a closed banner and no Apply buttons, then are deleted. data/job-removals.json bypasses this retention immediately. Never delete a manifest to reset a feed: it records stable URLs and closure dates.
 
-Generated jobs/uganda/categories pages use the same public list order. Job pages are noindex, contain no ads or JobPosting markup, and load only their own description. Legacy board ?job= URLs redirect to the permanent page. Similar-job ranking is shared with the Apply follow-up panel.
+Generated jobs/uganda/categories pages use the same public list order. Job pages contain no ads and load only their own description. Remote job pages are noindex with no JobPosting markup. Legacy board ?job= URLs redirect to the permanent page. Similar-job ranking is shared with the Apply follow-up panel.
 ## November 2026 directory expansion
 
 The directory contains 52 official sources. New sources and NSSF have a single vacancy-data request budget per run; robots.txt is checked separately and cached per host for that run. Existing collectors keep their existing detail requests by the owner's instruction. New collectors never retry or follow unchecked vacancy redirects. Unexpected markup becomes manual-review instead of an empty successful feed.
@@ -76,3 +76,8 @@ The directory contains 52 official sources. New sources and NSSF have a single v
 NSSF's careers URL remains reachable, but its list contains no deadlines. It is on manual review under the one-request budget; the old undated listing is not revived. UETCL also needs detail-page deadline review. HSC PDF adverts are grouped by recruitment round and internal/external type; summary and complete versions do not create duplicate jobs. PDF files are linked, not scraped. Commission RSS notices must be recent recruitment adverts, not warnings, interviews or shortlists. New Oracle and Workday sources reuse list adapters without fetching descriptions separately. Explicit empty careers pages remain connected; changed vacancy markup requires review.
 
 See reports/uganda-employer-expansion-2026-11-03.md for the measured counts, official links, reasons and verification. The directory count and sector options are built from the current source-status feed so future registry additions appear automatically.
+
+## Google job details
+
+By James's decision (December 2026), open Uganda job pages are visible to Google and carry schema.org JobPosting markup (`scripts/job-structured-data.mjs`) when all of these hold: the source is an official employer feed or an employer-reviewed submission, the stored full description exists, and the advert has a published date. The full description is then written into the page HTML, as Google requires the marked-up description to be readable on the page. Every other Uganda page (ReliefWeb copies, adverts without a stored description, closed adverts) stays noindex with no markup. Closed adverts lose their markup at the next sync, and `validThrough` carries the deadline in between. `sitemap.xml` lists exactly the pages that are not noindex and is refreshed by the Uganda workflow.
+

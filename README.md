@@ -13,6 +13,7 @@ Live site: https://torrid2020.github.io/Pathwayforum.com/
 - `about.html` — about page, editorial policy, and scam warning
 - `data/scholarships.js` — scholarship listings
 - `scripts/check-deadlines.mjs` — the daily deadline check
+- `scripts/generate-sitemap.mjs` — builds `sitemap.xml` from every page that isn't marked noindex; the Uganda jobs workflow refreshes it every three hours. The site address comes from `SITE_URL` in `scripts/job-pages.mjs`, so change it there when pathwayforum.com is connected.
 
 Push to `main` and GitHub Pages redeploys automatically (usually within a minute). To preview locally, open `index.html` in a browser.
 

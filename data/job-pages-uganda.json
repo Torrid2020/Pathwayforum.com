@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T03:32:57.670Z",
+  "updatedAt": "2026-12-10T18:50:34.824Z",
   "entries": [
     {
       "id": "mtn-uganda:8039",
@@ -33,12 +33,12 @@
           "contentHash": "92206a9efc7e981bf02566b7579da3bd13ee110a187f95b7e3d7a9816f59ce3f",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:36.442Z",
+          "checkedAt": "2026-12-10T18:50:20.258Z",
           "flags": []
         },
         "sourceUrl": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8039",
         "applicationUrl": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8039",
-        "lastCheckedAt": "2026-12-10T03:32:36.442Z",
+        "lastCheckedAt": "2026-12-10T18:50:20.258Z",
         "descriptionPath": "data/jobs/uganda/b15601faa17062b90a2b812c94f9758d.json",
         "pagePath": "jobs/uganda/graduate-trainee-mtn-uganda/"
       }
@@ -72,12 +72,12 @@
           "contentHash": "4a4f043cf7d5e2b675359c09927105b9ae9832ad9e2c0a4e1767bd0d4df3b840",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:36.443Z",
+          "checkedAt": "2026-12-10T18:50:20.258Z",
           "flags": []
         },
         "sourceUrl": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8001",
         "applicationUrl": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8001",
-        "lastCheckedAt": "2026-12-10T03:32:36.443Z",
+        "lastCheckedAt": "2026-12-10T18:50:20.258Z",
         "descriptionPath": "data/jobs/uganda/eb303c7494d6c839266ab0c9f92dedd6.json",
         "pagePath": "jobs/uganda/account-specialist-commercial-mtn-uganda/"
       }
@@ -113,12 +113,12 @@
           "contentHash": "789f7a3dfd2e2df23018bfb44c779e5d8ea85e4dc83dd1b8516bd76b747c1e5c",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:43.756Z",
+          "checkedAt": "2026-12-10T18:50:27.155Z",
           "flags": []
         },
         "sourceUrl": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Kampala-Uganda-The-Republic-Of/Aviation-Assistant--Finance-and-Administration--SSA5-Kampala--Kajjansi-_JR128858",
         "applicationUrl": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Kampala-Uganda-The-Republic-Of/Aviation-Assistant--Finance-and-Administration--SSA5-Kampala--Kajjansi-_JR128858",
-        "lastCheckedAt": "2026-12-10T03:32:43.756Z",
+        "lastCheckedAt": "2026-12-10T18:50:27.155Z",
         "descriptionPath": "data/jobs/uganda/e45fe803ac531f4e24360e7c752e895e.json",
         "pagePath": "jobs/uganda/aviation-assistant-finance-and-administration-ssa5-kampala-kajjansi-world-food-programme/"
       }
@@ -154,12 +154,12 @@
           "contentHash": "0270a63b2c184a08c99e9ceb626af8941d6ad7b3621abf8eca05970fbe769dfe",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:43.754Z",
+          "checkedAt": "2026-12-10T18:50:27.153Z",
           "flags": []
         },
         "sourceUrl": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Kampala-Uganda-The-Republic-Of/Aviation-Assistant-SSA5-Kampala---Kajjansi-_JR128775",
         "applicationUrl": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Kampala-Uganda-The-Republic-Of/Aviation-Assistant-SSA5-Kampala---Kajjansi-_JR128775",
-        "lastCheckedAt": "2026-12-10T03:32:43.754Z",
+        "lastCheckedAt": "2026-12-10T18:50:27.153Z",
         "descriptionPath": "data/jobs/uganda/cc82a7d5eb4ac727e9abf5094c4e8a3c.json",
         "pagePath": "jobs/uganda/aviation-assistant-ssa5-kampala-kajjansi-world-food-programme/"
       }
@@ -195,12 +195,12 @@
           "contentHash": "9fcea969c050ae5cbada9bf88a276ba11c905ea70616beb49c7ea4a791cb40f2",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:43.755Z",
+          "checkedAt": "2026-12-10T18:50:27.154Z",
           "flags": []
         },
         "sourceUrl": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Kampala-Uganda-The-Republic-Of/Business-Support-Assistant--Aviation--SSA4-Kampala--Kajjansi-_JR128857-1",
         "applicationUrl": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Kampala-Uganda-The-Republic-Of/Business-Support-Assistant--Aviation--SSA4-Kampala--Kajjansi-_JR128857-1",
-        "lastCheckedAt": "2026-12-10T03:32:43.755Z",
+        "lastCheckedAt": "2026-12-10T18:50:27.154Z",
         "descriptionPath": "data/jobs/uganda/b81f2e29f8b188e5a7b5ef0d524265c6.json",
         "pagePath": "jobs/uganda/business-support-assistant-aviation-ssa4-kampala-kajjansi-world-food-programme/"
       }
@@ -236,12 +236,12 @@
           "contentHash": "31de1a89f6f6e655abb440b0defd457c212ed265cb93a469892be85da8da1c54",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:43.756Z",
+          "checkedAt": "2026-12-10T18:50:27.154Z",
           "flags": []
         },
         "sourceUrl": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Kampala-Uganda-The-Republic-Of/Business-Support-Assistant--Tasking-and-Booking--SSA4-Kampala--Kajjansi-_JR128773",
         "applicationUrl": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Kampala-Uganda-The-Republic-Of/Business-Support-Assistant--Tasking-and-Booking--SSA4-Kampala--Kajjansi-_JR128773",
-        "lastCheckedAt": "2026-12-10T03:32:43.756Z",
+        "lastCheckedAt": "2026-12-10T18:50:27.154Z",
         "descriptionPath": "data/jobs/uganda/0840523970551406f8ad8a5e4daa7c7e.json",
         "pagePath": "jobs/uganda/business-support-assistant-tasking-and-booking-ssa4-kampala-kajjansi-world-food-programme/"
       }
@@ -275,14 +275,90 @@
           "contentHash": "9b69483d841cdc51d7971aa1755fe884f8a7f5912247154cb5a57d119cf7059f",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:44.570Z",
+          "checkedAt": "2026-12-10T18:50:28.132Z",
           "flags": []
         },
         "sourceUrl": "https://careers-chai.icims.com/jobs/15676/associate%2c-sexual%2c-reproductive%2c-maternal-and-newborn-health/job",
         "applicationUrl": "https://careers-chai.icims.com/jobs/15676/associate%2c-sexual%2c-reproductive%2c-maternal-and-newborn-health/job",
-        "lastCheckedAt": "2026-12-10T03:32:44.570Z",
+        "lastCheckedAt": "2026-12-10T18:50:28.132Z",
         "descriptionPath": "data/jobs/uganda/e809ee86f039aa8e304f20259d8ce751.json",
         "pagePath": "jobs/uganda/associate-sexual-reproductive-maternal-and-newborn-health-clinton-health-access-initiative/"
+      }
+    },
+    {
+      "id": "reliefweb:https://reliefweb.int/job/4215033/cgpp-consultant-roster-outbreak-preparedness-readiness-and-response-polio-eradication-maternal-and-child-health",
+      "slug": "cgpp-consultant-roster-outbreak-preparedness-readiness-and-response-polio-eradication-maternal-and-child-healt",
+      "closedAt": null,
+      "job": {
+        "id": "reliefweb:https://reliefweb.int/job/4215033/cgpp-consultant-roster-outbreak-preparedness-readiness-and-response-polio-eradication-maternal-and-child-health",
+        "source": "ReliefWeb (OCHA)",
+        "sourceId": "reliefweb",
+        "sourceType": "humanitarian-rss",
+        "level": "Entry level",
+        "sector": "NGO & Humanitarian",
+        "title": "CGPP Consultant Roster: Outbreak Preparedness, Readiness and Response, Polio Eradication, Maternal and Child Health",
+        "employer": "CORE Group",
+        "location": "Democratic Republic of the Congo, Kenya, South Sudan, Thailand, Uganda",
+        "district": "Democratic Republic of the Congo",
+        "workplace": "On-site or field-based",
+        "employmentType": "See official listing",
+        "category": "NGO & Humanitarian",
+        "education": "See official listing",
+        "experience": "See official listing",
+        "publishedAt": "2026-06-08T09:23:11.000Z",
+        "deadline": null,
+        "deadlineStatus": "Check the official deadline",
+        "summary": "Read the employer’s full advert before applying.",
+        "indicators": [],
+        "verification": {
+          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "official-source",
+          "label": "ReliefWeb (OCHA) source",
+          "checkedAt": "2026-12-10T18:50:19.859Z",
+          "flags": []
+        },
+        "sourceUrl": "https://reliefweb.int/job/4215033/cgpp-consultant-roster-outbreak-preparedness-readiness-and-response-polio-eradication-maternal-and-child-health",
+        "applicationUrl": "https://reliefweb.int/job/4215033/cgpp-consultant-roster-outbreak-preparedness-readiness-and-response-polio-eradication-maternal-and-child-health",
+        "lastCheckedAt": "2026-12-10T18:50:19.859Z",
+        "pagePath": "jobs/uganda/cgpp-consultant-roster-outbreak-preparedness-readiness-and-response-polio-eradication-maternal-and-child-healt/"
+      }
+    },
+    {
+      "id": "reliefweb:https://reliefweb.int/job/4240802/education-technical-coordinator",
+      "slug": "education-technical-coordinator-international-rescue-committee",
+      "closedAt": null,
+      "job": {
+        "id": "reliefweb:https://reliefweb.int/job/4240802/education-technical-coordinator",
+        "source": "ReliefWeb (OCHA)",
+        "sourceId": "reliefweb",
+        "sourceType": "humanitarian-rss",
+        "level": "Mid level",
+        "sector": "NGO & Humanitarian",
+        "title": "Education Technical Coordinator",
+        "employer": "International Rescue Committee",
+        "location": "Uganda",
+        "district": "Uganda",
+        "workplace": "On-site or field-based",
+        "employmentType": "See official listing",
+        "category": "NGO & Humanitarian",
+        "education": "See official listing",
+        "experience": "See official listing",
+        "publishedAt": "2026-12-01T21:00:05.000Z",
+        "deadline": null,
+        "deadlineStatus": "Check the official deadline",
+        "summary": "Read the employer’s full advert before applying.",
+        "indicators": [],
+        "verification": {
+          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "official-source",
+          "label": "ReliefWeb (OCHA) source",
+          "checkedAt": "2026-12-10T18:50:19.858Z",
+          "flags": []
+        },
+        "sourceUrl": "https://reliefweb.int/job/4240802/education-technical-coordinator",
+        "applicationUrl": "https://reliefweb.int/job/4240802/education-technical-coordinator",
+        "lastCheckedAt": "2026-12-10T18:50:19.858Z",
+        "pagePath": "jobs/uganda/education-technical-coordinator-international-rescue-committee/"
       }
     },
     {
@@ -317,12 +393,12 @@
           "contentHash": "293d3e35d27c6f0b8ceef8a640e8d3cfd15c90dda377e948ab0eb51812949828",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:42.598Z",
+          "checkedAt": "2026-12-10T18:50:26.343Z",
           "flags": []
         },
         "sourceUrl": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/20449",
         "applicationUrl": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/20449",
-        "lastCheckedAt": "2026-12-10T03:32:42.598Z",
+        "lastCheckedAt": "2026-12-10T18:50:26.343Z",
         "descriptionPath": "data/jobs/uganda/24353f6425c8e8672e5d1acf7a6995fa.json",
         "pagePath": "jobs/uganda/ict-technical-assistant-uganda-isingiro-norwegian-refugee-council/"
       }
@@ -356,12 +432,12 @@
           "contentHash": "cc67100ec100cd933a266c5d74e75a2c52417847e97fd24a5e2d8f44bbd8e406",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:42.591Z",
+          "checkedAt": "2026-12-10T18:50:26.285Z",
           "flags": []
         },
         "sourceUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu8c/",
         "applicationUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu8c/",
-        "lastCheckedAt": "2026-12-10T03:32:42.591Z",
+        "lastCheckedAt": "2026-12-10T18:50:26.285Z",
         "descriptionPath": "data/jobs/uganda/fa97457f396af18fdef19f57c9422de5.json",
         "pagePath": "jobs/uganda/plant-operator-officer-brac-international/"
       }
@@ -395,12 +471,12 @@
           "contentHash": "bb7e3d4f42ec7ce4d67f4b33c0f320fb0d1cc4d66a6c0f4cc492f84b492bdb61",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:39.781Z",
+          "checkedAt": "2026-12-10T18:50:23.837Z",
           "flags": []
         },
         "sourceUrl": "https://oneacrefund.org/vacancies/?gh_jid=8030422",
         "applicationUrl": "https://oneacrefund.org/vacancies/?gh_jid=8030422",
-        "lastCheckedAt": "2026-12-10T03:32:39.781Z",
+        "lastCheckedAt": "2026-12-10T18:50:23.837Z",
         "descriptionPath": "data/jobs/uganda/59381712d2bf56ac000e4400b1204913.json",
         "pagePath": "jobs/uganda/program-expansion-associate-fixed-term-one-acre-fund/"
       }
@@ -436,12 +512,12 @@
           "contentHash": "93c69323d919ac7d140d96aab5712f0c0bf4680af53e594dee7df7663d870634",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:42.598Z",
+          "checkedAt": "2026-12-10T18:50:26.343Z",
           "flags": []
         },
         "sourceUrl": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22219",
         "applicationUrl": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22219",
-        "lastCheckedAt": "2026-12-10T03:32:42.598Z",
+        "lastCheckedAt": "2026-12-10T18:50:26.343Z",
         "descriptionPath": "data/jobs/uganda/5e089ffa07b10a55e82534cd96b41030.json",
         "pagePath": "jobs/uganda/protection-technical-assistant-uganda-kampala-norwegian-refugee-council/"
       }
@@ -477,14 +553,52 @@
           "contentHash": "d51a1cb9f9944661e540861060ec93472e886a8cb14af3d270dca8def8553110",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:42.593Z",
+          "checkedAt": "2026-12-10T18:50:26.287Z",
           "flags": []
         },
         "sourceUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu8g/",
         "applicationUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu8g/",
-        "lastCheckedAt": "2026-12-10T03:32:42.593Z",
+        "lastCheckedAt": "2026-12-10T18:50:26.287Z",
         "descriptionPath": "data/jobs/uganda/12445ee7f5bc2017fdf8d8b40ebafa28.json",
         "pagePath": "jobs/uganda/quality-assurance-officer-brac-international/"
+      }
+    },
+    {
+      "id": "reliefweb:https://reliefweb.int/job/4240279/regional-communications-coordinator-africa",
+      "slug": "regional-communications-coordinator-africa-malteser-international",
+      "closedAt": null,
+      "job": {
+        "id": "reliefweb:https://reliefweb.int/job/4240279/regional-communications-coordinator-africa",
+        "source": "ReliefWeb (OCHA)",
+        "sourceId": "reliefweb",
+        "sourceType": "humanitarian-rss",
+        "level": "Mid level",
+        "sector": "NGO & Humanitarian",
+        "title": "Regional Communications Coordinator - Africa",
+        "employer": "Malteser International",
+        "location": "Uganda",
+        "district": "Uganda",
+        "workplace": "On-site or field-based",
+        "employmentType": "See official listing",
+        "category": "NGO & Humanitarian",
+        "education": "See official listing",
+        "experience": "See official listing",
+        "publishedAt": "2026-11-27T10:18:18.000Z",
+        "deadline": null,
+        "deadlineStatus": "Check the official deadline",
+        "summary": "Read the employer’s full advert before applying.",
+        "indicators": [],
+        "verification": {
+          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "official-source",
+          "label": "ReliefWeb (OCHA) source",
+          "checkedAt": "2026-12-10T18:50:19.859Z",
+          "flags": []
+        },
+        "sourceUrl": "https://reliefweb.int/job/4240279/regional-communications-coordinator-africa",
+        "applicationUrl": "https://reliefweb.int/job/4240279/regional-communications-coordinator-africa",
+        "lastCheckedAt": "2026-12-10T18:50:19.859Z",
+        "pagePath": "jobs/uganda/regional-communications-coordinator-africa-malteser-international/"
       }
     },
     {
@@ -516,12 +630,12 @@
           "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:43.443Z",
+          "checkedAt": "2026-12-10T18:50:27.337Z",
           "flags": []
         },
         "sourceUrl": "https://apply.workable.com/j/594A289C53",
         "applicationUrl": "https://apply.workable.com/j/594A289C53/apply",
-        "lastCheckedAt": "2026-12-10T03:32:43.443Z",
+        "lastCheckedAt": "2026-12-10T18:50:27.337Z",
         "pagePath": "jobs/uganda/research-analyst-uganda-laterite/"
       }
     },
@@ -554,14 +668,52 @@
           "contentHash": "60e1db3cd79f965cace6048a0fe70f241f52062a3628cfb570421985876defc5",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:39.722Z",
+          "checkedAt": "2026-12-10T18:50:23.746Z",
           "flags": []
         },
         "sourceUrl": "https://job-boards.greenhouse.io/givedirectly/jobs/4761201005",
         "applicationUrl": "https://job-boards.greenhouse.io/givedirectly/jobs/4761201005",
-        "lastCheckedAt": "2026-12-10T03:32:39.722Z",
+        "lastCheckedAt": "2026-12-10T18:50:23.746Z",
         "descriptionPath": "data/jobs/uganda/d85f74ab6c55d85b92bff6da35c42040.json",
         "pagePath": "jobs/uganda/treasury-associate-remote-givedirectly/"
+      }
+    },
+    {
+      "id": "reliefweb:https://reliefweb.int/job/4231868/uganda-regional-data-coordinator-fixed-term",
+      "slug": "uganda-regional-data-coordinator-fixed-term-one-acre-fund",
+      "closedAt": null,
+      "job": {
+        "id": "reliefweb:https://reliefweb.int/job/4231868/uganda-regional-data-coordinator-fixed-term",
+        "source": "ReliefWeb (OCHA)",
+        "sourceId": "reliefweb",
+        "sourceType": "humanitarian-rss",
+        "level": "Mid level",
+        "sector": "NGO & Humanitarian",
+        "title": "Uganda Regional Data Coordinator (Fixed-term)",
+        "employer": "One Acre Fund",
+        "location": "Uganda",
+        "district": "Uganda",
+        "workplace": "On-site or field-based",
+        "employmentType": "See official listing",
+        "category": "NGO & Humanitarian",
+        "education": "See official listing",
+        "experience": "See official listing",
+        "publishedAt": "2026-09-29T14:31:50.000Z",
+        "deadline": null,
+        "deadlineStatus": "Check the official deadline",
+        "summary": "Read the employer’s full advert before applying.",
+        "indicators": [],
+        "verification": {
+          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "official-source",
+          "label": "ReliefWeb (OCHA) source",
+          "checkedAt": "2026-12-10T18:50:19.859Z",
+          "flags": []
+        },
+        "sourceUrl": "https://reliefweb.int/job/4231868/uganda-regional-data-coordinator-fixed-term",
+        "applicationUrl": "https://reliefweb.int/job/4231868/uganda-regional-data-coordinator-fixed-term",
+        "lastCheckedAt": "2026-12-10T18:50:19.859Z",
+        "pagePath": "jobs/uganda/uganda-regional-data-coordinator-fixed-term-one-acre-fund/"
       }
     },
     {
@@ -593,12 +745,12 @@
           "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:45.773Z",
+          "checkedAt": "2026-12-10T18:50:29.710Z",
           "flags": []
         },
         "sourceUrl": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24303",
         "applicationUrl": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24303",
-        "lastCheckedAt": "2026-12-10T03:32:45.773Z",
+        "lastCheckedAt": "2026-12-10T18:50:29.710Z",
         "pagePath": "jobs/uganda/vn-ug-001-2026-driver-g2-kampala-uganda-2-positions-international-organization-for-migration/"
       }
     },
@@ -633,12 +785,12 @@
           "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:45.773Z",
+          "checkedAt": "2026-12-10T18:50:29.710Z",
           "flags": []
         },
         "sourceUrl": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24316",
         "applicationUrl": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24316",
-        "lastCheckedAt": "2026-12-10T03:32:45.773Z",
+        "lastCheckedAt": "2026-12-10T18:50:29.710Z",
         "pagePath": "jobs/uganda/vn-ug-002-2026-liaison-assistant-g4-kampala-uganda-1-position-international-organization-for-migration/"
       }
     },
@@ -671,12 +823,12 @@
           "contentHash": "bff11d27d72465ba85dd2229ebba90d8af0067b24dbf2c95836195c1629978ab",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:43.191Z",
+          "checkedAt": "2026-12-10T18:50:27.861Z",
           "flags": []
         },
         "sourceUrl": "https://jobs.plan-international.org/job/Nakivale-Project-Manager-OCHA/1463704333/",
         "applicationUrl": "https://jobs.plan-international.org/job/Nakivale-Project-Manager-OCHA/1463704333/",
-        "lastCheckedAt": "2026-12-10T03:32:43.191Z",
+        "lastCheckedAt": "2026-12-10T18:50:27.861Z",
         "pagePath": "jobs/uganda/project-manager-ocha-plan-international/"
       }
     },
@@ -709,12 +861,12 @@
           "contentHash": "464400bd387ef909c28661200aede92611706dc859af62060e9e6c3484f16689",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:44.277Z",
+          "checkedAt": "2026-12-10T18:50:27.776Z",
           "flags": []
         },
         "sourceUrl": "https://eadb.org/site/assets/files/4544/advert_manager_real_estate_and_jd.pdf",
         "applicationUrl": "https://eadb.org/site/assets/files/4544/advert_manager_real_estate_and_jd.pdf",
-        "lastCheckedAt": "2026-12-10T03:32:44.277Z",
+        "lastCheckedAt": "2026-12-10T18:50:27.776Z",
         "pagePath": "jobs/uganda/manager-real-estate-development-and-management-east-african-development-bank/"
       }
     },
@@ -749,14 +901,90 @@
           "contentHash": "ddb5758dd59e74c5f7083d74d07598e004945a71d5027bf36c842df0603503ad",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-09T11:54:46.383Z",
+          "checkedAt": "2026-12-10T18:50:27.161Z",
           "flags": []
         },
         "sourceUrl": "https://path.wd1.myworkdayjobs.com/External/job/Uganda-Kampala-Country-Program-Office/Consultant---Digital-Family-Planning-Register-Application--Uganda-Country-Program_JR2738",
         "applicationUrl": "https://path.wd1.myworkdayjobs.com/External/job/Uganda-Kampala-Country-Program-Office/Consultant---Digital-Family-Planning-Register-Application--Uganda-Country-Program_JR2738",
-        "lastCheckedAt": "2026-12-09T11:54:46.383Z",
+        "lastCheckedAt": "2026-12-10T18:50:27.161Z",
         "descriptionPath": "data/jobs/uganda/c8eb9cca5e67d0d04d7f8b46db4a87d2.json",
         "pagePath": "jobs/uganda/consultant-digital-family-planning-register-application-uganda-country-program-path/"
+      }
+    },
+    {
+      "id": "reliefweb:https://reliefweb.int/job/4239995/deputy-chief-financial-officer",
+      "slug": "deputy-chief-financial-officer-spark-microgrants",
+      "closedAt": null,
+      "job": {
+        "id": "reliefweb:https://reliefweb.int/job/4239995/deputy-chief-financial-officer",
+        "source": "ReliefWeb (OCHA)",
+        "sourceId": "reliefweb",
+        "sourceType": "humanitarian-rss",
+        "level": "Senior / management",
+        "sector": "NGO & Humanitarian",
+        "title": "Deputy Chief Financial Officer",
+        "employer": "Spark Microgrants",
+        "location": "Ghana, Malawi, Rwanda, Uganda",
+        "district": "Ghana",
+        "workplace": "On-site or field-based",
+        "employmentType": "See official listing",
+        "category": "NGO & Humanitarian",
+        "education": "See official listing",
+        "experience": "See official listing",
+        "publishedAt": "2026-11-25T14:39:39.000Z",
+        "deadline": null,
+        "deadlineStatus": "Check the official deadline",
+        "summary": "Read the employer’s full advert before applying.",
+        "indicators": [],
+        "verification": {
+          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "official-source",
+          "label": "ReliefWeb (OCHA) source",
+          "checkedAt": "2026-12-10T18:50:19.859Z",
+          "flags": []
+        },
+        "sourceUrl": "https://reliefweb.int/job/4239995/deputy-chief-financial-officer",
+        "applicationUrl": "https://reliefweb.int/job/4239995/deputy-chief-financial-officer",
+        "lastCheckedAt": "2026-12-10T18:50:19.859Z",
+        "pagePath": "jobs/uganda/deputy-chief-financial-officer-spark-microgrants/"
+      }
+    },
+    {
+      "id": "reliefweb:https://reliefweb.int/job/4239944/director-innovation-and-continuous-analytics-assurance-internal-audit",
+      "slug": "director-innovation-and-continuous-analytics-assurance-internal-audit-world-vision",
+      "closedAt": null,
+      "job": {
+        "id": "reliefweb:https://reliefweb.int/job/4239944/director-innovation-and-continuous-analytics-assurance-internal-audit",
+        "source": "ReliefWeb (OCHA)",
+        "sourceId": "reliefweb",
+        "sourceType": "humanitarian-rss",
+        "level": "Senior / management",
+        "sector": "NGO & Humanitarian",
+        "title": "Director, Innovation and Continuous Analytics & Assurance (Internal Audit)",
+        "employer": "World Vision",
+        "location": "Burundi, Ethiopia, Kenya, Rwanda, Uganda, United Republic of Tanzania",
+        "district": "Burundi",
+        "workplace": "On-site or field-based",
+        "employmentType": "See official listing",
+        "category": "NGO & Humanitarian",
+        "education": "See official listing",
+        "experience": "See official listing",
+        "publishedAt": "2026-11-25T11:23:42.000Z",
+        "deadline": null,
+        "deadlineStatus": "Check the official deadline",
+        "summary": "Read the employer’s full advert before applying.",
+        "indicators": [],
+        "verification": {
+          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "official-source",
+          "label": "ReliefWeb (OCHA) source",
+          "checkedAt": "2026-12-10T18:50:19.859Z",
+          "flags": []
+        },
+        "sourceUrl": "https://reliefweb.int/job/4239944/director-innovation-and-continuous-analytics-assurance-internal-audit",
+        "applicationUrl": "https://reliefweb.int/job/4239944/director-innovation-and-continuous-analytics-assurance-internal-audit",
+        "lastCheckedAt": "2026-12-10T18:50:19.859Z",
+        "pagePath": "jobs/uganda/director-innovation-and-continuous-analytics-assurance-internal-audit-world-vision/"
       }
     },
     {
@@ -788,12 +1016,12 @@
           "contentHash": "c717ae22f06a7198c7fc235cc16c75d947254574ba8121bcded62dd4959db288",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:39.780Z",
+          "checkedAt": "2026-12-10T18:50:23.836Z",
           "flags": []
         },
         "sourceUrl": "https://oneacrefund.org/vacancies/?gh_jid=8132333",
         "applicationUrl": "https://oneacrefund.org/vacancies/?gh_jid=8132333",
-        "lastCheckedAt": "2026-12-10T03:32:39.780Z",
+        "lastCheckedAt": "2026-12-10T18:50:23.836Z",
         "descriptionPath": "data/jobs/uganda/8cb9ef6c22472559b8be751ec9869cc1.json",
         "pagePath": "jobs/uganda/global-mel-manager-senior-manager-one-acre-fund/"
       }
@@ -827,12 +1055,12 @@
           "contentHash": "b3a77ecc3580ba85da074ad444fa84349142dcbc169e6c06976ea5a318f091a7",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:39.780Z",
+          "checkedAt": "2026-12-10T18:50:23.837Z",
           "flags": []
         },
         "sourceUrl": "https://oneacrefund.org/vacancies/?gh_jid=7760602",
         "applicationUrl": "https://oneacrefund.org/vacancies/?gh_jid=7760602",
-        "lastCheckedAt": "2026-12-10T03:32:39.780Z",
+        "lastCheckedAt": "2026-12-10T18:50:23.837Z",
         "descriptionPath": "data/jobs/uganda/b263787a98732f085697f4b3bbd69736.json",
         "pagePath": "jobs/uganda/grants-finance-senior-associate-manager-one-acre-fund/"
       }
@@ -866,14 +1094,52 @@
           "contentHash": "2e653adb86772a31dd6ee5d84537f432c73569a2d36b3a66c160536bb31650cd",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:42.713Z",
+          "checkedAt": "2026-12-10T18:50:26.692Z",
           "flags": []
         },
         "sourceUrl": "https://job-boards.greenhouse.io/educate/jobs/8248862",
         "applicationUrl": "https://job-boards.greenhouse.io/educate/jobs/8248862",
-        "lastCheckedAt": "2026-12-10T03:32:42.713Z",
+        "lastCheckedAt": "2026-12-10T18:50:26.692Z",
         "descriptionPath": "data/jobs/uganda/18cdff3219b17ccf5f91586285715ac9.json",
         "pagePath": "jobs/uganda/head-of-finance-operations-uganda-educate/"
+      }
+    },
+    {
+      "id": "reliefweb:https://reliefweb.int/job/4241356/head-programme",
+      "slug": "head-of-programme-danish-refugee-council",
+      "closedAt": null,
+      "job": {
+        "id": "reliefweb:https://reliefweb.int/job/4241356/head-programme",
+        "source": "ReliefWeb (OCHA)",
+        "sourceId": "reliefweb",
+        "sourceType": "humanitarian-rss",
+        "level": "Senior / management",
+        "sector": "NGO & Humanitarian",
+        "title": "Head of Programme",
+        "employer": "Danish Refugee Council",
+        "location": "Kampala -Uganda Designation of Duty Station: Family Duty Station Start date: 1st February 2027 Salary and conditions will be in accordance with Danish Refugee Council’s Terms of Employment for employees on national or Expatriate contracts, please refer to our website for more details. How to apply Application process All applicants must upload a cover letter and an updated CV (no longer than four pages) in English. Applications sent by email will not be considered. [** https://drc.ngo/jobs/job/?id=177337**](https://drc.ngo/jobs/job/?id=177337) Closing date for applications: 31st December 2026 Interested candidates are encouraged to submit their applications at the earliest opportunity, as applications will be reviewed on a rolling basis. For more information about the Danish Refugee Council, please visit our website drc.ngo . Danish Refugee Council is an equal opportunity employer. We are committed to creating an inclusive and positive work environment based on mutual respect for all employees. All applicants are considered for employment regardless of personal characteristics or attributes.",
+        "district": "Kampala -Uganda Designation of Duty Station: Family Duty Station Start date: 1st February 2027 Salary and conditions will be in accordance with Danish Refugee Council’s Terms of Employment for employees on national or Expatriate contracts",
+        "workplace": "On-site or field-based",
+        "employmentType": "See official listing",
+        "category": "NGO & Humanitarian",
+        "education": "See official listing",
+        "experience": "See official listing",
+        "publishedAt": "2026-12-04T10:41:15.000Z",
+        "deadline": null,
+        "deadlineStatus": "Check the official deadline",
+        "summary": "Read the employer’s full advert before applying.",
+        "indicators": [],
+        "verification": {
+          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "official-source",
+          "label": "ReliefWeb (OCHA) source",
+          "checkedAt": "2026-12-10T18:50:19.857Z",
+          "flags": []
+        },
+        "sourceUrl": "https://reliefweb.int/job/4241356/head-programme",
+        "applicationUrl": "https://reliefweb.int/job/4241356/head-programme",
+        "lastCheckedAt": "2026-12-10T18:50:19.857Z",
+        "pagePath": "jobs/uganda/head-of-programme-danish-refugee-council/"
       }
     },
     {
@@ -905,12 +1171,12 @@
           "contentHash": "d472e54d236a391e72932651f69ad81436a87ef172b16321ee47ae93ec20556a",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:42.714Z",
+          "checkedAt": "2026-12-10T18:50:26.693Z",
           "flags": []
         },
         "sourceUrl": "https://job-boards.greenhouse.io/educate/jobs/8201130",
         "applicationUrl": "https://job-boards.greenhouse.io/educate/jobs/8201130",
-        "lastCheckedAt": "2026-12-10T03:32:42.714Z",
+        "lastCheckedAt": "2026-12-10T18:50:26.693Z",
         "descriptionPath": "data/jobs/uganda/8b3ba6d5d7f041c000f194905e370ad0.json",
         "pagePath": "jobs/uganda/implementation-manager-educate/"
       }
@@ -946,14 +1212,52 @@
           "contentHash": "f70868c88a92a616ada994119f52ebb6fc95b89e3f76553e0fdcbd611f0a6ebd",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:42.592Z",
+          "checkedAt": "2026-12-10T18:50:26.286Z",
           "flags": []
         },
         "sourceUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu84/",
         "applicationUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu84/",
-        "lastCheckedAt": "2026-12-10T03:32:42.592Z",
+        "lastCheckedAt": "2026-12-10T18:50:26.286Z",
         "descriptionPath": "data/jobs/uganda/4e980a1978422433301782eb93010ea5.json",
         "pagePath": "jobs/uganda/production-manager-brac-international/"
+      }
+    },
+    {
+      "id": "reliefweb:https://reliefweb.int/job/4239986/program-design-director",
+      "slug": "program-design-director-spark-microgrants",
+      "closedAt": null,
+      "job": {
+        "id": "reliefweb:https://reliefweb.int/job/4239986/program-design-director",
+        "source": "ReliefWeb (OCHA)",
+        "sourceId": "reliefweb",
+        "sourceType": "humanitarian-rss",
+        "level": "Senior / management",
+        "sector": "NGO & Humanitarian",
+        "title": "Program Design Director",
+        "employer": "Spark Microgrants",
+        "location": "Ghana, Malawi, Rwanda, Uganda",
+        "district": "Ghana",
+        "workplace": "On-site or field-based",
+        "employmentType": "See official listing",
+        "category": "NGO & Humanitarian",
+        "education": "See official listing",
+        "experience": "See official listing",
+        "publishedAt": "2026-11-25T14:31:50.000Z",
+        "deadline": null,
+        "deadlineStatus": "Check the official deadline",
+        "summary": "Read the employer’s full advert before applying.",
+        "indicators": [],
+        "verification": {
+          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "official-source",
+          "label": "ReliefWeb (OCHA) source",
+          "checkedAt": "2026-12-10T18:50:19.859Z",
+          "flags": []
+        },
+        "sourceUrl": "https://reliefweb.int/job/4239986/program-design-director",
+        "applicationUrl": "https://reliefweb.int/job/4239986/program-design-director",
+        "lastCheckedAt": "2026-12-10T18:50:19.859Z",
+        "pagePath": "jobs/uganda/program-design-director-spark-microgrants/"
       }
     },
     {
@@ -985,12 +1289,12 @@
           "contentHash": "fe1a551d1d52ae074df89f7773cf830a1582ae2b47ebe5f0ebc376deb5143d21",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:44.570Z",
+          "checkedAt": "2026-12-10T18:50:28.133Z",
           "flags": []
         },
         "sourceUrl": "https://careers-chai.icims.com/jobs/15673/program-manager%2c-sexual%2c-reproductive%2c-maternal-and-newborn-health/job",
         "applicationUrl": "https://careers-chai.icims.com/jobs/15673/program-manager%2c-sexual%2c-reproductive%2c-maternal-and-newborn-health/job",
-        "lastCheckedAt": "2026-12-10T03:32:44.570Z",
+        "lastCheckedAt": "2026-12-10T18:50:28.133Z",
         "descriptionPath": "data/jobs/uganda/739bd5df8bb671e65487a53f1982de8a.json",
         "pagePath": "jobs/uganda/program-manager-sexual-reproductive-maternal-and-newborn-health-clinton-health-access-initiative/"
       }
@@ -1024,12 +1328,12 @@
           "contentHash": "d7ad88c20821e85513545f938a7ea0b931bc5fb9075e223fbd15367cd69ecc2d",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:46.076Z",
+          "checkedAt": "2026-12-10T18:50:29.269Z",
           "flags": []
         },
         "sourceUrl": "https://sunking.pinpointhq.com/en/postings/418d690b-ed14-47d5-9578-72a5dd49ed30",
         "applicationUrl": "https://sunking.pinpointhq.com/en/postings/418d690b-ed14-47d5-9578-72a5dd49ed30",
-        "lastCheckedAt": "2026-12-10T03:32:46.076Z",
+        "lastCheckedAt": "2026-12-10T18:50:29.269Z",
         "descriptionPath": "data/jobs/uganda/5ff520e7b26ad8c8090509a946072d80.json",
         "pagePath": "jobs/uganda/regional-business-manager-clean-cooking-lpg-uganda-sun-king/"
       }
@@ -1065,12 +1369,12 @@
           "contentHash": "5c33204d8c4be5fecbe83a3a0d6e4c0423612f412d9444faef4e2b460fcb7054",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:46.076Z",
+          "checkedAt": "2026-12-10T18:50:29.270Z",
           "flags": []
         },
         "sourceUrl": "https://sunking.pinpointhq.com/en/postings/4a31dff1-183b-45dd-ab1f-9c56c59a5986",
         "applicationUrl": "https://sunking.pinpointhq.com/en/postings/4a31dff1-183b-45dd-ab1f-9c56c59a5986",
-        "lastCheckedAt": "2026-12-10T03:32:46.076Z",
+        "lastCheckedAt": "2026-12-10T18:50:29.270Z",
         "descriptionPath": "data/jobs/uganda/818e1576da2f09249c42197bd59bbde8.json",
         "pagePath": "jobs/uganda/regional-distribution-manager-clean-cooking-lpg-uganda-sun-king/"
       }
@@ -1104,14 +1408,52 @@
           "contentHash": "b9008415e06c129144bcbd286c32e396a12b80271780a40150c40321396ab242",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:42.816Z",
+          "checkedAt": "2026-12-10T18:50:26.861Z",
           "flags": []
         },
         "sourceUrl": "https://jobs.ashbyhq.com/M-KOPA/9fb2f88f-2f49-4a63-850f-94b2db35099d",
         "applicationUrl": "https://jobs.ashbyhq.com/M-KOPA/9fb2f88f-2f49-4a63-850f-94b2db35099d/application",
-        "lastCheckedAt": "2026-12-10T03:32:42.816Z",
+        "lastCheckedAt": "2026-12-10T18:50:26.861Z",
         "descriptionPath": "data/jobs/uganda/f791b2ff1993cf7600abc79346e30294.json",
         "pagePath": "jobs/uganda/regional-retail-team-lead-m-kopa/"
+      }
+    },
+    {
+      "id": "reliefweb:https://reliefweb.int/job/4235139/regional-safety-security-director",
+      "slug": "regional-safety-security-director-international-rescue-committee",
+      "closedAt": null,
+      "job": {
+        "id": "reliefweb:https://reliefweb.int/job/4235139/regional-safety-security-director",
+        "source": "ReliefWeb (OCHA)",
+        "sourceId": "reliefweb",
+        "sourceType": "humanitarian-rss",
+        "level": "Senior / management",
+        "sector": "NGO & Humanitarian",
+        "title": "Regional Safety & Security Director",
+        "employer": "International Rescue Committee",
+        "location": "Ethiopia, Kenya, Uganda",
+        "district": "Ethiopia",
+        "workplace": "On-site or field-based",
+        "employmentType": "See official listing",
+        "category": "NGO & Humanitarian",
+        "education": "See official listing",
+        "experience": "See official listing",
+        "publishedAt": "2026-10-22T07:20:01.000Z",
+        "deadline": null,
+        "deadlineStatus": "Check the official deadline",
+        "summary": "Read the employer’s full advert before applying.",
+        "indicators": [],
+        "verification": {
+          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "official-source",
+          "label": "ReliefWeb (OCHA) source",
+          "checkedAt": "2026-12-10T18:50:19.859Z",
+          "flags": []
+        },
+        "sourceUrl": "https://reliefweb.int/job/4235139/regional-safety-security-director",
+        "applicationUrl": "https://reliefweb.int/job/4235139/regional-safety-security-director",
+        "lastCheckedAt": "2026-12-10T18:50:19.859Z",
+        "pagePath": "jobs/uganda/regional-safety-security-director-international-rescue-committee/"
       }
     },
     {
@@ -1143,12 +1485,12 @@
           "contentHash": "b13c2af6aac4720abca41eecbcf5b6a43764f2096da3bb78255cd18bcbe2caf9",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:42.811Z",
+          "checkedAt": "2026-12-10T18:50:26.857Z",
           "flags": []
         },
         "sourceUrl": "https://jobs.ashbyhq.com/M-KOPA/50c6ddb6-80ab-4f5d-86ab-4e4b084e4f59",
         "applicationUrl": "https://jobs.ashbyhq.com/M-KOPA/50c6ddb6-80ab-4f5d-86ab-4e4b084e4f59/application",
-        "lastCheckedAt": "2026-12-10T03:32:42.811Z",
+        "lastCheckedAt": "2026-12-10T18:50:26.857Z",
         "descriptionPath": "data/jobs/uganda/e4dde46cd13986c20fdbf400fa488ef6.json",
         "pagePath": "jobs/uganda/retail-manager-m-kopa/"
       }
@@ -1184,12 +1526,12 @@
           "contentHash": "fb49bdd6cb19011dfaf55c8c2e0710ad9cec89306fd1733447c45752b631c2c4",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:42.812Z",
+          "checkedAt": "2026-12-10T18:50:26.858Z",
           "flags": []
         },
         "sourceUrl": "https://jobs.ashbyhq.com/M-KOPA/ac87dffb-3a32-4197-94da-4cdb250d230d",
         "applicationUrl": "https://jobs.ashbyhq.com/M-KOPA/ac87dffb-3a32-4197-94da-4cdb250d230d/application",
-        "lastCheckedAt": "2026-12-10T03:32:42.812Z",
+        "lastCheckedAt": "2026-12-10T18:50:26.858Z",
         "descriptionPath": "data/jobs/uganda/cfc90f61d61752e1f21e074025956519.json",
         "pagePath": "jobs/uganda/retention-manager-m-kopa/"
       }
@@ -1223,12 +1565,12 @@
           "contentHash": "1259e70f1d2776d349a75ae0221ca89ae372a3f20ccf5f18ff3e95d8cad57d27",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:42.595Z",
+          "checkedAt": "2026-12-10T18:50:26.289Z",
           "flags": []
         },
         "sourceUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu8y/",
         "applicationUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu8y/",
-        "lastCheckedAt": "2026-12-10T03:32:42.595Z",
+        "lastCheckedAt": "2026-12-10T18:50:26.289Z",
         "descriptionPath": "data/jobs/uganda/8ba243c80dd99fe6d1d997c55ab5e076.json",
         "pagePath": "jobs/uganda/sales-marketing-manager-brac-international/"
       }
@@ -1264,14 +1606,90 @@
           "contentHash": "74dd8ab20f8a884539d4462f33af5b3039eab16acfa61170da0863eb8469ed9f",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:44.571Z",
+          "checkedAt": "2026-12-10T18:50:28.133Z",
           "flags": []
         },
         "sourceUrl": "https://careers-chai.icims.com/jobs/15672/senior-associate%2c-sexual%2c-reproductive%2c-maternal-and-newborn-health/job",
         "applicationUrl": "https://careers-chai.icims.com/jobs/15672/senior-associate%2c-sexual%2c-reproductive%2c-maternal-and-newborn-health/job",
-        "lastCheckedAt": "2026-12-10T03:32:44.571Z",
+        "lastCheckedAt": "2026-12-10T18:50:28.133Z",
         "descriptionPath": "data/jobs/uganda/18d9cfd3301b4cd3529cff272d9c5035.json",
         "pagePath": "jobs/uganda/senior-associate-sexual-reproductive-maternal-and-newborn-health-clinton-health-access-initiative/"
+      }
+    },
+    {
+      "id": "reliefweb:https://reliefweb.int/job/4238129/senior-innovation-associate",
+      "slug": "senior-innovation-associate-spark-microgrants",
+      "closedAt": null,
+      "job": {
+        "id": "reliefweb:https://reliefweb.int/job/4238129/senior-innovation-associate",
+        "source": "ReliefWeb (OCHA)",
+        "sourceId": "reliefweb",
+        "sourceType": "humanitarian-rss",
+        "level": "Senior / management",
+        "sector": "NGO & Humanitarian",
+        "title": "Senior Innovation Associate",
+        "employer": "Spark Microgrants",
+        "location": "Ghana, Malawi, Rwanda, Uganda",
+        "district": "Ghana",
+        "workplace": "On-site or field-based",
+        "employmentType": "See official listing",
+        "category": "NGO & Humanitarian",
+        "education": "See official listing",
+        "experience": "See official listing",
+        "publishedAt": "2026-11-12T13:11:24.000Z",
+        "deadline": null,
+        "deadlineStatus": "Check the official deadline",
+        "summary": "Read the employer’s full advert before applying.",
+        "indicators": [],
+        "verification": {
+          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "official-source",
+          "label": "ReliefWeb (OCHA) source",
+          "checkedAt": "2026-12-10T18:50:19.859Z",
+          "flags": []
+        },
+        "sourceUrl": "https://reliefweb.int/job/4238129/senior-innovation-associate",
+        "applicationUrl": "https://reliefweb.int/job/4238129/senior-innovation-associate",
+        "lastCheckedAt": "2026-12-10T18:50:19.859Z",
+        "pagePath": "jobs/uganda/senior-innovation-associate-spark-microgrants/"
+      }
+    },
+    {
+      "id": "reliefweb:https://reliefweb.int/job/4228424/senior-portfolio-manager-ntds",
+      "slug": "senior-portfolio-manager-ntds-christian-blind-mission",
+      "closedAt": null,
+      "job": {
+        "id": "reliefweb:https://reliefweb.int/job/4228424/senior-portfolio-manager-ntds",
+        "source": "ReliefWeb (OCHA)",
+        "sourceId": "reliefweb",
+        "sourceType": "humanitarian-rss",
+        "level": "Senior / management",
+        "sector": "NGO & Humanitarian",
+        "title": "Senior Portfolio Manager, NTDs",
+        "employer": "Christian Blind Mission",
+        "location": "Cameroon, Central African Republic, Ethiopia, Germany, Kenya, Niger, Nigeria, Togo, Uganda, United Kingdom of Great Britain and Northern Ireland, United Republic of Tanzania, United States of America, Zambia",
+        "district": "Cameroon",
+        "workplace": "On-site or field-based",
+        "employmentType": "See official listing",
+        "category": "NGO & Humanitarian",
+        "education": "See official listing",
+        "experience": "See official listing",
+        "publishedAt": "2026-09-04T15:23:43.000Z",
+        "deadline": null,
+        "deadlineStatus": "Check the official deadline",
+        "summary": "Read the employer’s full advert before applying.",
+        "indicators": [],
+        "verification": {
+          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "official-source",
+          "label": "ReliefWeb (OCHA) source",
+          "checkedAt": "2026-12-10T18:50:19.859Z",
+          "flags": []
+        },
+        "sourceUrl": "https://reliefweb.int/job/4228424/senior-portfolio-manager-ntds",
+        "applicationUrl": "https://reliefweb.int/job/4228424/senior-portfolio-manager-ntds",
+        "lastCheckedAt": "2026-12-10T18:50:19.859Z",
+        "pagePath": "jobs/uganda/senior-portfolio-manager-ntds-christian-blind-mission/"
       }
     },
     {
@@ -1305,12 +1723,12 @@
           "contentHash": "39101cb991d16a735e8f9bbe30f9990b329414fb0b6b0868cd23cf327ac5622e",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:42.758Z",
+          "checkedAt": "2026-12-10T18:50:26.759Z",
           "flags": []
         },
         "sourceUrl": "https://job-boards.eu.greenhouse.io/jumia/jobs/5044598101",
         "applicationUrl": "https://job-boards.eu.greenhouse.io/jumia/jobs/5044598101",
-        "lastCheckedAt": "2026-12-10T03:32:42.759Z",
+        "lastCheckedAt": "2026-12-10T18:50:26.759Z",
         "descriptionPath": "data/jobs/uganda/e347f6d397aa8061239c898a4b43b378.json",
         "pagePath": "jobs/uganda/social-media-manager-jumia-full-time-jumia/"
       }
@@ -1346,12 +1764,12 @@
           "contentHash": "332ddd57f91757ed0fb78416a0947d64e6aab984ea2a28f66a8d6bcfee6b2c46",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:39.781Z",
+          "checkedAt": "2026-12-10T18:50:23.838Z",
           "flags": []
         },
         "sourceUrl": "https://oneacrefund.org/vacancies/?gh_jid=8358985",
         "applicationUrl": "https://oneacrefund.org/vacancies/?gh_jid=8358985",
-        "lastCheckedAt": "2026-12-10T03:32:39.781Z",
+        "lastCheckedAt": "2026-12-10T18:50:23.838Z",
         "descriptionPath": "data/jobs/uganda/249bb63ca8d025fa01d5d81ea33ab081.json",
         "pagePath": "jobs/uganda/uganda-agroforestry-lead-fixed-term-one-acre-fund/"
       }
@@ -1387,12 +1805,12 @@
           "contentHash": "ad819cf20a12533b6cd06404b0c5054c0b27d83834157a726d64d110128e87a9",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:39.782Z",
+          "checkedAt": "2026-12-10T18:50:23.839Z",
           "flags": []
         },
         "sourceUrl": "https://oneacrefund.org/vacancies/?gh_jid=8345580",
         "applicationUrl": "https://oneacrefund.org/vacancies/?gh_jid=8345580",
-        "lastCheckedAt": "2026-12-10T03:32:39.782Z",
+        "lastCheckedAt": "2026-12-10T18:50:23.839Z",
         "descriptionPath": "data/jobs/uganda/cd99adbb55749a15177f884337abc3e0.json",
         "pagePath": "jobs/uganda/uganda-field-operations-lead-fixed-term-one-acre-fund/"
       }
@@ -1426,12 +1844,12 @@
           "contentHash": "fb098bff26aac5c2108228520182e6a616f9550dbffadaf8e637b6a6c955ea97",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:39.782Z",
+          "checkedAt": "2026-12-10T18:50:23.840Z",
           "flags": []
         },
         "sourceUrl": "https://oneacrefund.org/vacancies/?gh_jid=8405570",
         "applicationUrl": "https://oneacrefund.org/vacancies/?gh_jid=8405570",
-        "lastCheckedAt": "2026-12-10T03:32:39.782Z",
+        "lastCheckedAt": "2026-12-10T18:50:23.840Z",
         "descriptionPath": "data/jobs/uganda/3d721e8d718de358f96e2d933215ba21.json",
         "pagePath": "jobs/uganda/uganda-head-of-government-relations-and-partnerships-one-acre-fund/"
       }
@@ -1465,12 +1883,12 @@
           "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-10T03:32:45.773Z",
+          "checkedAt": "2026-12-10T18:50:29.710Z",
           "flags": []
         },
         "sourceUrl": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24318",
         "applicationUrl": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24318",
-        "lastCheckedAt": "2026-12-10T03:32:45.773Z",
+        "lastCheckedAt": "2026-12-10T18:50:29.710Z",
         "pagePath": "jobs/uganda/vn-ug-003-2026-senior-driver-g3-kampala-uganda-1-position-international-organization-for-migration/"
       }
     },
@@ -1551,424 +1969,6 @@
         "applicationUrl": "https://drc.ngo/jobs/job?id=177318",
         "lastCheckedAt": "2026-12-08T11:11:44.662Z",
         "pagePath": "jobs/uganda/gender-assistant-danish-refugee-council/"
-      }
-    },
-    {
-      "id": "reliefweb:https://reliefweb.int/job/4215033/cgpp-consultant-roster-outbreak-preparedness-readiness-and-response-polio-eradication-maternal-and-child-health",
-      "slug": "cgpp-consultant-roster-outbreak-preparedness-readiness-and-response-polio-eradication-maternal-and-child-healt",
-      "closedAt": "2026-12-10T03:32:57.670Z",
-      "job": {
-        "id": "reliefweb:https://reliefweb.int/job/4215033/cgpp-consultant-roster-outbreak-preparedness-readiness-and-response-polio-eradication-maternal-and-child-health",
-        "source": "ReliefWeb (OCHA)",
-        "sourceId": "reliefweb",
-        "sourceType": "humanitarian-rss",
-        "level": "Entry level",
-        "sector": "NGO & Humanitarian",
-        "title": "CGPP Consultant Roster: Outbreak Preparedness, Readiness and Response, Polio Eradication, Maternal and Child Health",
-        "employer": "CORE Group",
-        "location": "Democratic Republic of the Congo, Kenya, South Sudan, Thailand, Uganda",
-        "district": "Democratic Republic of the Congo",
-        "workplace": "On-site or field-based",
-        "employmentType": "See official listing",
-        "category": "NGO & Humanitarian",
-        "education": "See official listing",
-        "experience": "See official listing",
-        "publishedAt": "2026-06-08T09:23:11.000Z",
-        "deadline": null,
-        "deadlineStatus": "Check the official deadline",
-        "summary": "Read the employer’s full advert before applying.",
-        "indicators": [],
-        "verification": {
-          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "status": "official-source",
-          "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-09T11:54:37.195Z",
-          "flags": []
-        },
-        "sourceUrl": "https://reliefweb.int/job/4215033/cgpp-consultant-roster-outbreak-preparedness-readiness-and-response-polio-eradication-maternal-and-child-health",
-        "applicationUrl": "https://reliefweb.int/job/4215033/cgpp-consultant-roster-outbreak-preparedness-readiness-and-response-polio-eradication-maternal-and-child-health",
-        "lastCheckedAt": "2026-12-09T11:54:37.195Z",
-        "pagePath": "jobs/uganda/cgpp-consultant-roster-outbreak-preparedness-readiness-and-response-polio-eradication-maternal-and-child-healt/"
-      }
-    },
-    {
-      "id": "reliefweb:https://reliefweb.int/job/4240802/education-technical-coordinator",
-      "slug": "education-technical-coordinator-international-rescue-committee",
-      "closedAt": "2026-12-10T03:32:57.670Z",
-      "job": {
-        "id": "reliefweb:https://reliefweb.int/job/4240802/education-technical-coordinator",
-        "source": "ReliefWeb (OCHA)",
-        "sourceId": "reliefweb",
-        "sourceType": "humanitarian-rss",
-        "level": "Mid level",
-        "sector": "NGO & Humanitarian",
-        "title": "Education Technical Coordinator",
-        "employer": "International Rescue Committee",
-        "location": "Uganda",
-        "district": "Uganda",
-        "workplace": "On-site or field-based",
-        "employmentType": "See official listing",
-        "category": "NGO & Humanitarian",
-        "education": "See official listing",
-        "experience": "See official listing",
-        "publishedAt": "2026-12-01T21:00:05.000Z",
-        "deadline": null,
-        "deadlineStatus": "Check the official deadline",
-        "summary": "Read the employer’s full advert before applying.",
-        "indicators": [],
-        "verification": {
-          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "status": "official-source",
-          "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-09T11:54:37.194Z",
-          "flags": []
-        },
-        "sourceUrl": "https://reliefweb.int/job/4240802/education-technical-coordinator",
-        "applicationUrl": "https://reliefweb.int/job/4240802/education-technical-coordinator",
-        "lastCheckedAt": "2026-12-09T11:54:37.194Z",
-        "pagePath": "jobs/uganda/education-technical-coordinator-international-rescue-committee/"
-      }
-    },
-    {
-      "id": "reliefweb:https://reliefweb.int/job/4240279/regional-communications-coordinator-africa",
-      "slug": "regional-communications-coordinator-africa-malteser-international",
-      "closedAt": "2026-12-10T03:32:57.670Z",
-      "job": {
-        "id": "reliefweb:https://reliefweb.int/job/4240279/regional-communications-coordinator-africa",
-        "source": "ReliefWeb (OCHA)",
-        "sourceId": "reliefweb",
-        "sourceType": "humanitarian-rss",
-        "level": "Mid level",
-        "sector": "NGO & Humanitarian",
-        "title": "Regional Communications Coordinator - Africa",
-        "employer": "Malteser International",
-        "location": "Uganda",
-        "district": "Uganda",
-        "workplace": "On-site or field-based",
-        "employmentType": "See official listing",
-        "category": "NGO & Humanitarian",
-        "education": "See official listing",
-        "experience": "See official listing",
-        "publishedAt": "2026-11-27T10:18:18.000Z",
-        "deadline": null,
-        "deadlineStatus": "Check the official deadline",
-        "summary": "Read the employer’s full advert before applying.",
-        "indicators": [],
-        "verification": {
-          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "status": "official-source",
-          "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-09T11:54:37.195Z",
-          "flags": []
-        },
-        "sourceUrl": "https://reliefweb.int/job/4240279/regional-communications-coordinator-africa",
-        "applicationUrl": "https://reliefweb.int/job/4240279/regional-communications-coordinator-africa",
-        "lastCheckedAt": "2026-12-09T11:54:37.195Z",
-        "pagePath": "jobs/uganda/regional-communications-coordinator-africa-malteser-international/"
-      }
-    },
-    {
-      "id": "reliefweb:https://reliefweb.int/job/4231868/uganda-regional-data-coordinator-fixed-term",
-      "slug": "uganda-regional-data-coordinator-fixed-term-one-acre-fund",
-      "closedAt": "2026-12-10T03:32:57.670Z",
-      "job": {
-        "id": "reliefweb:https://reliefweb.int/job/4231868/uganda-regional-data-coordinator-fixed-term",
-        "source": "ReliefWeb (OCHA)",
-        "sourceId": "reliefweb",
-        "sourceType": "humanitarian-rss",
-        "level": "Mid level",
-        "sector": "NGO & Humanitarian",
-        "title": "Uganda Regional Data Coordinator (Fixed-term)",
-        "employer": "One Acre Fund",
-        "location": "Uganda",
-        "district": "Uganda",
-        "workplace": "On-site or field-based",
-        "employmentType": "See official listing",
-        "category": "NGO & Humanitarian",
-        "education": "See official listing",
-        "experience": "See official listing",
-        "publishedAt": "2026-09-29T14:31:50.000Z",
-        "deadline": null,
-        "deadlineStatus": "Check the official deadline",
-        "summary": "Read the employer’s full advert before applying.",
-        "indicators": [],
-        "verification": {
-          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "status": "official-source",
-          "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-09T11:54:37.195Z",
-          "flags": []
-        },
-        "sourceUrl": "https://reliefweb.int/job/4231868/uganda-regional-data-coordinator-fixed-term",
-        "applicationUrl": "https://reliefweb.int/job/4231868/uganda-regional-data-coordinator-fixed-term",
-        "lastCheckedAt": "2026-12-09T11:54:37.195Z",
-        "pagePath": "jobs/uganda/uganda-regional-data-coordinator-fixed-term-one-acre-fund/"
-      }
-    },
-    {
-      "id": "reliefweb:https://reliefweb.int/job/4239995/deputy-chief-financial-officer",
-      "slug": "deputy-chief-financial-officer-spark-microgrants",
-      "closedAt": "2026-12-10T03:32:57.670Z",
-      "job": {
-        "id": "reliefweb:https://reliefweb.int/job/4239995/deputy-chief-financial-officer",
-        "source": "ReliefWeb (OCHA)",
-        "sourceId": "reliefweb",
-        "sourceType": "humanitarian-rss",
-        "level": "Senior / management",
-        "sector": "NGO & Humanitarian",
-        "title": "Deputy Chief Financial Officer",
-        "employer": "Spark Microgrants",
-        "location": "Ghana, Malawi, Rwanda, Uganda",
-        "district": "Ghana",
-        "workplace": "On-site or field-based",
-        "employmentType": "See official listing",
-        "category": "NGO & Humanitarian",
-        "education": "See official listing",
-        "experience": "See official listing",
-        "publishedAt": "2026-11-25T14:39:39.000Z",
-        "deadline": null,
-        "deadlineStatus": "Check the official deadline",
-        "summary": "Read the employer’s full advert before applying.",
-        "indicators": [],
-        "verification": {
-          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "status": "official-source",
-          "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-09T11:54:37.195Z",
-          "flags": []
-        },
-        "sourceUrl": "https://reliefweb.int/job/4239995/deputy-chief-financial-officer",
-        "applicationUrl": "https://reliefweb.int/job/4239995/deputy-chief-financial-officer",
-        "lastCheckedAt": "2026-12-09T11:54:37.195Z",
-        "pagePath": "jobs/uganda/deputy-chief-financial-officer-spark-microgrants/"
-      }
-    },
-    {
-      "id": "reliefweb:https://reliefweb.int/job/4239944/director-innovation-and-continuous-analytics-assurance-internal-audit",
-      "slug": "director-innovation-and-continuous-analytics-assurance-internal-audit-world-vision",
-      "closedAt": "2026-12-10T03:32:57.670Z",
-      "job": {
-        "id": "reliefweb:https://reliefweb.int/job/4239944/director-innovation-and-continuous-analytics-assurance-internal-audit",
-        "source": "ReliefWeb (OCHA)",
-        "sourceId": "reliefweb",
-        "sourceType": "humanitarian-rss",
-        "level": "Senior / management",
-        "sector": "NGO & Humanitarian",
-        "title": "Director, Innovation and Continuous Analytics & Assurance (Internal Audit)",
-        "employer": "World Vision",
-        "location": "Burundi, Ethiopia, Kenya, Rwanda, Uganda, United Republic of Tanzania",
-        "district": "Burundi",
-        "workplace": "On-site or field-based",
-        "employmentType": "See official listing",
-        "category": "NGO & Humanitarian",
-        "education": "See official listing",
-        "experience": "See official listing",
-        "publishedAt": "2026-11-25T11:23:42.000Z",
-        "deadline": null,
-        "deadlineStatus": "Check the official deadline",
-        "summary": "Read the employer’s full advert before applying.",
-        "indicators": [],
-        "verification": {
-          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "status": "official-source",
-          "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-09T11:54:37.195Z",
-          "flags": []
-        },
-        "sourceUrl": "https://reliefweb.int/job/4239944/director-innovation-and-continuous-analytics-assurance-internal-audit",
-        "applicationUrl": "https://reliefweb.int/job/4239944/director-innovation-and-continuous-analytics-assurance-internal-audit",
-        "lastCheckedAt": "2026-12-09T11:54:37.195Z",
-        "pagePath": "jobs/uganda/director-innovation-and-continuous-analytics-assurance-internal-audit-world-vision/"
-      }
-    },
-    {
-      "id": "reliefweb:https://reliefweb.int/job/4241356/head-programme",
-      "slug": "head-of-programme-danish-refugee-council",
-      "closedAt": "2026-12-10T03:32:57.670Z",
-      "job": {
-        "id": "reliefweb:https://reliefweb.int/job/4241356/head-programme",
-        "source": "ReliefWeb (OCHA)",
-        "sourceId": "reliefweb",
-        "sourceType": "humanitarian-rss",
-        "level": "Senior / management",
-        "sector": "NGO & Humanitarian",
-        "title": "Head of Programme",
-        "employer": "Danish Refugee Council",
-        "location": "Kampala -Uganda Designation of Duty Station: Family Duty Station Start date: 1st February 2027 Salary and conditions will be in accordance with Danish Refugee Council’s Terms of Employment for employees on national or Expatriate contracts, please refer to our website for more details. How to apply Application process All applicants must upload a cover letter and an updated CV (no longer than four pages) in English. Applications sent by email will not be considered. [** https://drc.ngo/jobs/job/?id=177337**](https://drc.ngo/jobs/job/?id=177337) Closing date for applications: 31st December 2026 Interested candidates are encouraged to submit their applications at the earliest opportunity, as applications will be reviewed on a rolling basis. For more information about the Danish Refugee Council, please visit our website drc.ngo . Danish Refugee Council is an equal opportunity employer. We are committed to creating an inclusive and positive work environment based on mutual respect for all employees. All applicants are considered for employment regardless of personal characteristics or attributes.",
-        "district": "Kampala -Uganda Designation of Duty Station: Family Duty Station Start date: 1st February 2027 Salary and conditions will be in accordance with Danish Refugee Council’s Terms of Employment for employees on national or Expatriate contracts",
-        "workplace": "On-site or field-based",
-        "employmentType": "See official listing",
-        "category": "NGO & Humanitarian",
-        "education": "See official listing",
-        "experience": "See official listing",
-        "publishedAt": "2026-12-04T10:41:15.000Z",
-        "deadline": null,
-        "deadlineStatus": "Check the official deadline",
-        "summary": "Read the employer’s full advert before applying.",
-        "indicators": [],
-        "verification": {
-          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "status": "official-source",
-          "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-09T11:54:37.192Z",
-          "flags": []
-        },
-        "sourceUrl": "https://reliefweb.int/job/4241356/head-programme",
-        "applicationUrl": "https://reliefweb.int/job/4241356/head-programme",
-        "lastCheckedAt": "2026-12-09T11:54:37.192Z",
-        "pagePath": "jobs/uganda/head-of-programme-danish-refugee-council/"
-      }
-    },
-    {
-      "id": "reliefweb:https://reliefweb.int/job/4239986/program-design-director",
-      "slug": "program-design-director-spark-microgrants",
-      "closedAt": "2026-12-10T03:32:57.670Z",
-      "job": {
-        "id": "reliefweb:https://reliefweb.int/job/4239986/program-design-director",
-        "source": "ReliefWeb (OCHA)",
-        "sourceId": "reliefweb",
-        "sourceType": "humanitarian-rss",
-        "level": "Senior / management",
-        "sector": "NGO & Humanitarian",
-        "title": "Program Design Director",
-        "employer": "Spark Microgrants",
-        "location": "Ghana, Malawi, Rwanda, Uganda",
-        "district": "Ghana",
-        "workplace": "On-site or field-based",
-        "employmentType": "See official listing",
-        "category": "NGO & Humanitarian",
-        "education": "See official listing",
-        "experience": "See official listing",
-        "publishedAt": "2026-11-25T14:31:50.000Z",
-        "deadline": null,
-        "deadlineStatus": "Check the official deadline",
-        "summary": "Read the employer’s full advert before applying.",
-        "indicators": [],
-        "verification": {
-          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "status": "official-source",
-          "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-09T11:54:37.195Z",
-          "flags": []
-        },
-        "sourceUrl": "https://reliefweb.int/job/4239986/program-design-director",
-        "applicationUrl": "https://reliefweb.int/job/4239986/program-design-director",
-        "lastCheckedAt": "2026-12-09T11:54:37.195Z",
-        "pagePath": "jobs/uganda/program-design-director-spark-microgrants/"
-      }
-    },
-    {
-      "id": "reliefweb:https://reliefweb.int/job/4235139/regional-safety-security-director",
-      "slug": "regional-safety-security-director-international-rescue-committee",
-      "closedAt": "2026-12-10T03:32:57.670Z",
-      "job": {
-        "id": "reliefweb:https://reliefweb.int/job/4235139/regional-safety-security-director",
-        "source": "ReliefWeb (OCHA)",
-        "sourceId": "reliefweb",
-        "sourceType": "humanitarian-rss",
-        "level": "Senior / management",
-        "sector": "NGO & Humanitarian",
-        "title": "Regional Safety & Security Director",
-        "employer": "International Rescue Committee",
-        "location": "Ethiopia, Kenya, Uganda",
-        "district": "Ethiopia",
-        "workplace": "On-site or field-based",
-        "employmentType": "See official listing",
-        "category": "NGO & Humanitarian",
-        "education": "See official listing",
-        "experience": "See official listing",
-        "publishedAt": "2026-10-22T07:20:01.000Z",
-        "deadline": null,
-        "deadlineStatus": "Check the official deadline",
-        "summary": "Read the employer’s full advert before applying.",
-        "indicators": [],
-        "verification": {
-          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "status": "official-source",
-          "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-09T11:54:37.195Z",
-          "flags": []
-        },
-        "sourceUrl": "https://reliefweb.int/job/4235139/regional-safety-security-director",
-        "applicationUrl": "https://reliefweb.int/job/4235139/regional-safety-security-director",
-        "lastCheckedAt": "2026-12-09T11:54:37.195Z",
-        "pagePath": "jobs/uganda/regional-safety-security-director-international-rescue-committee/"
-      }
-    },
-    {
-      "id": "reliefweb:https://reliefweb.int/job/4238129/senior-innovation-associate",
-      "slug": "senior-innovation-associate-spark-microgrants",
-      "closedAt": "2026-12-10T03:32:57.670Z",
-      "job": {
-        "id": "reliefweb:https://reliefweb.int/job/4238129/senior-innovation-associate",
-        "source": "ReliefWeb (OCHA)",
-        "sourceId": "reliefweb",
-        "sourceType": "humanitarian-rss",
-        "level": "Senior / management",
-        "sector": "NGO & Humanitarian",
-        "title": "Senior Innovation Associate",
-        "employer": "Spark Microgrants",
-        "location": "Ghana, Malawi, Rwanda, Uganda",
-        "district": "Ghana",
-        "workplace": "On-site or field-based",
-        "employmentType": "See official listing",
-        "category": "NGO & Humanitarian",
-        "education": "See official listing",
-        "experience": "See official listing",
-        "publishedAt": "2026-11-12T13:11:24.000Z",
-        "deadline": null,
-        "deadlineStatus": "Check the official deadline",
-        "summary": "Read the employer’s full advert before applying.",
-        "indicators": [],
-        "verification": {
-          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "status": "official-source",
-          "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-09T11:54:37.195Z",
-          "flags": []
-        },
-        "sourceUrl": "https://reliefweb.int/job/4238129/senior-innovation-associate",
-        "applicationUrl": "https://reliefweb.int/job/4238129/senior-innovation-associate",
-        "lastCheckedAt": "2026-12-09T11:54:37.195Z",
-        "pagePath": "jobs/uganda/senior-innovation-associate-spark-microgrants/"
-      }
-    },
-    {
-      "id": "reliefweb:https://reliefweb.int/job/4228424/senior-portfolio-manager-ntds",
-      "slug": "senior-portfolio-manager-ntds-christian-blind-mission",
-      "closedAt": "2026-12-10T03:32:57.670Z",
-      "job": {
-        "id": "reliefweb:https://reliefweb.int/job/4228424/senior-portfolio-manager-ntds",
-        "source": "ReliefWeb (OCHA)",
-        "sourceId": "reliefweb",
-        "sourceType": "humanitarian-rss",
-        "level": "Senior / management",
-        "sector": "NGO & Humanitarian",
-        "title": "Senior Portfolio Manager, NTDs",
-        "employer": "Christian Blind Mission",
-        "location": "Cameroon, Central African Republic, Ethiopia, Germany, Kenya, Niger, Nigeria, Togo, Uganda, United Kingdom of Great Britain and Northern Ireland, United Republic of Tanzania, United States of America, Zambia",
-        "district": "Cameroon",
-        "workplace": "On-site or field-based",
-        "employmentType": "See official listing",
-        "category": "NGO & Humanitarian",
-        "education": "See official listing",
-        "experience": "See official listing",
-        "publishedAt": "2026-09-04T15:23:43.000Z",
-        "deadline": null,
-        "deadlineStatus": "Check the official deadline",
-        "summary": "Read the employer’s full advert before applying.",
-        "indicators": [],
-        "verification": {
-          "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "status": "official-source",
-          "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-09T11:54:37.195Z",
-          "flags": []
-        },
-        "sourceUrl": "https://reliefweb.int/job/4228424/senior-portfolio-manager-ntds",
-        "applicationUrl": "https://reliefweb.int/job/4228424/senior-portfolio-manager-ntds",
-        "lastCheckedAt": "2026-12-09T11:54:37.195Z",
-        "pagePath": "jobs/uganda/senior-portfolio-manager-ntds-christian-blind-mission/"
       }
     },
     {
@@ -6063,86 +6063,6 @@
         "applicationUrl": "https://eadb.org/site/assets/files/4227/eadb_manager_procurement_advert_and_jd.pdf",
         "lastCheckedAt": "2026-11-10T15:11:13.806Z",
         "pagePath": "jobs/uganda/manager-procurement-east-african-development-bank/"
-      }
-    },
-    {
-      "id": "m-kopa:5f72226a-412c-4b5f-a647-85c37b1e4ad7",
-      "slug": "finance-manager-uganda-m-kopa",
-      "closedAt": "2026-11-10T15:11:33.460Z",
-      "job": {
-        "id": "m-kopa:5f72226a-412c-4b5f-a647-85c37b1e4ad7",
-        "source": "M-KOPA Careers",
-        "sourceId": "m-kopa",
-        "sourceType": "official-employer",
-        "level": "Senior / management",
-        "sector": "Energy",
-        "title": "Finance Manager - Uganda",
-        "employer": "M-KOPA",
-        "location": "Uganda",
-        "district": "Uganda",
-        "workplace": "On-site or field-based",
-        "employmentType": "Full-time",
-        "category": "Energy",
-        "education": "See official listing",
-        "experience": "See official listing",
-        "publishedAt": "2026-09-24T15:16:51.809+00:00",
-        "deadline": null,
-        "deadlineStatus": "Check the official deadline",
-        "summary": "Finance Manager — M-KOPA Uganda You've built the controls. You've closed the books. You've explained the numbers to boards who didn't want to hear them. But have you ever built financial rigor into a business that's simultaneously scaling, lending, and putting life-changing assets into the hands of millions of customers who've never had access to credit before? That's the quest",
-        "indicators": [],
-        "verification": {
-          "contentHash": "66d3c3109c4173977e2579b828647967591c97e31079f96a1e27859ebe211201",
-          "status": "official-source",
-          "label": "Official employer source",
-          "checkedAt": "2026-11-10T03:46:06.100Z",
-          "flags": []
-        },
-        "sourceUrl": "https://jobs.ashbyhq.com/M-KOPA/5f72226a-412c-4b5f-a647-85c37b1e4ad7",
-        "applicationUrl": "https://jobs.ashbyhq.com/M-KOPA/5f72226a-412c-4b5f-a647-85c37b1e4ad7/application",
-        "lastCheckedAt": "2026-11-10T03:46:06.100Z",
-        "descriptionPath": "data/jobs/uganda/8e9056890687b7f831fb8f4e4dc48dee.json",
-        "pagePath": "jobs/uganda/finance-manager-uganda-m-kopa/"
-      }
-    },
-    {
-      "id": "path:JR2911",
-      "slug": "temporary-research-assistants-data-collectors-to-collect-data-for-the-value-and-preference-study-uganda-path",
-      "closedAt": "2026-11-10T15:11:33.460Z",
-      "job": {
-        "id": "path:JR2911",
-        "source": "PATH Careers",
-        "sourceId": "path",
-        "sourceType": "official-employer",
-        "level": "Senior / management",
-        "sector": "NGO & Humanitarian",
-        "title": "Temporary Research Assistants/Data collectors to collect data for the Value and Preference Study - Uganda",
-        "employer": "PATH",
-        "location": "Uganda",
-        "district": "Uganda",
-        "workplace": "On-site or field-based",
-        "employmentType": "Full-time",
-        "category": "NGO & Humanitarian",
-        "education": "See official listing",
-        "experience": "50 years requested",
-        "publishedAt": "2026-11-09",
-        "deadline": null,
-        "deadlineStatus": "Check the official deadline",
-        "summary": "PATH current employees - please log in and apply Here PATH is a global nonprofit advancing health innovations for the people who need them most. With 50 years of experience, a global team of experts, and trusted partnerships spanning 70+ countries, PATH turns breakthroughs into better health for millions every single year. PATH, in collaboration with the International Community",
-        "indicators": [
-          "50 years of experience"
-        ],
-        "verification": {
-          "contentHash": "78f4f6ea5a329b0d1f943de1a416638d655a6c161ee48dfe08cf5cfefeef2ed0",
-          "status": "official-source",
-          "label": "Official employer source",
-          "checkedAt": "2026-11-10T03:46:06.303Z",
-          "flags": []
-        },
-        "sourceUrl": "https://path.wd1.myworkdayjobs.com/External/job/Uganda-Remote/Temporary-Research-Assistants-Data-collectors-to-collect-data-for-the-Value-and-Preference-Study---Uganda_JR2911",
-        "applicationUrl": "https://path.wd1.myworkdayjobs.com/External/job/Uganda-Remote/Temporary-Research-Assistants-Data-collectors-to-collect-data-for-the-Value-and-Preference-Study---Uganda_JR2911",
-        "lastCheckedAt": "2026-11-10T03:46:06.303Z",
-        "descriptionPath": "data/jobs/uganda/b7072241b11bede987f67a1c52828771.json",
-        "pagePath": "jobs/uganda/temporary-research-assistants-data-collectors-to-collect-data-for-the-value-and-preference-study-uganda-path/"
       }
     }
   ]

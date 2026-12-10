@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T21:00:12.649Z",
+  "updatedAt": "2026-12-10T09:39:06.734Z",
   "entries": [
     {
       "id": "himalayas:20four7va:https://himalayas.app/companies/20four7va/jobs/p-cpt-0025-real-estate-va-for-pooling-purposes",
@@ -84,7 +84,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/00669395084b0d920b5bcc353506a2ef.json",
         "pagePath": "jobs/remote/p-cpt-0025-real-estate-va-for-pooling-purposes-20four7va/"
       }
@@ -171,7 +171,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/818bf6ce449a6bc5d775283498f1cc17.json",
         "pagePath": "jobs/remote/p-cpt-0024-podcast-va-for-pooling-purposes-20four7va/"
       }
@@ -258,7 +258,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/2247125a53bbb596f9ad7d6a52a9420f.json",
         "pagePath": "jobs/remote/join-yiyi-today-teach-english-online-with-yiyionline-yiyienglish/"
       }
@@ -345,100 +345,9 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/e03c5529b2c650f4da7988b89b32980f.json",
         "pagePath": "jobs/remote/teach-english-online-join-yiyi-today-yiyienglish/"
-      }
-    },
-    {
-      "id": "himalayas:clera:https://himalayas.app/companies/clera/jobs/sales-development-associate-5987893139",
-      "slug": "sales-development-associate-clera-2d7fc555",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:clera:https://himalayas.app/companies/clera/jobs/sales-development-associate-5987893139",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/clera/jobs/sales-development-associate-5987893139",
-        "title": "Sales Development Associate",
-        "company": "Clera",
-        "logo": "https://cdn-images.himalayas.app/z11c895bz8deyorqazb0txl3dgfp",
-        "summary": "About the Role Join an early-stage sales team at a data and infrastructure company, working with sales leadership to turn technical interest into commercial opportunities.",
-        "employmentType": "Full-time",
-        "level": "Entry-level",
-        "salary": {
-          "min": 60000,
-          "max": 80000,
-          "currency": "USD",
-          "period": "annual"
-        },
-        "eligibility": {
-          "label": "Worldwide",
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia"
-          ],
-          "countries": [],
-          "confidence": "verified"
-        },
-        "timezoneRestrictions": [
-          -11,
-          -10,
-          -9.5,
-          -9,
-          -8,
-          -7,
-          -6,
-          -5,
-          -4,
-          -3.5,
-          -3,
-          -2,
-          -1,
-          0,
-          1,
-          2,
-          3,
-          3.5,
-          4,
-          4.5,
-          5,
-          5.5,
-          5.75,
-          6,
-          6.5,
-          7,
-          8,
-          8.75,
-          9,
-          9.5,
-          10,
-          10.5,
-          11,
-          12,
-          12.75,
-          13,
-          14
-        ],
-        "publishedAt": "2026-12-04T02:02:20.000Z",
-        "expiresAt": "2027-02-02T02:02:19.000Z",
-        "applicationUrl": "https://himalayas.app/companies/clera/jobs/sales-development-associate-5987893139?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/clera/jobs/sales-development-associate-5987893139",
-        "studentFit": {
-          "score": 83,
-          "reasons": [
-            "Student or entry-level language",
-            "Internship"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
-        "descriptionPath": "data/jobs/remote/2d7fc5552f280331a78e4276875968e5.json",
-        "pagePath": "jobs/remote/sales-development-associate-clera-2d7fc555/"
       }
     },
     {
@@ -522,7 +431,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/268d1f5b9974ccb6fcffaef744d99cf2.json",
         "pagePath": "jobs/remote/entrepreneur-in-residence-intern-ops-focus-finmid/"
       }
@@ -608,7 +517,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/93cfc8bb05a4a4da4dc303568e4e8181.json",
         "pagePath": "jobs/remote/malay-ai-evaluation-specialist-singaporean-dialect-handshake/"
       }
@@ -694,7 +603,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/0b2ea5bfbed3f9241f6adc4e3df826eb.json",
         "pagePath": "jobs/remote/selfies-japan-telus-international-ai-inc/"
       }
@@ -780,7 +689,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/29806577d01f496fc7d2a7155b97b343.json",
         "pagePath": "jobs/remote/selfies-jordan-telus-international-ai-inc/"
       }
@@ -866,7 +775,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/f61725663dd75f8cf7aef2108b6da05a.json",
         "pagePath": "jobs/remote/selfies-georgia-telus-international-ai-inc/"
       }
@@ -952,7 +861,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/317f3ef758eb9b5c0d82c5f372133160.json",
         "pagePath": "jobs/remote/selfies-cyprus-telus-international-ai-inc/"
       }
@@ -1038,7 +947,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/0355e72f22628797902e9ed1ad9dc0dd.json",
         "pagePath": "jobs/remote/selfies-bahrain-telus-international-ai-inc/"
       }
@@ -1124,7 +1033,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/826073e57629cf195147a344ba502437.json",
         "pagePath": "jobs/remote/selfies-azerbaijan-telus-international-ai-inc/"
       }
@@ -1210,7 +1119,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/26fe5a8cf9ae59e545254d9db6a41072.json",
         "pagePath": "jobs/remote/selfies-armenia-telus-international-ai-inc/"
       }
@@ -1296,7 +1205,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/f204c40df3ec6a94c0e12c489aab2aed.json",
         "pagePath": "jobs/remote/selfies-uruguay-telus-international-ai-inc/"
       }
@@ -1382,7 +1291,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/00f7e82138b63773b0330507448dc64f.json",
         "pagePath": "jobs/remote/selfies-suriname-telus-international-ai-inc/"
       }
@@ -1468,439 +1377,9 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/4f91147f39f5ed630bc1d6a4fa94874c.json",
         "pagePath": "jobs/remote/selfies-paraguay-telus-international-ai-inc/"
-      }
-    },
-    {
-      "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-ecuador",
-      "slug": "selfies-ecuador-telus-international-ai-inc",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-ecuador",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-ecuador",
-        "title": "SELFIES- Ecuador",
-        "company": "TELUS International AI Inc",
-        "logo": "https://cdn-images.himalayas.app/omzyubeqs0dlp6huhehruwkpipyy",
-        "summary": "QUICK INCOME IN JUST 30 MINUTES! CLICK HERE TO APPLY AND GET STARTED!",
-        "employmentType": "Part-time",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Worldwide",
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia"
-          ],
-          "countries": [],
-          "confidence": "verified"
-        },
-        "timezoneRestrictions": [
-          -11,
-          -10,
-          -9.5,
-          -9,
-          -8,
-          -7,
-          -6,
-          -5,
-          -4,
-          -3.5,
-          -3,
-          -2,
-          -1,
-          0,
-          1,
-          2,
-          3,
-          3.5,
-          4,
-          4.5,
-          5,
-          5.5,
-          5.75,
-          6,
-          6.5,
-          7,
-          8,
-          8.75,
-          9,
-          9.5,
-          10,
-          10.5,
-          11,
-          12,
-          12.75,
-          13,
-          14
-        ],
-        "publishedAt": "2026-11-26T08:52:01.000Z",
-        "expiresAt": "2026-12-26T08:51:20.000Z",
-        "applicationUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-ecuador?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-ecuador",
-        "studentFit": {
-          "score": 77,
-          "reasons": [
-            "Student or entry-level language",
-            "Part-time"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
-        "descriptionPath": "data/jobs/remote/6e72acfbc16855a8258fa9fc9bd9ac80.json",
-        "pagePath": "jobs/remote/selfies-ecuador-telus-international-ai-inc/"
-      }
-    },
-    {
-      "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-colombia",
-      "slug": "selfies-colombia-telus-international-ai-inc",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-colombia",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-colombia",
-        "title": "SELFIES- Colombia",
-        "company": "TELUS International AI Inc",
-        "logo": "https://cdn-images.himalayas.app/omzyubeqs0dlp6huhehruwkpipyy",
-        "summary": "QUICK INCOME IN JUST 30 MINUTES! CLICK HERE TO APPLY AND GET STARTED!",
-        "employmentType": "Part-time",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Worldwide",
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia"
-          ],
-          "countries": [],
-          "confidence": "verified"
-        },
-        "timezoneRestrictions": [
-          -11,
-          -10,
-          -9.5,
-          -9,
-          -8,
-          -7,
-          -6,
-          -5,
-          -4,
-          -3.5,
-          -3,
-          -2,
-          -1,
-          0,
-          1,
-          2,
-          3,
-          3.5,
-          4,
-          4.5,
-          5,
-          5.5,
-          5.75,
-          6,
-          6.5,
-          7,
-          8,
-          8.75,
-          9,
-          9.5,
-          10,
-          10.5,
-          11,
-          12,
-          12.75,
-          13,
-          14
-        ],
-        "publishedAt": "2026-11-26T08:51:17.000Z",
-        "expiresAt": "2026-12-26T08:47:12.000Z",
-        "applicationUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-colombia?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-colombia",
-        "studentFit": {
-          "score": 77,
-          "reasons": [
-            "Student or entry-level language",
-            "Part-time"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
-        "descriptionPath": "data/jobs/remote/7e06bb8152cf18b1130fa4aeb4a183f5.json",
-        "pagePath": "jobs/remote/selfies-colombia-telus-international-ai-inc/"
-      }
-    },
-    {
-      "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-chile",
-      "slug": "selfies-chile-telus-international-ai-inc",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-chile",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-chile",
-        "title": "SELFIES- Chile",
-        "company": "TELUS International AI Inc",
-        "logo": "https://cdn-images.himalayas.app/omzyubeqs0dlp6huhehruwkpipyy",
-        "summary": "QUICK INCOME IN JUST 30 MINUTES! CLICK HERE TO APPLY AND GET STARTED!",
-        "employmentType": "Part-time",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Worldwide",
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia"
-          ],
-          "countries": [],
-          "confidence": "verified"
-        },
-        "timezoneRestrictions": [
-          -11,
-          -10,
-          -9.5,
-          -9,
-          -8,
-          -7,
-          -6,
-          -5,
-          -4,
-          -3.5,
-          -3,
-          -2,
-          -1,
-          0,
-          1,
-          2,
-          3,
-          3.5,
-          4,
-          4.5,
-          5,
-          5.5,
-          5.75,
-          6,
-          6.5,
-          7,
-          8,
-          8.75,
-          9,
-          9.5,
-          10,
-          10.5,
-          11,
-          12,
-          12.75,
-          13,
-          14
-        ],
-        "publishedAt": "2026-11-26T08:47:09.000Z",
-        "expiresAt": "2026-12-26T08:46:21.000Z",
-        "applicationUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-chile?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-chile",
-        "studentFit": {
-          "score": 77,
-          "reasons": [
-            "Student or entry-level language",
-            "Part-time"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
-        "descriptionPath": "data/jobs/remote/718439e89fb1b51f431cc6337ac6f6e6.json",
-        "pagePath": "jobs/remote/selfies-chile-telus-international-ai-inc/"
-      }
-    },
-    {
-      "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-bolivia",
-      "slug": "selfies-bolivia-telus-international-ai-inc",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-bolivia",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-bolivia",
-        "title": "SELFIES- Bolivia",
-        "company": "TELUS International AI Inc",
-        "logo": "https://cdn-images.himalayas.app/omzyubeqs0dlp6huhehruwkpipyy",
-        "summary": "QUICK INCOME IN JUST 30 MINUTES! CLICK HERE TO APPLY AND GET STARTED!",
-        "employmentType": "Part-time",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Worldwide",
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia"
-          ],
-          "countries": [],
-          "confidence": "verified"
-        },
-        "timezoneRestrictions": [
-          -11,
-          -10,
-          -9.5,
-          -9,
-          -8,
-          -7,
-          -6,
-          -5,
-          -4,
-          -3.5,
-          -3,
-          -2,
-          -1,
-          0,
-          1,
-          2,
-          3,
-          3.5,
-          4,
-          4.5,
-          5,
-          5.5,
-          5.75,
-          6,
-          6.5,
-          7,
-          8,
-          8.75,
-          9,
-          9.5,
-          10,
-          10.5,
-          11,
-          12,
-          12.75,
-          13,
-          14
-        ],
-        "publishedAt": "2026-11-26T08:46:16.000Z",
-        "expiresAt": "2026-12-26T08:45:10.000Z",
-        "applicationUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-bolivia?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-bolivia",
-        "studentFit": {
-          "score": 77,
-          "reasons": [
-            "Student or entry-level language",
-            "Part-time"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
-        "descriptionPath": "data/jobs/remote/5eaad8a44e0459b8b530e360f016be7f.json",
-        "pagePath": "jobs/remote/selfies-bolivia-telus-international-ai-inc/"
-      }
-    },
-    {
-      "id": "himalayas:20four7va:https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
-      "slug": "cpt-11837-executive-operations-virtual-assistant-20four7va",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:20four7va:https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
-        "title": "CPT-11837 Executive & Operations Virtual Assistant",
-        "company": "20four7VA",
-        "logo": "https://cdn-images.himalayas.app/2rcbczwt2akl56mj82q9owndv562",
-        "summary": "APPLICATION INSTRUCTIONS: If you’ve already completed the 20four7VA Recruiting Process—including the Final Interview—or have previously been contracted by a 20four7VA Client, please make sure to apply via the 20four7VA Team Portal for faster processing.",
-        "employmentType": "Contract",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Worldwide",
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia"
-          ],
-          "countries": [],
-          "confidence": "verified"
-        },
-        "timezoneRestrictions": [
-          -11,
-          -10,
-          -9.5,
-          -9,
-          -8,
-          -7,
-          -6,
-          -5,
-          -4,
-          -3.5,
-          -3,
-          -2,
-          -1,
-          0,
-          1,
-          2,
-          3,
-          3.5,
-          4,
-          4.5,
-          5,
-          5.5,
-          5.75,
-          6,
-          6.5,
-          7,
-          8,
-          8.75,
-          9,
-          9.5,
-          10,
-          10.5,
-          11,
-          12,
-          12.75,
-          13,
-          14
-        ],
-        "publishedAt": "2026-12-01T01:59:26.000Z",
-        "expiresAt": "2027-01-30T01:59:25.000Z",
-        "applicationUrl": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
-        "studentFit": {
-          "score": 75,
-          "reasons": [
-            "Student or entry-level language",
-            "Training opportunity"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
-        "descriptionPath": "data/jobs/remote/3b82c3b79c9b7b76ce96608c0577fc40.json",
-        "pagePath": "jobs/remote/cpt-11837-executive-operations-virtual-assistant-20four7va/"
       }
     },
     {
@@ -1984,7 +1463,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/4b105b994b9ca68da6aa75c60ac1547e.json",
         "pagePath": "jobs/remote/cpt-11767-photoshop-graphic-design-photo-production-virtual-assistant-20four7va/"
       }
@@ -2075,7 +1554,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/e923aa046dd8a28ed3ff055b80733307.json",
         "pagePath": "jobs/remote/procurement-clerk-micro1/"
       }
@@ -2166,7 +1645,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/3bb76de9f3f8b3eb96885cc39da1d16b.json",
         "pagePath": "jobs/remote/electronics-sales-associate-micro1/"
       }
@@ -2257,7 +1736,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/66e37c822de69853d22617ffb8b0471c.json",
         "pagePath": "jobs/remote/grocery-store-associate-micro1/"
       }
@@ -2343,7 +1822,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/c4c830c68de641d83f7ac9fb7c7def72.json",
         "pagePath": "jobs/remote/p-cpt-0021-amazon-delivery-service-partner-dsp-for-pooling-purposes-20four7va/"
       }
@@ -2429,7 +1908,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/0861e05f5056782d5f2069b1cc7ea166.json",
         "pagePath": "jobs/remote/cpt-11092-bookkeeping-administrative-support-virtual-assistant-20four7va/"
       }
@@ -2503,8 +1982,8 @@
           13,
           14
         ],
-        "publishedAt": "2026-12-09T13:00:09.000Z",
-        "expiresAt": "2027-01-31T22:32:31.000Z",
+        "publishedAt": "2026-12-10T02:20:16.000Z",
+        "expiresAt": "2027-02-08T02:20:15.000Z",
         "applicationUrl": "https://himalayas.app/companies/micro1/jobs/vehicle-and-equipment-auction-inspector?utm_source=api",
         "sourceUrl": "https://himalayas.app/companies/micro1/jobs/vehicle-and-equipment-auction-inspector",
         "studentFit": {
@@ -2519,7 +1998,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/b8796823fe2ab611264643e7eca36873.json",
         "pagePath": "jobs/remote/vehicle-and-equipment-auction-inspector-micro1/"
       }
@@ -2609,9 +2088,53 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/f31f71012032f4cfb44f7736046e318a.json",
         "pagePath": "jobs/remote/data-annotator-micro1/"
+      }
+    },
+    {
+      "id": "jobicy:159583",
+      "slug": "software-developer-in-observability-canonical",
+      "closedAt": null,
+      "job": {
+        "id": "jobicy:159583",
+        "source": "Jobicy",
+        "sourceId": "159583",
+        "title": "Software Developer in Observability",
+        "company": "Canonical",
+        "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
+        "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+        "employmentType": "Full-time",
+        "level": "Entry-Level, Junior",
+        "salary": null,
+        "eligibility": {
+          "label": "EMEA,  Canada,  USA",
+          "regions": [
+            "africa"
+          ],
+          "countries": [],
+          "confidence": "review"
+        },
+        "publishedAt": "2026-12-08T03:06:02+00:00",
+        "expiresAt": null,
+        "applicationUrl": "https://jobicy.com/jobs/159583-software-developer-in-observability",
+        "sourceUrl": "https://jobicy.com/jobs/159583-software-developer-in-observability",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
+        "descriptionPath": "data/jobs/remote/e3d4bd0ea885e2d65e8cc4a489bca4ec.json",
+        "pagePath": "jobs/remote/software-developer-in-observability-canonical/"
       }
     },
     {
@@ -2699,7 +2222,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/ab6917d41e66884bf639c5109a2f1626.json",
         "pagePath": "jobs/remote/italian-voice-actor-actress-doppiatore-italiano-standard-rai-addestrato-babel-audio/"
       }
@@ -2784,7 +2307,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/0e17a62a289f14d395a5a2b53b506846.json",
         "pagePath": "jobs/remote/native-speakers-for-a-multilingual-voice-recording-transcription-project-summa-linguae-technologies/"
       }
@@ -2869,7 +2392,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/c9a78defd21fdcad04af0349b3a5f7f8.json",
         "pagePath": "jobs/remote/ai-trainer-specialist-alignerr/"
       }
@@ -2954,7 +2477,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/f330a34cf8175b669583f2204cf34b80.json",
         "pagePath": "jobs/remote/ai-data-quality-analyst-alignerr/"
       }
@@ -3039,7 +2562,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/630cb1e4ebfda215bbc91ef7a337d954.json",
         "pagePath": "jobs/remote/video-annotation-specialist-alignerr/"
       }
@@ -3129,7 +2652,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/178c19ed1cde5352ce3c10bba85c641b.json",
         "pagePath": "jobs/remote/parking-compliance-and-citation-review-specialist-micro1/"
       }
@@ -3219,7 +2742,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/dd19aba2ae3565158a9d8b1d6ab07796.json",
         "pagePath": "jobs/remote/parcel-delivery-claims-specialist-micro1/"
       }
@@ -3304,7 +2827,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/958325024ef47e7aa2cd8898355cccda.json",
         "pagePath": "jobs/remote/junior-creative-strategist-growthub-agency/"
       }
@@ -3389,7 +2912,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/d269fe2e47fe5a220a78e8e318cd18c4.json",
         "pagePath": "jobs/remote/entry-level-remote-job-generative-ai-content-reviewer-rise-data-labs/"
       }
@@ -3479,7 +3002,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/0a2cda66d6ab7984da92e0310d6f6c57.json",
         "pagePath": "jobs/remote/hospitality-worker-toast-pos-user-micro1-0a2cda66/"
       }
@@ -3571,7 +3094,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/d29b5d96f1fe0e07994721c99499ba3c.json",
         "pagePath": "jobs/remote/junior-transactional-attorney-micro1/"
       }
@@ -3618,42 +3141,89 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "lastSeenAt": "2026-12-10T09:39:05.722Z",
         "descriptionPath": "data/jobs/remote/8de489ffd63ba68ebfccccb743814866.json",
         "pagePath": "jobs/remote/qa-tester-future-roles-testlio/"
       }
     },
     {
-      "id": "jobicy:159583",
-      "slug": "software-developer-in-observability-canonical",
-      "closedAt": "2026-12-09T21:00:12.649Z",
+      "id": "himalayas:clera:https://himalayas.app/companies/clera/jobs/sales-development-associate-5987893139",
+      "slug": "sales-development-associate-clera-2d7fc555",
+      "closedAt": "2026-12-10T09:39:06.734Z",
       "job": {
-        "id": "jobicy:159583",
-        "source": "Jobicy",
-        "sourceId": "159583",
-        "title": "Software Developer in Observability",
-        "company": "Canonical",
-        "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
-        "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+        "id": "himalayas:clera:https://himalayas.app/companies/clera/jobs/sales-development-associate-5987893139",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/clera/jobs/sales-development-associate-5987893139",
+        "title": "Sales Development Associate",
+        "company": "Clera",
+        "logo": "https://cdn-images.himalayas.app/z11c895bz8deyorqazb0txl3dgfp",
+        "summary": "About the Role Join an early-stage sales team at a data and infrastructure company, working with sales leadership to turn technical interest into commercial opportunities.",
         "employmentType": "Full-time",
-        "level": "Entry-Level, Junior",
-        "salary": null,
+        "level": "Entry-level",
+        "salary": {
+          "min": 60000,
+          "max": 80000,
+          "currency": "USD",
+          "period": "annual"
+        },
         "eligibility": {
-          "label": "EMEA,  Canada,  USA",
+          "label": "Worldwide",
           "regions": [
-            "africa"
+            "africa",
+            "southAmerica",
+            "asia"
           ],
           "countries": [],
-          "confidence": "review"
+          "confidence": "verified"
         },
-        "publishedAt": "2026-12-08T03:06:02+00:00",
-        "expiresAt": null,
-        "applicationUrl": "https://jobicy.com/jobs/159583-software-developer-in-observability",
-        "sourceUrl": "https://jobicy.com/jobs/159583-software-developer-in-observability",
+        "timezoneRestrictions": [
+          -11,
+          -10,
+          -9.5,
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          -4,
+          -3.5,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          3.5,
+          4,
+          4.5,
+          5,
+          5.5,
+          5.75,
+          6,
+          6.5,
+          7,
+          8,
+          8.75,
+          9,
+          9.5,
+          10,
+          10.5,
+          11,
+          12,
+          12.75,
+          13,
+          14
+        ],
+        "publishedAt": "2026-12-04T02:02:20.000Z",
+        "expiresAt": "2027-02-02T02:02:19.000Z",
+        "applicationUrl": "https://himalayas.app/companies/clera/jobs/sales-development-associate-5987893139?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/clera/jobs/sales-development-associate-5987893139",
         "studentFit": {
-          "score": 65,
+          "score": 83,
           "reasons": [
-            "Student or entry-level language"
+            "Student or entry-level language",
+            "Internship"
           ],
           "maxYears": null,
           "evidence": true
@@ -3662,9 +3232,439 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-09T05:47:11.068Z",
-        "descriptionPath": "data/jobs/remote/e3d4bd0ea885e2d65e8cc4a489bca4ec.json",
-        "pagePath": "jobs/remote/software-developer-in-observability-canonical/"
+        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "descriptionPath": "data/jobs/remote/2d7fc5552f280331a78e4276875968e5.json",
+        "pagePath": "jobs/remote/sales-development-associate-clera-2d7fc555/"
+      }
+    },
+    {
+      "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-ecuador",
+      "slug": "selfies-ecuador-telus-international-ai-inc",
+      "closedAt": "2026-12-10T09:39:06.734Z",
+      "job": {
+        "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-ecuador",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-ecuador",
+        "title": "SELFIES- Ecuador",
+        "company": "TELUS International AI Inc",
+        "logo": "https://cdn-images.himalayas.app/omzyubeqs0dlp6huhehruwkpipyy",
+        "summary": "QUICK INCOME IN JUST 30 MINUTES! CLICK HERE TO APPLY AND GET STARTED!",
+        "employmentType": "Part-time",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Worldwide",
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia"
+          ],
+          "countries": [],
+          "confidence": "verified"
+        },
+        "timezoneRestrictions": [
+          -11,
+          -10,
+          -9.5,
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          -4,
+          -3.5,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          3.5,
+          4,
+          4.5,
+          5,
+          5.5,
+          5.75,
+          6,
+          6.5,
+          7,
+          8,
+          8.75,
+          9,
+          9.5,
+          10,
+          10.5,
+          11,
+          12,
+          12.75,
+          13,
+          14
+        ],
+        "publishedAt": "2026-11-26T08:52:01.000Z",
+        "expiresAt": "2026-12-26T08:51:20.000Z",
+        "applicationUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-ecuador?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-ecuador",
+        "studentFit": {
+          "score": 77,
+          "reasons": [
+            "Student or entry-level language",
+            "Part-time"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "descriptionPath": "data/jobs/remote/6e72acfbc16855a8258fa9fc9bd9ac80.json",
+        "pagePath": "jobs/remote/selfies-ecuador-telus-international-ai-inc/"
+      }
+    },
+    {
+      "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-colombia",
+      "slug": "selfies-colombia-telus-international-ai-inc",
+      "closedAt": "2026-12-10T09:39:06.734Z",
+      "job": {
+        "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-colombia",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-colombia",
+        "title": "SELFIES- Colombia",
+        "company": "TELUS International AI Inc",
+        "logo": "https://cdn-images.himalayas.app/omzyubeqs0dlp6huhehruwkpipyy",
+        "summary": "QUICK INCOME IN JUST 30 MINUTES! CLICK HERE TO APPLY AND GET STARTED!",
+        "employmentType": "Part-time",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Worldwide",
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia"
+          ],
+          "countries": [],
+          "confidence": "verified"
+        },
+        "timezoneRestrictions": [
+          -11,
+          -10,
+          -9.5,
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          -4,
+          -3.5,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          3.5,
+          4,
+          4.5,
+          5,
+          5.5,
+          5.75,
+          6,
+          6.5,
+          7,
+          8,
+          8.75,
+          9,
+          9.5,
+          10,
+          10.5,
+          11,
+          12,
+          12.75,
+          13,
+          14
+        ],
+        "publishedAt": "2026-11-26T08:51:17.000Z",
+        "expiresAt": "2026-12-26T08:47:12.000Z",
+        "applicationUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-colombia?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-colombia",
+        "studentFit": {
+          "score": 77,
+          "reasons": [
+            "Student or entry-level language",
+            "Part-time"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "descriptionPath": "data/jobs/remote/7e06bb8152cf18b1130fa4aeb4a183f5.json",
+        "pagePath": "jobs/remote/selfies-colombia-telus-international-ai-inc/"
+      }
+    },
+    {
+      "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-chile",
+      "slug": "selfies-chile-telus-international-ai-inc",
+      "closedAt": "2026-12-10T09:39:06.734Z",
+      "job": {
+        "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-chile",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-chile",
+        "title": "SELFIES- Chile",
+        "company": "TELUS International AI Inc",
+        "logo": "https://cdn-images.himalayas.app/omzyubeqs0dlp6huhehruwkpipyy",
+        "summary": "QUICK INCOME IN JUST 30 MINUTES! CLICK HERE TO APPLY AND GET STARTED!",
+        "employmentType": "Part-time",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Worldwide",
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia"
+          ],
+          "countries": [],
+          "confidence": "verified"
+        },
+        "timezoneRestrictions": [
+          -11,
+          -10,
+          -9.5,
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          -4,
+          -3.5,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          3.5,
+          4,
+          4.5,
+          5,
+          5.5,
+          5.75,
+          6,
+          6.5,
+          7,
+          8,
+          8.75,
+          9,
+          9.5,
+          10,
+          10.5,
+          11,
+          12,
+          12.75,
+          13,
+          14
+        ],
+        "publishedAt": "2026-11-26T08:47:09.000Z",
+        "expiresAt": "2026-12-26T08:46:21.000Z",
+        "applicationUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-chile?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-chile",
+        "studentFit": {
+          "score": 77,
+          "reasons": [
+            "Student or entry-level language",
+            "Part-time"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "descriptionPath": "data/jobs/remote/718439e89fb1b51f431cc6337ac6f6e6.json",
+        "pagePath": "jobs/remote/selfies-chile-telus-international-ai-inc/"
+      }
+    },
+    {
+      "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-bolivia",
+      "slug": "selfies-bolivia-telus-international-ai-inc",
+      "closedAt": "2026-12-10T09:39:06.734Z",
+      "job": {
+        "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-bolivia",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-bolivia",
+        "title": "SELFIES- Bolivia",
+        "company": "TELUS International AI Inc",
+        "logo": "https://cdn-images.himalayas.app/omzyubeqs0dlp6huhehruwkpipyy",
+        "summary": "QUICK INCOME IN JUST 30 MINUTES! CLICK HERE TO APPLY AND GET STARTED!",
+        "employmentType": "Part-time",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Worldwide",
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia"
+          ],
+          "countries": [],
+          "confidence": "verified"
+        },
+        "timezoneRestrictions": [
+          -11,
+          -10,
+          -9.5,
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          -4,
+          -3.5,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          3.5,
+          4,
+          4.5,
+          5,
+          5.5,
+          5.75,
+          6,
+          6.5,
+          7,
+          8,
+          8.75,
+          9,
+          9.5,
+          10,
+          10.5,
+          11,
+          12,
+          12.75,
+          13,
+          14
+        ],
+        "publishedAt": "2026-11-26T08:46:16.000Z",
+        "expiresAt": "2026-12-26T08:45:10.000Z",
+        "applicationUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-bolivia?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-bolivia",
+        "studentFit": {
+          "score": 77,
+          "reasons": [
+            "Student or entry-level language",
+            "Part-time"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "descriptionPath": "data/jobs/remote/5eaad8a44e0459b8b530e360f016be7f.json",
+        "pagePath": "jobs/remote/selfies-bolivia-telus-international-ai-inc/"
+      }
+    },
+    {
+      "id": "himalayas:20four7va:https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
+      "slug": "cpt-11837-executive-operations-virtual-assistant-20four7va",
+      "closedAt": "2026-12-10T09:39:06.734Z",
+      "job": {
+        "id": "himalayas:20four7va:https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
+        "title": "CPT-11837 Executive & Operations Virtual Assistant",
+        "company": "20four7VA",
+        "logo": "https://cdn-images.himalayas.app/2rcbczwt2akl56mj82q9owndv562",
+        "summary": "APPLICATION INSTRUCTIONS: If you’ve already completed the 20four7VA Recruiting Process—including the Final Interview—or have previously been contracted by a 20four7VA Client, please make sure to apply via the 20four7VA Team Portal for faster processing.",
+        "employmentType": "Contract",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Worldwide",
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia"
+          ],
+          "countries": [],
+          "confidence": "verified"
+        },
+        "timezoneRestrictions": [
+          -11,
+          -10,
+          -9.5,
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          -4,
+          -3.5,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          3.5,
+          4,
+          4.5,
+          5,
+          5.5,
+          5.75,
+          6,
+          6.5,
+          7,
+          8,
+          8.75,
+          9,
+          9.5,
+          10,
+          10.5,
+          11,
+          12,
+          12.75,
+          13,
+          14
+        ],
+        "publishedAt": "2026-12-01T01:59:26.000Z",
+        "expiresAt": "2027-01-30T01:59:25.000Z",
+        "applicationUrl": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
+        "studentFit": {
+          "score": 75,
+          "reasons": [
+            "Student or entry-level language",
+            "Training opportunity"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-09T21:00:10.385Z",
+        "descriptionPath": "data/jobs/remote/3b82c3b79c9b7b76ce96608c0577fc40.json",
+        "pagePath": "jobs/remote/cpt-11837-executive-operations-virtual-assistant-20four7va/"
       }
     },
     {

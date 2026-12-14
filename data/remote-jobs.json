@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-13T17:44:52.033Z",
+  "generatedAt": "2026-12-14T07:55:27.619Z",
   "targetRegions": [
     "Africa",
     "South America",
     "Asia"
   ],
-  "jobCount": 35,
+  "jobCount": 33,
   "sources": {
     "Jobicy anywhere": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=anywhere",
     "Jobicy anywhere intern": "ok",
     "Jobicy anywhere junior": "ok",
-    "Jobicy anywhere graduate": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=anywhere&tag=graduate",
+    "Jobicy anywhere graduate": "ok",
     "Jobicy apac": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=apac",
-    "Jobicy apac intern": "ok",
-    "Jobicy apac junior": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=apac&tag=junior",
-    "Jobicy apac graduate": "ok",
+    "Jobicy apac intern": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=apac&tag=intern",
+    "Jobicy apac junior": "ok",
+    "Jobicy apac graduate": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=apac&tag=graduate",
     "Jobicy latam": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=latam",
-    "Jobicy latam intern": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=latam&tag=intern",
+    "Jobicy latam intern": "ok",
     "Jobicy latam junior": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=latam&tag=junior",
     "Jobicy latam graduate": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=latam&tag=graduate",
-    "Jobicy emea": "ok",
+    "Jobicy emea": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=emea",
     "Jobicy emea intern": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=emea&tag=intern",
     "Jobicy emea junior": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=emea&tag=junior",
     "Jobicy emea graduate": "Error: 429 https://jobicy.com/api/v2/remote-jobs?count=200&geo=emea&tag=graduate",
@@ -111,7 +111,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/00669395084b0d920b5bcc353506a2ef.json",
       "pagePath": "jobs/remote/p-cpt-0025-real-estate-va-for-pooling-purposes-20four7va/"
     },
@@ -193,7 +193,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/818bf6ce449a6bc5d775283498f1cc17.json",
       "pagePath": "jobs/remote/p-cpt-0024-podcast-va-for-pooling-purposes-20four7va/"
     },
@@ -275,7 +275,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/2247125a53bbb596f9ad7d6a52a9420f.json",
       "pagePath": "jobs/remote/join-yiyi-today-teach-english-online-with-yiyionline-yiyienglish/"
     },
@@ -357,33 +357,33 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/e03c5529b2c650f4da7988b89b32980f.json",
       "pagePath": "jobs/remote/teach-english-online-join-yiyi-today-yiyienglish/"
     },
     {
-      "id": "jobicy:150371",
+      "id": "jobicy:161093",
       "source": "Jobicy",
-      "sourceId": "150371",
-      "title": "Graduate HR Generalist - APAC",
+      "sourceId": "161093",
+      "title": "Graduate HR Generalist - Americas",
       "company": "Canonical",
       "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
       "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. ",
       "employmentType": "Full-time",
-      "level": "Entry-Level, Junior",
+      "level": "Any",
       "salary": null,
       "eligibility": {
-        "label": "APAC",
+        "label": "LATAM,  Canada,  USA",
         "regions": [
-          "asia"
+          "southAmerica"
         ],
         "countries": [],
         "confidence": "verified"
       },
-      "publishedAt": "2026-12-13T03:28:17+00:00",
+      "publishedAt": "2026-12-11T03:24:22+00:00",
       "expiresAt": null,
-      "applicationUrl": "https://jobicy.com/jobs/150371-graduate-hr-generalist-apac",
-      "sourceUrl": "https://jobicy.com/jobs/150371-graduate-hr-generalist-apac",
+      "applicationUrl": "https://jobicy.com/jobs/161093-graduate-hr-generalist-americas",
+      "sourceUrl": "https://jobicy.com/jobs/161093-graduate-hr-generalist-americas",
       "studentFit": {
         "score": 83,
         "reasons": [
@@ -397,49 +397,9 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
-      "descriptionPath": "data/jobs/remote/b28d72c99d7165c81ca05494a0bd8794.json",
-      "pagePath": "jobs/remote/graduate-hr-generalist-apac-canonical/"
-    },
-    {
-      "id": "jobicy:168135",
-      "source": "Jobicy",
-      "sourceId": "168135",
-      "title": "MSME Business Analyst Intern",
-      "company": "Amar Bank",
-      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/7e8bbc2f5595-221.webp",
-      "summary": "About the Position As an MSME Business Analyst Intern, you will support our team with structured research that feeds into product and business decisions. Responsibilities Conduct benchmarking of business models, pricing, and go-to-market strategies of banks, digital banks, and fi",
-      "employmentType": "Internship",
-      "level": "Entry-Level, Junior",
-      "salary": null,
-      "eligibility": {
-        "label": "APAC",
-        "regions": [
-          "asia"
-        ],
-        "countries": [],
-        "confidence": "verified"
-      },
-      "publishedAt": "2026-12-09T04:09:56+00:00",
-      "expiresAt": null,
-      "applicationUrl": "https://jobicy.com/jobs/168135-msme-business-analyst-intern",
-      "sourceUrl": "https://jobicy.com/jobs/168135-msme-business-analyst-intern",
-      "studentFit": {
-        "score": 83,
-        "reasons": [
-          "Student or entry-level language",
-          "Internship"
-        ],
-        "maxYears": null,
-        "evidence": true
-      },
-      "safety": {
-        "status": "passed",
-        "flags": []
-      },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
-      "descriptionPath": "data/jobs/remote/e65ef8ed413489ed2b4027a226b422fe.json",
-      "pagePath": "jobs/remote/msme-business-analyst-intern-amar-bank/"
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
+      "descriptionPath": "data/jobs/remote/10cdbb2d76ad40c234e89f40ff9e38dd.json",
+      "pagePath": "jobs/remote/graduate-hr-generalist-americas-canonical/"
     },
     {
       "id": "himalayas:finmid:https://himalayas.app/companies/finmid/jobs/entrepreneur-in-residence-intern-ops-focus",
@@ -518,7 +478,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/268d1f5b9974ccb6fcffaef744d99cf2.json",
       "pagePath": "jobs/remote/entrepreneur-in-residence-intern-ops-focus-finmid/"
     },
@@ -599,7 +559,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/93cfc8bb05a4a4da4dc303568e4e8181.json",
       "pagePath": "jobs/remote/malay-ai-evaluation-specialist-singaporean-dialect-handshake/"
     },
@@ -680,7 +640,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/0b2ea5bfbed3f9241f6adc4e3df826eb.json",
       "pagePath": "jobs/remote/selfies-japan-telus-international-ai-inc/"
     },
@@ -761,7 +721,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/29806577d01f496fc7d2a7155b97b343.json",
       "pagePath": "jobs/remote/selfies-jordan-telus-international-ai-inc/"
     },
@@ -842,7 +802,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/f61725663dd75f8cf7aef2108b6da05a.json",
       "pagePath": "jobs/remote/selfies-georgia-telus-international-ai-inc/"
     },
@@ -923,7 +883,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/317f3ef758eb9b5c0d82c5f372133160.json",
       "pagePath": "jobs/remote/selfies-cyprus-telus-international-ai-inc/"
     },
@@ -1004,171 +964,9 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/0355e72f22628797902e9ed1ad9dc0dd.json",
       "pagePath": "jobs/remote/selfies-bahrain-telus-international-ai-inc/"
-    },
-    {
-      "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-azerbaijan",
-      "source": "Himalayas",
-      "sourceId": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-azerbaijan",
-      "title": "SELFIES- Azerbaijan",
-      "company": "TELUS International AI Inc",
-      "logo": "https://cdn-images.himalayas.app/omzyubeqs0dlp6huhehruwkpipyy",
-      "summary": "QUICK INCOME IN JUST 30 MINUTES! CLICK HERE TO APPLY AND GET STARTED!",
-      "employmentType": "Part-time",
-      "level": "Entry-level",
-      "salary": null,
-      "eligibility": {
-        "label": "Worldwide",
-        "regions": [
-          "africa",
-          "southAmerica",
-          "asia"
-        ],
-        "countries": [],
-        "confidence": "verified"
-      },
-      "timezoneRestrictions": [
-        -11,
-        -10,
-        -9.5,
-        -9,
-        -8,
-        -7,
-        -6,
-        -5,
-        -4,
-        -3.5,
-        -3,
-        -2,
-        -1,
-        0,
-        1,
-        2,
-        3,
-        3.5,
-        4,
-        4.5,
-        5,
-        5.5,
-        5.75,
-        6,
-        6.5,
-        7,
-        8,
-        8.75,
-        9,
-        9.5,
-        10,
-        10.5,
-        11,
-        12,
-        12.75,
-        13,
-        14
-      ],
-      "publishedAt": "2026-11-26T11:59:22.000Z",
-      "expiresAt": "2026-12-26T11:58:51.000Z",
-      "applicationUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-azerbaijan?utm_source=api",
-      "sourceUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-azerbaijan",
-      "studentFit": {
-        "score": 77,
-        "reasons": [
-          "Student or entry-level language",
-          "Part-time"
-        ],
-        "maxYears": null,
-        "evidence": true
-      },
-      "safety": {
-        "status": "passed",
-        "flags": []
-      },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
-      "descriptionPath": "data/jobs/remote/826073e57629cf195147a344ba502437.json",
-      "pagePath": "jobs/remote/selfies-azerbaijan-telus-international-ai-inc/"
-    },
-    {
-      "id": "himalayas:telus-international-ai-inc:https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-armenia",
-      "source": "Himalayas",
-      "sourceId": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-armenia",
-      "title": "SELFIES- Armenia",
-      "company": "TELUS International AI Inc",
-      "logo": "https://cdn-images.himalayas.app/omzyubeqs0dlp6huhehruwkpipyy",
-      "summary": "QUICK INCOME IN JUST 30 MINUTES! CLICK HERE TO APPLY AND GET STARTED!",
-      "employmentType": "Part-time",
-      "level": "Entry-level",
-      "salary": null,
-      "eligibility": {
-        "label": "Worldwide",
-        "regions": [
-          "africa",
-          "southAmerica",
-          "asia"
-        ],
-        "countries": [],
-        "confidence": "verified"
-      },
-      "timezoneRestrictions": [
-        -11,
-        -10,
-        -9.5,
-        -9,
-        -8,
-        -7,
-        -6,
-        -5,
-        -4,
-        -3.5,
-        -3,
-        -2,
-        -1,
-        0,
-        1,
-        2,
-        3,
-        3.5,
-        4,
-        4.5,
-        5,
-        5.5,
-        5.75,
-        6,
-        6.5,
-        7,
-        8,
-        8.75,
-        9,
-        9.5,
-        10,
-        10.5,
-        11,
-        12,
-        12.75,
-        13,
-        14
-      ],
-      "publishedAt": "2026-11-26T11:58:39.000Z",
-      "expiresAt": "2026-12-26T11:58:15.000Z",
-      "applicationUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-armenia?utm_source=api",
-      "sourceUrl": "https://himalayas.app/companies/telus-international-ai-inc/jobs/selfies-armenia",
-      "studentFit": {
-        "score": 77,
-        "reasons": [
-          "Student or entry-level language",
-          "Part-time"
-        ],
-        "maxYears": null,
-        "evidence": true
-      },
-      "safety": {
-        "status": "passed",
-        "flags": []
-      },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
-      "descriptionPath": "data/jobs/remote/26fe5a8cf9ae59e545254d9db6a41072.json",
-      "pagePath": "jobs/remote/selfies-armenia-telus-international-ai-inc/"
     },
     {
       "id": "himalayas:20four7va:https://himalayas.app/companies/20four7va/jobs/cpt-11767-photoshop-graphic-design-photo-production-virtual-assistant",
@@ -1247,9 +1045,90 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/4b105b994b9ca68da6aa75c60ac1547e.json",
       "pagePath": "jobs/remote/cpt-11767-photoshop-graphic-design-photo-production-virtual-assistant-20four7va/"
+    },
+    {
+      "id": "himalayas:essence-of-email:https://himalayas.app/companies/essence-of-email/jobs/email-designer-klaviyo",
+      "source": "Himalayas",
+      "sourceId": "https://himalayas.app/companies/essence-of-email/jobs/email-designer-klaviyo",
+      "title": "Email Designer (Klaviyo)",
+      "company": "Essence of Email",
+      "logo": null,
+      "summary": "About us & the role At The Better Creative, we’re all about email design—our one and only focus.",
+      "employmentType": "Full-time",
+      "level": "Entry-level",
+      "salary": null,
+      "eligibility": {
+        "label": "Worldwide",
+        "regions": [
+          "africa",
+          "southAmerica",
+          "asia"
+        ],
+        "countries": [],
+        "confidence": "verified"
+      },
+      "timezoneRestrictions": [
+        -11,
+        -10,
+        -9.5,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3.5,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        3.5,
+        4,
+        4.5,
+        5,
+        5.5,
+        5.75,
+        6,
+        6.5,
+        7,
+        8,
+        8.75,
+        9,
+        9.5,
+        10,
+        10.5,
+        11,
+        12,
+        12.75,
+        13,
+        14
+      ],
+      "publishedAt": "2026-12-14T00:33:31.000Z",
+      "expiresAt": "2027-02-12T00:33:30.000Z",
+      "applicationUrl": "https://himalayas.app/companies/essence-of-email/jobs/email-designer-klaviyo?utm_source=api",
+      "sourceUrl": "https://himalayas.app/companies/essence-of-email/jobs/email-designer-klaviyo",
+      "studentFit": {
+        "score": 73,
+        "reasons": [
+          "Student or entry-level language",
+          "1 years or less"
+        ],
+        "maxYears": 1,
+        "evidence": true
+      },
+      "safety": {
+        "status": "passed",
+        "flags": []
+      },
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
+      "descriptionPath": "data/jobs/remote/459134f8c0828ca7d425a83fe64ad944.json",
+      "pagePath": "jobs/remote/email-designer-klaviyo-essence-of-email/"
     },
     {
       "id": "himalayas:micro1:https://himalayas.app/companies/micro1/jobs/procurement-clerk",
@@ -1333,7 +1212,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/e923aa046dd8a28ed3ff055b80733307.json",
       "pagePath": "jobs/remote/procurement-clerk-micro1/"
     },
@@ -1419,7 +1298,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/3bb76de9f3f8b3eb96885cc39da1d16b.json",
       "pagePath": "jobs/remote/electronics-sales-associate-micro1/"
     },
@@ -1505,7 +1384,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/66e37c822de69853d22617ffb8b0471c.json",
       "pagePath": "jobs/remote/grocery-store-associate-micro1/"
     },
@@ -1586,7 +1465,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/c4c830c68de641d83f7ac9fb7c7def72.json",
       "pagePath": "jobs/remote/p-cpt-0021-amazon-delivery-service-partner-dsp-for-pooling-purposes-20four7va/"
     },
@@ -1667,33 +1546,79 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/0861e05f5056782d5f2069b1cc7ea166.json",
       "pagePath": "jobs/remote/cpt-11092-bookkeeping-administrative-support-virtual-assistant-20four7va/"
     },
     {
-      "id": "jobicy:161675",
-      "source": "Jobicy",
-      "sourceId": "161675",
-      "title": "Junior Ubuntu Software Engineer",
-      "company": "Canonical",
-      "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
-      "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. ",
+      "id": "himalayas:micro1:https://himalayas.app/companies/micro1/jobs/gravador-a-de-videos-com-smartphone-2611831019",
+      "source": "Himalayas",
+      "sourceId": "https://himalayas.app/companies/micro1/jobs/gravador-a-de-videos-com-smartphone-2611831019",
+      "title": "Gravador(a) de Vídeos com Smartphone",
+      "company": "micro1",
+      "logo": "https://cdn-images.himalayas.app/91oa56akgt3qjqc1nh3uoruub40c",
+      "summary": "Título da Vaga: Gravador(a) de Vídeos em Casa Tipo de Contratação: Prestador(a) de Serviços Localização: Remoto – profissionais baseados na América Latina e no Caribe.",
       "employmentType": "Full-time",
-      "level": "Entry-Level, Junior",
-      "salary": null,
+      "level": "Entry-level",
+      "salary": {
+        "min": 6,
+        "max": 6,
+        "currency": "USD",
+        "period": "hourly"
+      },
       "eligibility": {
-        "label": "EMEA,  LATAM,  Canada,  USA",
+        "label": "Worldwide",
         "regions": [
-          "southAmerica"
+          "africa",
+          "southAmerica",
+          "asia"
         ],
         "countries": [],
-        "confidence": "review"
+        "confidence": "verified"
       },
-      "publishedAt": "2026-12-13T03:31:58+00:00",
-      "expiresAt": null,
-      "applicationUrl": "https://jobicy.com/jobs/161675-junior-ubuntu-software-engineer",
-      "sourceUrl": "https://jobicy.com/jobs/161675-junior-ubuntu-software-engineer",
+      "timezoneRestrictions": [
+        -11,
+        -10,
+        -9.5,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3.5,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        3.5,
+        4,
+        4.5,
+        5,
+        5.5,
+        5.75,
+        6,
+        6.5,
+        7,
+        8,
+        8.75,
+        9,
+        9.5,
+        10,
+        10.5,
+        11,
+        12,
+        12.75,
+        13,
+        14
+      ],
+      "publishedAt": "2026-12-14T05:00:34.000Z",
+      "expiresAt": "2027-02-12T05:00:33.000Z",
+      "applicationUrl": "https://himalayas.app/companies/micro1/jobs/gravador-a-de-videos-com-smartphone-2611831019?utm_source=api",
+      "sourceUrl": "https://himalayas.app/companies/micro1/jobs/gravador-a-de-videos-com-smartphone-2611831019",
       "studentFit": {
         "score": 65,
         "reasons": [
@@ -1706,9 +1631,9 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
-      "descriptionPath": "data/jobs/remote/fe91102bcc01037f270c9dd02ee2b711.json",
-      "pagePath": "jobs/remote/junior-ubuntu-software-engineer-canonical/"
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
+      "descriptionPath": "data/jobs/remote/69aa3bdea068dddcb15a5df95a575fd4.json",
+      "pagePath": "jobs/remote/gravador-a-de-videos-com-smartphone-micro1/"
     },
     {
       "id": "himalayas:micro1:https://himalayas.app/companies/micro1/jobs/data-annotator",
@@ -1791,7 +1716,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/f31f71012032f4cfb44f7736046e318a.json",
       "pagePath": "jobs/remote/data-annotator-micro1/"
     },
@@ -1876,7 +1801,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/a702f5ba3bb2c28a1252a114c6b48785.json",
       "pagePath": "jobs/remote/video-data-collector-insta360-x5-or-x6-series-micro1/"
     },
@@ -1961,7 +1886,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/b8796823fe2ab611264643e7eca36873.json",
       "pagePath": "jobs/remote/vehicle-and-equipment-auction-inspector-micro1/"
     },
@@ -2046,7 +1971,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/ab6917d41e66884bf639c5109a2f1626.json",
       "pagePath": "jobs/remote/italian-voice-actor-actress-doppiatore-italiano-standard-rai-addestrato-babel-audio/"
     },
@@ -2126,7 +2051,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/0e17a62a289f14d395a5a2b53b506846.json",
       "pagePath": "jobs/remote/native-speakers-for-a-multilingual-voice-recording-transcription-project-summa-linguae-technologies/"
     },
@@ -2206,7 +2131,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/f330a34cf8175b669583f2204cf34b80.json",
       "pagePath": "jobs/remote/ai-data-quality-analyst-alignerr/"
     },
@@ -2286,7 +2211,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/630cb1e4ebfda215bbc91ef7a337d954.json",
       "pagePath": "jobs/remote/video-annotation-specialist-alignerr/"
     },
@@ -2371,7 +2296,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/178c19ed1cde5352ce3c10bba85c641b.json",
       "pagePath": "jobs/remote/parking-compliance-and-citation-review-specialist-micro1/"
     },
@@ -2456,7 +2381,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/dd19aba2ae3565158a9d8b1d6ab07796.json",
       "pagePath": "jobs/remote/parcel-delivery-claims-specialist-micro1/"
     },
@@ -2536,7 +2461,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/958325024ef47e7aa2cd8898355cccda.json",
       "pagePath": "jobs/remote/junior-creative-strategist-growthub-agency/"
     },
@@ -2616,7 +2541,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/d269fe2e47fe5a220a78e8e318cd18c4.json",
       "pagePath": "jobs/remote/entry-level-remote-job-generative-ai-content-reviewer-rise-data-labs/"
     },
@@ -2701,7 +2626,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/0a2cda66d6ab7984da92e0310d6f6c57.json",
       "pagePath": "jobs/remote/hospitality-worker-toast-pos-user-micro1-0a2cda66/"
     },
@@ -2788,7 +2713,7 @@
         "status": "passed",
         "flags": []
       },
-      "lastSeenAt": "2026-12-13T17:44:52.033Z",
+      "lastSeenAt": "2026-12-14T07:55:27.619Z",
       "descriptionPath": "data/jobs/remote/d29b5d96f1fe0e07994721c99499ba3c.json",
       "pagePath": "jobs/remote/junior-transactional-attorney-micro1/"
     }

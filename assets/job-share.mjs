@@ -4,7 +4,7 @@ import {normalizeDeadline} from './uganda-data.mjs';
 import {checkedDate} from './job-trust.mjs';
 
 // Change this one value when the site moves to pathwayforum.com.
-export const SITE = 'https://torrid2020.github.io/Pathwayforum.com/';
+export const SITE = 'https://pathwayforum.com/';
 export const OG_IMAGE = SITE + 'assets/og-image.png';
 
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));

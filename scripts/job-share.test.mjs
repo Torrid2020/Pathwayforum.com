@@ -15,7 +15,7 @@ const job = {
 };
 
 test('job URLs are absolute and built from the site constant', () => {
-  assert.equal(SITE, 'https://torrid2020.github.io/Pathwayforum.com/');
+  assert.equal(SITE, 'https://pathwayforum.com/');
   assert.equal(jobUrl(job), SITE + 'jobs/uganda/finance-officer-educate/');
   assert.equal(jobUrl({...job, pagePath: '/jobs/x/'}), SITE + 'jobs/x/');
   assert.equal(OG_IMAGE, SITE + 'assets/og-image.png');

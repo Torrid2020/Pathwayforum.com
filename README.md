@@ -4,7 +4,7 @@ A free scholarship and study-guide site by [Rise & Reasons](https://www.youtube.
 
 Scholarships, affordable online degrees, and study abroad guides for BYU-Pathway and online students.
 
-Live site: https://torrid2020.github.io/Pathwayforum.com/
+Live site: https://pathwayforum.com/
 
 ## Structure
 

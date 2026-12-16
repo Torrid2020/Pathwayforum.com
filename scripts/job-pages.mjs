@@ -7,7 +7,7 @@ import {createHash} from 'node:crypto';
 import {renderJobPage} from './job-page-template.mjs';
 import {storeDescriptions} from './job-description-store.mjs';
 import {isRemoved} from './job-removals.mjs';
-export const SITE_URL='https://torrid2020.github.io/Pathwayforum.com/';
+export const SITE_URL='https://pathwayforum.com/';
 export function jobSlug(job){return [job.title,job.employer||job.company].join(' ').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,110).replace(/-$/,'')||'job'}
 export function pageFile(root,board,slug){if(!['uganda','remote'].includes(board)||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug))throw Error('Invalid generated job page path');return path.join(root,'jobs',board,slug,'index.html')}
 export async function generateJobPages(board,jobs,{root=fileURLToPath(new URL('../',import.meta.url)),now=Date.now()}={}){

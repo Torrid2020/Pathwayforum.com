@@ -1,5 +1,5 @@
 export const RELIEFWEB_RSS = 'https://reliefweb.int/jobs/rss.xml?advanced-search=%28C240%29';
-export const JOB_USER_AGENT = 'PathwayForum Jobs/1.0 (+https://torrid2020.github.io/Pathwayforum.com/)';
+export const JOB_USER_AGENT = 'PathwayForum Jobs/1.0 (+https://pathwayforum.com/)';
 const decode = value => String(value || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&apos;|&#39;/g,"'").replace(/&#(x[0-9a-f]+|\d+);/gi,(_,n)=>String.fromCodePoint(n[0].toLowerCase()==='x'?parseInt(n.slice(1),16):+n)).replace(/&amp;/g,'&');
 const plain = value => decode(value).replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
 function field(xml, tag) {return xml.match(new RegExp('<'+tag+'(?:\\s[^>]*)?>([\\s\\S]*?)</'+tag+'>','i'))?.[1] || '';}

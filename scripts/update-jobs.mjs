@@ -35,7 +35,7 @@ function scoreJob(title, body, type, level){
   return {score:Math.max(0,Math.min(100,score)),reasons:[...new Set(reasons)].slice(0,4),maxYears,evidence};
 }
 async function get(url){
-  const response=await fetch(url,{headers:{Accept:"application/json","User-Agent":"PathwayForum Jobs/1.0 (+https://torrid2020.github.io/Pathwayforum.com/)"},signal:AbortSignal.timeout(25000)});
+  const response=await fetch(url,{headers:{Accept:"application/json","User-Agent":"PathwayForum Jobs/1.0 (+https://pathwayforum.com/)"},signal:AbortSignal.timeout(25000)});
   if(!response.ok)throw new Error(response.status+" "+url);
   return response.json();
 }

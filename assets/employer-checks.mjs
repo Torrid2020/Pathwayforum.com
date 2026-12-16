@@ -1,6 +1,6 @@
 // Pure checks shared by the public submission form (browser) and the review scripts (Node).
 // Nothing here makes a network request. The form uses it only to warn; people make the decision.
-export const CONTACT_EMAIL = 'james.torrid1805@gmail.com'; // change here when pathwayforum.com mail exists
+export const CONTACT_EMAIL = 'info@pathwayforum.com'; // the one contact address
 
 export const FREE_MAIL = new Set(['gmail.com','googlemail.com','yahoo.com','yahoo.co.uk','ymail.com','hotmail.com','outlook.com','live.com','msn.com','icloud.com','me.com','aol.com','proton.me','protonmail.com','mail.com','gmx.com','zoho.com','yandex.com','rocketmail.com']);
 

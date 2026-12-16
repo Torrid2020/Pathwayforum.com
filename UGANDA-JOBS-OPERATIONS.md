@@ -58,7 +58,7 @@ UNICEF’s owner approval is listing-scoped because its full-page HTML changes i
 
 ## Employer correction and removal requests
 
-Respond promptly to requests sent to james.torrid1805@gmail.com. Add the exact vacancy ID to data/job-removals.json and run the affected sync; both the listing and its separate description file will be removed and future imports will skip it. Use an ID when an employer hosts several adverts on one URL. Correct source data or reviewed editorial text as appropriate, then commit and push. Detail views carry no ads. Uganda job pages carry Google JobPosting markup only under the rules in "Google job details" below; jobs.html and the remote board stay noindex.
+Respond promptly to requests sent to info@pathwayforum.com. Add the exact vacancy ID to data/job-removals.json and run the affected sync; both the listing and its separate description file will be removed and future imports will skip it. Use an ID when an employer hosts several adverts on one URL. Correct source data or reviewed editorial text as appropriate, then commit and push. Detail views carry no ads. Uganda job pages carry Google JobPosting markup only under the rules in "Google job details" below; jobs.html and the remote board stay noindex.
 
 ## Separate full descriptions
 

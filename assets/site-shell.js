@@ -1,3 +1,7 @@
+// One address only: send visitors from the old GitHub Pages and www addresses to pathwayforum.com.
+if (location.hostname === 'torrid2020.github.io' || location.hostname === 'www.pathwayforum.com') {
+  location.replace('https://pathwayforum.com' + location.pathname.replace(/^\/Pathwayforum\.com(?=\/|$)/, '') + location.search + location.hash);
+}
 (() => {
   const markCards = () => document.querySelectorAll('.job-card[data-id]').forEach(card => {
     if(card.hasAttribute('tabindex')) return;

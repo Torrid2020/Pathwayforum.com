@@ -4,7 +4,7 @@ A free scholarship and study-guide site by [Rise & Reasons](https://www.youtube.
 
 Scholarships, affordable online degrees, and study abroad guides for BYU-Pathway and online students.
 
-Live site: https://pathwayforum.com/
+Live site: https://pathwayforum.com/ (Cloudflare Pages project "pathwayforum"; every push to main deploys, build command `node scripts/build-site.mjs`, output `dist`)
 
 ## Structure
 

@@ -44,13 +44,6 @@ export async function fetchAutomatic(s,io){const {request,json,strip,structuredJ
   for(const j of records){const response=await request(new URL('/recruitment/job-details/'+j.id,r.url).href);let content=await response.text();try{content=JSON.parse(content).html||content}catch{}j.description=strip(content);j.deadline=humanClosing(j.description.match(/(?:deadline|closing date|applications? close)[\s\S]{0,100}/i)?.[0]);if(!j.deadline)throw Error('Makerere advert closing date missing');}
   return records;
  }
- if(s.method==='finca'){
-  if(/<div[^>]*>\s*No jobs found\s*<\/div>/i.test(html))return[];
-  const records=structuredJobs(html).map(j=>fromSchema(j,r.url));
-  const links=linksFrom(html,r.url).filter(l=>new URL(l.url).origin===new URL(r.url).origin&&/\/job(?:s)?\//.test(new URL(l.url).pathname));
-  for(const l of links.slice(0,20)){const t=await(await request(l.url)).text();const js=structuredJobs(t);if(!js.length)throw Error('FINCA advert requires parser review');records.push(...js.map(j=>fromSchema(j,l.url)))}
-  if(!records.length)throw Error('FINCA vacancy list markup not recognised');return records;
- }
  if(s.method==='drc'){
   const records=parseDrcList(html,r.url).filter(j=>isUgandaLocation(j.location));
   for(const j of records){const detail=await(await request(j.sourceUrl)).text();j.description=strip(detail.match(/<h1[^>]*>[\s\S]*?(?=<h2[^>]*>\s*Info|<footer)/i)?.[0]||detail);j.location=strip(detail.match(/Workplace\s*<[^>]*>([\s\S]*?)<\//i)?.[1]||j.location)+', Uganda'}

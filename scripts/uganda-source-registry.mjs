@@ -180,6 +180,14 @@ const more = [
  ['rhsp','Rakai Health Sciences Program','Health','https://www.rhsp.org/jobs','directory'],
  ['rhu','Reproductive Health Uganda','Health','https://www.rhu.or.ug/careers/','directory']
 ];
+// Added 17 December 2026 for beginner-level openings.
+const entryLevel = [
+ ['jcrc','Joint Clinical Research Centre','Health','https://www.jcrc.org.ug/resources/jobs-vacancy-announcements/','jcrc'],
+ ['village-enterprise','Village Enterprise','NGO & Humanitarian','https://villageenterprise.careers.flair.hr/','flair'],
+ ['finance-trust','Finance Trust Bank','Banking','https://www.financetrust.co.ug/careers/','advert-pages'],
+ ['amref','Amref Health Africa','Health','https://amref.org/vacancies/','smartrecruiters','AmrefHealthAfrica4'],
+ ['makchs','Makerere University College of Health Sciences','Education','https://chs.mak.ac.ug/careers','advert-pages']
+];
 const singleIds = new Set(['nssf-uganda',...additions.map(r=>r[0]),...more.filter(r=>r[4]==='rss-advert').map(r=>r[0])]);
 // Listing page plus one request per advert; the value picks out the advert links.
 const advertPages = {
@@ -189,6 +197,8 @@ const advertPages = {
  uwa: '^/jobs/[^/]+',
  'gulu-university': '^/career_opportunity/[^/]+',
  busitema: '^/human-resource/vacancies/[^/]+/?$',
+ 'finance-trust': '^/careers/[^/]+/?$',
+ makchs: '^/careers/[^/]+/?$',
  uetcl: '^/20\\d\\d/\\d\\d/\\d\\d/[^/]+',
  'nssf-uganda': '^/specials/featured-jobs/[^/]+',
  ucaa: '^/(?!available)[^/]*(engineer|officer|manager|trainee|assistant|specialist|director|inspector|technician|accountant|auditor|controller|driver)[^/]*/?$',
@@ -212,5 +222,5 @@ const sourceSettings = {
  // Its Workday job system refuses the updater (HTTP 429), so the public pages are read.
  eacop: {method:'watch'}
 };
-export const employerSources = [...rows,...additions,...more].map(([id,employer,sector,url,method,adapter])=>({id,name:employer+' Careers',employer,sector,url,method,adapter:adapter||null,trust:'official',...(singleIds.has(id)?{singleFetch:true}:{})})).map(source=>advertPages[source.id]?{...source,method:'advert-pages',adapter:advertPages[source.id],singleFetch:false}:source)
+export const employerSources = [...rows,...additions,...more,...entryLevel].map(([id,employer,sector,url,method,adapter])=>({id,name:employer+' Careers',employer,sector,url,method,adapter:adapter||null,trust:'official',...(singleIds.has(id)?{singleFetch:true}:{})})).map(source=>advertPages[source.id]?{...source,method:'advert-pages',adapter:advertPages[source.id],singleFetch:false}:source)
   .map(source=>sourceSettings[source.id]?{...source,singleFetch:false,...sourceSettings[source.id]}:source);

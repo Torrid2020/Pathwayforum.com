@@ -33,10 +33,20 @@ function setOptions(id, values) {
   element.innerHTML = first + [...new Set(values.filter(Boolean))].sort().map((value) => `<option value="${esc(value)}">${esc(value)}</option>`).join("");
 }
 
+const BEGINNER = ['Internship / trainee', 'Entry level'];
+let beginnerOnly = false;
+function setBeginner(on) {
+  beginnerOnly = on;
+  const button = $('#beginner');
+  button.setAttribute('aria-pressed', String(on));
+  button.classList.toggle('secondary', !on);
+}
+
 function filtered() {
   const query = $("#query").value.trim().toLowerCase();
   return jobs.filter((job) =>
     (!showSaved || saved.has(job.id)) &&
+    (!beginnerOnly || BEGINNER.includes(job.level)) &&
     (!$('#level').value || job.level === $('#level').value) &&
     (!$("#sector").value || ($("#sector").value==="NGO & Humanitarian" ? job.sector==="NGO & Humanitarian" : job.sector!=="NGO & Humanitarian")) &&
     (!query || `${job.title} ${job.employer} ${job.summary}`.toLowerCase().includes(query)) &&
@@ -50,6 +60,7 @@ bindCardShares(document.querySelector('#grid'));
 function render() {
   const list = filtered();
   $("#count").textContent = list.length;
+  $("#beginner-count").textContent = jobs.filter((job) => BEGINNER.includes(job.level)).length;
   $("#count-noun").textContent=list.length===1?"job":"jobs";
   $("#grid").innerHTML = list.length ? list.map((job) => `
     <article class="card">
@@ -110,6 +121,13 @@ function closeDetail(push = true) {
 }
 
 ["query", "district", "category", "type", "sector", "level", "sort"].forEach((id) => $("#" + id).addEventListener(id === "query" ? "input" : "change", render));
+$("#beginner").addEventListener("click", () => {
+  setBeginner(!beginnerOnly);
+  if (beginnerOnly) $("#level").value = "";
+  render();
+});
+// Choosing a level from the list replaces the button's filter.
+$("#level").addEventListener("change", () => { setBeginner(false); render(); });
 $("#saved-toggle").addEventListener("click", (event) => {
   showSaved = !showSaved;
   event.currentTarget.classList.toggle("active", showSaved);

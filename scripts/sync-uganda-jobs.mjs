@@ -6,6 +6,7 @@ import {applyReviewDecision} from './uganda-review-decisions.mjs';
 import {isUgandaLocation,ugandaDistrict} from '../assets/uganda-locations.mjs';
 import {reliefWebDuplicate,JOB_USER_AGENT} from './uganda-reliefweb.mjs';
 import {normalizeDeadline,cleanLocation} from '../assets/uganda-data.mjs';
+import {isRoster,shortLocation} from './uganda-tidy.mjs';
 import {stampFirstSeen} from './uganda-first-seen.mjs';
 import {inferLevel,compareUgandaJobs} from '../assets/uganda-levels.mjs';
 import fs from "node:fs/promises";
@@ -254,7 +255,8 @@ async function main() {
   const deduped = [...unique.values()].map(job=>({...job,level:!job.level||job.level==='Not stated'?inferLevel(job):job.level}));
   const removals=await loadRemovals();
   const decided=deduped.filter(job=>!isRemoved(job,removals)).map(job=>applyReviewDecision(job,decisions));
-  const open = decided.filter(job => job.verification.status === "official-source" && (!job.deadline||Date.parse(job.deadline)>Date.now()));
+  const open = decided.filter(job => job.verification.status === "official-source" && (!job.deadline||Date.parse(job.deadline)>Date.now()) && !isRoster(job.title))
+    .map(job => ({...job, location: shortLocation(job.location)}));
   let seenBefore={};try{seenBefore=JSON.parse(await fs.readFile(SEEN,'utf8'))}catch{}
   const seen=stampFirstSeen(open,seenBefore,now);
   let jobs = seen.jobs.sort(compareUgandaJobs);

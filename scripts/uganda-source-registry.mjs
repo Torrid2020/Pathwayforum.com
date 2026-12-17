@@ -190,6 +190,17 @@ const advertPages = {
  'gulu-university': '^/career_opportunity/[^/]+',
  busitema: '^/human-resource/vacancies/[^/]+/?$',
  uetcl: '^/20\\d\\d/\\d\\d/\\d\\d/[^/]+',
- 'nssf-uganda': '^/specials/featured-jobs/[^/]+'
+ 'nssf-uganda': '^/specials/featured-jobs/[^/]+',
+ ucaa: '^/(?!available)[^/]*(engineer|officer|manager|trainee|assistant|specialist|director|inspector|technician|accountant|auditor|controller|driver)[^/]*/?$',
+ centenary: '^/cente-careers/[^/]+',
+ // UNICEF bars automated keyword searches, so its site map is read instead.
+ unicef: '^/jobs/[^/]*(uganda|kampala|gulu|moroto|mbarara|arua|entebbe|karamoja)'
 };
-export const employerSources = [...rows,...additions,...more].map(([id,employer,sector,url,method,adapter])=>({id,name:employer+' Careers',employer,sector,url,method,adapter:adapter||null,trust:'official',...(singleIds.has(id)?{singleFetch:true}:{})})).map(source=>advertPages[source.id]?{...source,method:'advert-pages',adapter:advertPages[source.id],singleFetch:false}:source);
+const sourceSettings = {
+ centenary: {url:'https://www.centenarybank.co.ug/cente-careers', slugTitle:true},
+ unicef: {url:'https://jobs.unicef.org/jobs/search', listing:'https://jobs.unicef.org/sitemap.xml', pause:5000},
+ ucu: {method:'ucu'},
+ 'pearl-bank': {method:'pearl', adapter:undefined}
+};
+export const employerSources = [...rows,...additions,...more].map(([id,employer,sector,url,method,adapter])=>({id,name:employer+' Careers',employer,sector,url,method,adapter:adapter||null,trust:'official',...(singleIds.has(id)?{singleFetch:true}:{})})).map(source=>advertPages[source.id]?{...source,method:'advert-pages',adapter:advertPages[source.id],singleFetch:false}:source)
+  .map(source=>sourceSettings[source.id]?{...source,singleFetch:false,...sourceSettings[source.id]}:source);

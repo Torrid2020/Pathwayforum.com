@@ -19,5 +19,5 @@ test('UCAA parses superscript ordinal dates and explicit dates from application 
 });
 test('Diageo and PATH use the existing official Workday adapter',()=>{
  for(const id of ['diageo','path']){const s=employerSources.find(s=>s.id===id);assert.equal(s.method,'workday');assert.match(s.adapter,/myworkdayjobs\.com\//)}
- assert.equal(employerSources.find(s=>s.id==='ucaa').method,'ucaa');
+ assert.equal(employerSources.find(s=>s.id==='ucaa').method,'advert-pages');
 });

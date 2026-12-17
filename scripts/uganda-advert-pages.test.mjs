@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {advertLinks,parseAdvert,fetchAdvertPages,firstDate} from './uganda-advert-pages.mjs';
+import {advertLinks,parseAdvert,fetchAdvertPages,firstDate,fetchUcu,fetchPearl} from './uganda-advert-pages.mjs';
 import {stampFirstSeen} from './uganda-first-seen.mjs';
 const now=Date.parse('2026-12-17T00:00:00Z');
 const page=body=>'<html><h1>Finance Officer</h1><body>'+body+'</body></html>';
@@ -30,4 +30,34 @@ test('a job keeps its first-seen date while a source is missing for a day',()=>{
   const gap=stampFirstSeen([],one.registry,new Date('2026-12-02T00:00:00Z'));
   const back=stampFirstSeen([job],gap.registry,new Date('2026-12-03T00:00:00Z'));
   assert.equal(back.jobs[0].firstSeenAt,'2026-12-01T00:00:00.000Z');
+});
+
+test('reads a site map listing and day-first dates, and names a job from its address',()=>{
+  const map='<urlset><url><loc>https://jobs.unicef.org/jobs/officer-kampala-uganda</loc></url><url><loc>https://jobs.unicef.org/jobs/officer-zagreb</loc></url></urlset>';
+  assert.equal(advertLinks(map,'https://jobs.unicef.org/sitemap.xml','^/jobs/[^/]*(uganda|kampala)').length,1);
+  assert.equal(firstDate('Deadline for submission is 13/11/2026 at 05:00PM'),'2026-11-13');
+  const job=parseAdvert('<h2>Careers</h2>Deadline for submission is 13/01/2027',{url:'https://example.org/careers/chief-manager-public-sector',label:'Read More'},{now,fromSlug:true});
+  assert.equal(job.title,'Chief Manager Public Sector');
+});
+test('UCU feed keeps only running adverts that have not closed',async()=>{
+  const rows=[{id:1,title:'Software Developer',location:'MAIN CAMPUS',advertStatus:'RUNNING',closingDate:now+86400000,jobLink:'https://alpha.ucu.ac.ug/careers/K1'},{id:2,title:'Old',advertStatus:'RUNNING',closingDate:now-1},{id:3,title:'Draft',advertStatus:'CLOSED',closingDate:now+86400000}];
+  const records=await fetchUcu({url:'https://alpha.ucu.ac.ug/careers'},{request:async()=>({json:async()=>rows}),now});
+  assert.deepEqual(records.map(r=>[r.title,r.location]),[['Software Developer','Mukono, Uganda']]);
+});
+test('Pearl Bank pairs each title with its deadline and advert',async()=>{
+  const box=t=>'<h3 class="elementor-icon-box-title"><span> '+t+' </span></h3>';
+  const one=(t,d,f)=>box(t)+box('Deadline: '+d)+'<a href="https://www.pearlbank.co.ug/wp-content/uploads/'+f+'.pdf">View</a>';
+  const html=one('FINANCIAL CONTROLLER','15th December 2026','a')+one('CREDIT OFFICER','30th January 2027','b');
+  const records=await fetchPearl({url:'https://www.pearlbank.co.ug/careers/'},{request:async()=>({text:async()=>html}),now});
+  assert.deepEqual(records.map(r=>r.title),['Credit Officer']);assert.equal(records.recordsRead,2);
+});
+
+test('a bot check is reported as unread, never as a closed advert',async()=>{
+  const list='<a href="/jobs/a/">Officer A</a>';
+  const request=async url=>url.endsWith('careers/')?{text:async()=>list}:{status:202,text:async()=>''};
+  await assert.rejects(fetchAdvertPages({url:'https://example.org/careers/',adapter:'^/jobs/[^/]+'},{request,now,pause:0}),/could not be read/);
+});
+test('keeps dashes that are part of a job title',()=>{
+  const job=parseAdvert('<title>National Consultant - Solar Engineering - Uganda</title>Deadline: 30 January 2027',{url:'https://example.org/jobs/x',label:''},{now});
+  assert.equal(job.title,'National Consultant - Solar Engineering');
 });

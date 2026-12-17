@@ -10,7 +10,9 @@ const plain=html=>he.decode(clean(html).replace(/<[^>]*>/g,' ')).replace(/\s+/g,
 
 export function advertLinks(html,base,pattern){
  const match=new RegExp(pattern,'i'),host=new URL(base).hostname.replace(/^www\./,''),found=new Map();
- for(const [,href,label]of clean(html).matchAll(/<a\b[^>]*href\s*=\s*["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/gi)){
+ const anchors=[...clean(html).matchAll(/<a\b[^>]*href\s*=\s*["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/gi)];
+ const mapped=[...String(html).matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/gi)].map(m=>[m[0],m[1],'']);
+ for(const [,href,label]of [...anchors,...mapped]){
   let url;try{url=new URL(he.decode(href),base)}catch{continue}
   if(url.hostname.replace(/^www\./,'')!==host||!match.test(url.pathname)||/general-requirement/i.test(url.pathname))continue;
   url.protocol='https:';
@@ -25,7 +27,7 @@ const NOT_A_JOB=/scholarship|fellowship program|mobility|admission|tender|\bbids
 
 function titleOf(html,label){
  const heading=plain(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]);
- const tab=plain(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]).split(/\s+[|–—-]\s+/)[0];
+ const tab=plain(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]).replace(/\s+[|–—-]\s+[^|–—-]*$/,'');
  let title=[label,heading,tab].find(t=>t&&t.length>=4&&t.length<=160&&!GENERIC.test(t))||'';
  title=title.replace(/^(?:(?:external |internal )?job advert(?:isement)?|position (?:for|of)|advert(?:isement)? for)\b\s*(?:[-–:]\s*)?(?=[A-Za-z(])/i,'').trim();
  if(title&&!/[a-z]/.test(title))title=title.toLowerCase().replace(/\b[a-z]/g,c=>c.toUpperCase());
@@ -40,7 +42,8 @@ export function firstDate(text){
   [new RegExp('(\\d{1,2})\\s*(?:st|nd|rd|th)?\\s*(?:of\\s+)?\\b'+MONTH+'\\b\\.?,?\\s*(20\\d\\d)','i'),m=>[m[3],m[2],m[1]]],
   [new RegExp('\\b'+MONTH+'\\b\\.?\\s+(\\d{1,2})\\s*(?:st|nd|rd|th)?,?\\s*(20\\d\\d)','i'),m=>[m[3],m[1],m[2]]],
   [/(20\d\d)-(\d\d)-(\d\d)/,m=>[m[1],+m[2],m[3]]],
-  [/\b(?:mon|tue|wed|thu|fri|sat|sun),\s*(\d\d)\/(\d\d)\/(20\d\d)/i,m=>[m[3],+m[1],m[2]]]
+  [/\b(?:mon|tue|wed|thu|fri|sat|sun),\s*(\d\d)\/(\d\d)\/(20\d\d)/i,m=>[m[3],+m[1],m[2]]],
+  [/\b(\d{1,2})\/(\d{1,2})\/(20\d\d)\b/,m=>[m[3],+m[2],m[1]]]
  ];
  const hits=patterns.flatMap(([pattern,parts])=>{const m=String(text).match(pattern);return m?[{at:m.index,parts:parts(m)}]:[]}).sort((a,b)=>a.at-b.at);
  for(const {parts:[year,month,day]}of hits){
@@ -56,25 +59,29 @@ function after(text,keyword){
  return null;
 }
 
-export function parseAdvert(raw,link,{now=Date.now()}={}){
- const html=clean(raw),text=plain(html),title=titleOf(html,link.label);
+const slugTitle=url=>decodeURIComponent(new URL(url).pathname.replace(/\/+$/,'').split('/').pop()).replace(/[-_]+/g,' ').replace(/\b[a-z]/g,c=>c.toUpperCase());
+
+export function parseAdvert(raw,link,{now=Date.now(),fromSlug=false}={}){
+ const html=clean(raw),text=plain(html);
+ const title=(fromSlug?slugTitle(link.url):titleOf(html,link.label)).replace(/,?\s*#\d{4,}.*$/,'');
  if(!title||NOT_A_JOB.test(title))return null;
- const closes=after(text,/closing date|deadline|applications? (?:close|should reach|must be received|must reach)|not later than|on or before|apply by/gi);
+ const closes=after(text,/closing date|closing at|deadline(?: for submission)?|applications? (?:close|should reach|must be received|must reach)|not later than|close of business|on or before|apply by/gi);
  const posted=after(text,/posted date|date of advert|date posted/gi)
   ||String(raw).match(/article:published_time["'][^>]*content=["'](20\d\d-\d\d-\d\d)/i)?.[1]
+  ||String(raw).match(/"datePosted"\s*:\s*"(20\d\d-\d\d-\d\d)/)?.[1]
   ||new URL(link.url).pathname.match(/\/(20\d\d)\/(\d\d)\/(\d\d)\//)?.slice(1).join('-')||null;
  const deadline=closes?closes+'T20:59:59.000Z':null;
  if(deadline){if(Date.parse(deadline)<=now||Date.parse(deadline)>now+200*DAY)return null}
  else if(!posted||Date.parse(posted)<now-30*DAY||Date.parse(posted)>now+DAY)return null;
  const station=text.match(/(?:[Dd]uty [Ss]tation|DUTY STATION|[Ll]ocation)\s*:?\s*([A-Z][A-Za-z]+(?: Portal)?)/)?.[1];
- const town=station&&isUgandaLocation(station)?ugandaDistrict(station):'Uganda';
+ const town=station&&isUgandaLocation(station)?ugandaDistrict(station):ugandaDistrict(title);
  return {id:link.url,title,location:town==='Uganda'?'Uganda':town+', Uganda',deadline,publishedAt:posted?posted+'T00:00:00.000Z':null,
   description:'Read the official advert for requirements and how to apply.',fullDescription:null,sourceUrl:link.url,applicationUrl:link.url};
 }
 
 export async function fetchAdvertPages(source,{request,now=Date.now(),pause=1000}){
- const listing=await request(source.url),html=await listing.text();
- const links=advertLinks(html,source.url,source.adapter).slice(0,LIMIT);
+ const listing=await request(source.listing||source.url),html=await listing.text();
+ const links=advertLinks(html,source.listing||source.url,source.adapter).slice(0,LIMIT);
  if(!links.length){
   const none=/no (?:current |open )?(?:jobs|vacancies|positions|opportunities)/i.test(plain(html));
   return Object.assign([],{recordsRead:0,manualReview:!none,note:none?'Official careers page reports no open positions.':'No advert links found on the careers page today.'});
@@ -82,9 +89,48 @@ export async function fetchAdvertPages(source,{request,now=Date.now(),pause=1000
  const records=[];let failed=0;
  for(const link of links){
   await new Promise(resolve=>setTimeout(resolve,pause));
-  try{const record=parseAdvert(await(await request(link.url)).text(),link,{now});if(record)records.push(record)}
+  try{
+   const response=await request(link.url),body=await response.text();
+   // A bot check answers 202 with no page. That is unread, not closed, and is not worked around.
+   if(response.status===202||!body.trim())throw Error('No page returned');
+   const record=parseAdvert(body,link,{now,fromSlug:source.slugTitle});if(record)records.push(record)
+  }
   catch{failed++}
  }
  if(failed===links.length)throw Error('Advert pages could not be read ('+failed+' of '+links.length+')');
  return Object.assign(records,{recordsRead:links.length,note:links.length+' adverts opened; '+records.length+' still open'+(failed?'; '+failed+' could not be read':'')+'.'});
+}
+
+// Uganda Christian University publishes its open vacancies as a public JSON feed.
+const UCU_CAMPUS={'main campus':'Mukono'};
+export async function fetchUcu(source,{request,now=Date.now()}){
+ const rows=await(await request('https://alpha.ucu.ac.ug/career-api/auth/get-vacancies')).json();
+ if(!Array.isArray(rows))throw Error('UCU vacancy feed changed');
+ const records=rows.filter(v=>v.advertStatus==='RUNNING'&&v.title&&v.closingDate>now).map(v=>{
+  const campus=String(v.location||'').trim(),town=UCU_CAMPUS[campus.toLowerCase()]||ugandaDistrict(campus);
+  const url=String(v.jobLink||'').startsWith('https://alpha.ucu.ac.ug/')?v.jobLink:source.url;
+  return {id:String(v.id),title:plain(v.title),location:town==='Uganda'?'Uganda':town+', Uganda',employmentType:v.jobType||undefined,
+   deadline:new Date(v.closingDate).toISOString(),publishedAt:v.postingDate?new Date(v.postingDate).toISOString():null,
+   description:String(v.jobDescrition||'')+String(v.applicationMethod||''),sourceUrl:url,applicationUrl:url};
+ });
+ return Object.assign(records,{recordsRead:rows.length,note:'Official vacancy feed read; '+records.length+' open.'});
+}
+
+// Pearl Bank shows each job as a title, a "Deadline:" line and a button to the advert PDF.
+export async function fetchPearl(source,{request,now=Date.now()}){
+ const html=clean(await(await request(source.url)).text());
+ const parts=[...html.matchAll(/class="elementor-icon-box-title"[^>]*>([\s\S]*?)<\/h\d>|href="(https:\/\/www\.pearlbank\.co\.ug\/[^"]+\.pdf)"/gi)]
+  .map(m=>m[2]?{url:m[2]}:{text:plain(m[1])});
+ const records=[];let listed=0;
+ parts.forEach((part,at)=>{
+  if(!/^deadline\s*:/i.test(part.text||''))return;
+  const title=parts[at-1]?.text,url=parts[at+1]?.url,closes=firstDate(part.text);
+  if(!title||!url||!closes)return;
+  listed++;
+  const deadline=closes+'T20:59:59.000Z';
+  if(Date.parse(deadline)<=now)return;
+  records.push({id:url,title:title===title.toUpperCase()?title.toLowerCase().replace(/\b[a-z]/g,c=>c.toUpperCase()):title,location:'Uganda',deadline,
+   publishedAt:null,description:'Read the official advert for requirements and how to apply.',fullDescription:null,sourceUrl:url,applicationUrl:url});
+ });
+ return Object.assign(records,{recordsRead:listed,manualReview:!listed,note:listed?listed+' adverts listed; '+records.length+' still open.':'No adverts in the expected layout on the careers page.'});
 }

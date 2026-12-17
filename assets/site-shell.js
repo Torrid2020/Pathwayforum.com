@@ -18,9 +18,13 @@ if (location.hostname === 'torrid2020.github.io' || location.hostname === 'www.p
   const setOpen = (open) => {
     nav.classList.toggle("open", open);
     menu.setAttribute("aria-expanded", String(open));
+    menu.textContent = open ? "Close" : "Menu";
   };
   menu.addEventListener("click", () => setOpen(!nav.classList.contains("open")));
   nav.addEventListener("click", (event) => { if (event.target.closest("a")) setOpen(false); });
+  document.addEventListener("click", (event) => {
+    if (nav.classList.contains("open") && !nav.contains(event.target) && !menu.contains(event.target)) { event.preventDefault(); event.stopPropagation(); setOpen(false); }
+  }, true);
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && nav.classList.contains("open")) {
       setOpen(false);

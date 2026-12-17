@@ -3,73 +3,80 @@
   "lastSupplied": "2026-11-19",
   "failingSince": "2026-11-21T02:45:28.333Z"
  },
- "givedirectly": {
-  "lastSupplied": "2026-12-17"
+ "nssf-uganda": {
+  "lastSupplied": "2026-11-03",
+  "failingSince": "2026-12-17T04:30:40.502Z"
+ },
+ "mtn-uganda": {
+  "lastSupplied": "2026-12-11"
+ },
+ "uganda-airlines": {
+  "lastSupplied": "2026-12-09"
  },
  "stanbic": {
   "lastSupplied": "2026-12-08"
+ },
+ "absa": {
+  "lastSupplied": "2026-11-03",
+  "failingSince": "2026-12-17T05:18:15.370Z"
  },
  "brac-bank": {
   "lastSupplied": "2026-12-04",
   "failingSince": "2026-12-17T04:34:09.962Z"
  },
- "mtn-uganda": {
-  "lastSupplied": "2026-12-11"
+ "world-vision": {
+  "lastSupplied": "2026-12-15",
+  "failingSince": "2026-12-16T21:21:06.269Z"
  },
- "drc": {
-  "lastSupplied": "2026-12-09",
-  "failingSince": "2026-12-08T23:44:01.067Z"
- },
- "plan": {
-  "lastSupplied": "2026-12-11"
- },
- "chai": {
-  "lastSupplied": "2026-12-17"
- },
- "nrc": {
-  "lastSupplied": "2026-12-17"
- },
- "brac-international": {
+ "givedirectly": {
   "lastSupplied": "2026-12-17"
  },
  "one-acre-fund": {
   "lastSupplied": "2026-12-17"
  },
- "nssf-uganda": {
-  "lastSupplied": "2026-11-03",
-  "failingSince": "2026-12-17T04:30:40.502Z"
+ "brac-international": {
+  "lastSupplied": "2026-12-17"
+ },
+ "drc": {
+  "lastSupplied": "2026-12-09",
+  "failingSince": "2026-12-08T23:44:01.067Z"
+ },
+ "nrc": {
+  "lastSupplied": "2026-12-17"
+ },
+ "plan": {
+  "lastSupplied": "2026-12-11"
+ },
+ "unicef": {
+  "lastSupplied": "2026-12-17"
+ },
+ "wfp": {
+  "lastSupplied": "2026-12-11"
+ },
+ "unhcr": {
+  "lastSupplied": "2026-12-17"
  },
  "diageo": {
   "lastSupplied": "2026-10-30",
   "failingSince": "2026-12-07T23:13:12.820Z"
  },
  "path": {
-  "lastSupplied": "2026-12-17",
-  "failingSince": "2026-12-17T04:30:40.502Z"
+  "lastSupplied": "2026-12-17"
  },
  "educate": {
   "lastSupplied": "2026-12-17"
  },
- "wateraid": {
-  "lastSupplied": "2026-11-25"
- },
  "jumia": {
-  "lastSupplied": "2026-12-17"
- },
- "absa": {
-  "lastSupplied": "2026-11-03"
- },
- "unicef": {
   "lastSupplied": "2026-12-17"
  },
  "m-kopa": {
   "lastSupplied": "2026-12-17"
  },
- "kakira": {
-  "lastSupplied": "2026-12-08"
+ "wateraid": {
+  "lastSupplied": "2026-11-25"
  },
- "hsc": {
-  "lastSupplied": "2026-11-21"
+ "chai": {
+  "lastSupplied": "2026-12-17"
  },
  "sunking": {
   "lastSupplied": "2026-12-17"
@@ -77,24 +84,17 @@
  "laterite": {
   "lastSupplied": "2026-12-17"
  },
- "eadb": {
-  "lastSupplied": "2026-12-17"
- },
  "vivo-energy": {
   "lastSupplied": "2026-11-25"
  },
- "wfp": {
-  "lastSupplied": "2026-12-11"
+ "kakira": {
+  "lastSupplied": "2026-12-08"
  },
- "world-vision": {
-  "lastSupplied": "2026-12-15",
-  "failingSince": "2026-12-16T21:21:06.269Z"
- },
- "uganda-airlines": {
-  "lastSupplied": "2026-12-09"
- },
- "reliefweb": {
+ "eadb": {
   "lastSupplied": "2026-12-17"
+ },
+ "hsc": {
+  "lastSupplied": "2026-11-21"
  },
  "iom": {
   "lastSupplied": "2026-12-11"
@@ -103,9 +103,8 @@
   "lastSupplied": "2026-12-13",
   "failingSince": "2026-12-14T05:51:45.309Z"
  },
- "unhcr": {
-  "lastSupplied": "2026-12-17",
-  "failingSince": "2026-12-16T11:54:23.552Z"
+ "uetcl": {
+  "lastSupplied": "2026-12-17"
  },
  "raising-the-village": {
   "lastSupplied": "2026-12-17"
@@ -116,14 +115,13 @@
  "idi": {
   "lastSupplied": "2026-12-17"
  },
- "uetcl": {
-  "lastSupplied": "2026-12-17"
- },
  "red-cross": {
   "lastSupplied": "2026-12-17"
  },
  "ucu": {
-  "lastSupplied": "2026-12-17",
-  "failingSince": "2026-12-17T04:30:40.502Z"
+  "lastSupplied": "2026-12-17"
+ },
+ "reliefweb": {
+  "lastSupplied": "2026-12-17"
  }
 }

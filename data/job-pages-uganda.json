@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T05:18:14.938Z",
+  "updatedAt": "2026-12-17T08:31:37.831Z",
   "entries": [
     {
       "id": "ursb:https://ursb.go.ug/jobs/assistant-commissioner-culture-and-talent-management-2/",
@@ -33,12 +33,12 @@
           "contentHash": "13b112ed957d0a88d8508f06e9cc3ee61495a6741514a94d408db3c1358d95be",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:56.508Z",
+          "checkedAt": "2026-12-17T08:30:54.142Z",
           "flags": []
         },
         "sourceUrl": "https://ursb.go.ug/jobs/assistant-commissioner-culture-and-talent-management-2/",
         "applicationUrl": "https://ursb.go.ug/jobs/assistant-commissioner-culture-and-talent-management-2/",
-        "lastCheckedAt": "2026-12-17T05:17:56.508Z",
+        "lastCheckedAt": "2026-12-17T08:30:54.142Z",
         "firstSeenAt": "2026-12-17T03:50:13.857Z",
         "pagePath": "jobs/uganda/assistant-commissioner-culture-and-talent-management-uganda-registration-services-bureau/"
       }
@@ -74,12 +74,12 @@
           "contentHash": "13b112ed957d0a88d8508f06e9cc3ee61495a6741514a94d408db3c1358d95be",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:56.507Z",
+          "checkedAt": "2026-12-17T08:30:54.142Z",
           "flags": []
         },
         "sourceUrl": "https://ursb.go.ug/jobs/assistant-commissioner-communication-corporate-affairs/",
         "applicationUrl": "https://ursb.go.ug/jobs/assistant-commissioner-communication-corporate-affairs/",
-        "lastCheckedAt": "2026-12-17T05:17:56.507Z",
+        "lastCheckedAt": "2026-12-17T08:30:54.142Z",
         "firstSeenAt": "2026-12-17T03:50:13.857Z",
         "pagePath": "jobs/uganda/assistant-commissioner-communication-corporate-affairs-uganda-registration-services-bureau/"
       }
@@ -113,12 +113,12 @@
           "contentHash": "13b112ed957d0a88d8508f06e9cc3ee61495a6741514a94d408db3c1358d95be",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:52.259Z",
+          "checkedAt": "2026-12-17T08:30:45.358Z",
           "flags": []
         },
         "sourceUrl": "https://jobs.unicef.org/jobs/national-consultant-engineering-technical-assistance-quality-assurance-and-verification-of-health-facility-solar-electrification-hfse-learning-agenda-completion-and-verification-works-kampala",
         "applicationUrl": "https://jobs.unicef.org/jobs/national-consultant-engineering-technical-assistance-quality-assurance-and-verification-of-health-facility-solar-electrification-hfse-learning-agenda-completion-and-verification-works-kampala",
-        "lastCheckedAt": "2026-12-17T05:17:52.259Z",
+        "lastCheckedAt": "2026-12-17T08:30:45.358Z",
         "firstSeenAt": "2026-12-17T04:19:16.924Z",
         "pagePath": "jobs/uganda/national-consultant-engineering-technical-assistance-quality-assurance-and-verification-of-health-facility-sol/"
       }
@@ -152,12 +152,12 @@
           "contentHash": "13b112ed957d0a88d8508f06e9cc3ee61495a6741514a94d408db3c1358d95be",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:52.259Z",
+          "checkedAt": "2026-12-17T08:30:45.358Z",
           "flags": []
         },
         "sourceUrl": "https://jobs.unicef.org/jobs/education-specialist-no-3-ta-364-days-139976-kampala-uganda-esar-uganda",
         "applicationUrl": "https://jobs.unicef.org/jobs/education-specialist-no-3-ta-364-days-139976-kampala-uganda-esar-uganda",
-        "lastCheckedAt": "2026-12-17T05:17:52.259Z",
+        "lastCheckedAt": "2026-12-17T08:30:45.358Z",
         "firstSeenAt": "2026-12-17T04:13:55.487Z",
         "pagePath": "jobs/uganda/education-specialist-no-3-ta-364-days-unicef/"
       }
@@ -231,14 +231,54 @@
           "contentHash": "13b112ed957d0a88d8508f06e9cc3ee61495a6741514a94d408db3c1358d95be",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:56.702Z",
+          "checkedAt": "2026-12-17T08:31:03.180Z",
           "flags": []
         },
         "sourceUrl": "https://idi.mak.ac.ug/opportunities/home/selected_job/2327",
         "applicationUrl": "https://idi.mak.ac.ug/opportunities/home/selected_job/2327",
-        "lastCheckedAt": "2026-12-17T05:17:56.702Z",
+        "lastCheckedAt": "2026-12-17T08:31:03.180Z",
         "firstSeenAt": "2026-12-17T03:50:13.857Z",
         "pagePath": "jobs/uganda/research-fellow-infectious-diseases-institute/"
+      }
+    },
+    {
+      "id": "village-enterprise:https://villageenterprise.careers.flair.hr/positions/a78Jw00000F8EJhIAN",
+      "slug": "part-time-enumerator-ascend-uganda-village-enterprise",
+      "closedAt": null,
+      "job": {
+        "id": "village-enterprise:https://villageenterprise.careers.flair.hr/positions/a78Jw00000F8EJhIAN",
+        "source": "Village Enterprise Careers",
+        "sourceId": "village-enterprise",
+        "sourceType": "official-employer",
+        "level": "Entry level",
+        "sector": "NGO & Humanitarian",
+        "title": "Part-time Enumerator ASCEND - Uganda",
+        "employer": "Village Enterprise",
+        "location": "Uganda",
+        "district": "Uganda",
+        "workplace": "On-site or field-based",
+        "employmentType": "Part-time",
+        "category": "NGO & Humanitarian",
+        "education": "See official listing",
+        "experience": "See official listing",
+        "publishedAt": "2026-12-07",
+        "deadline": null,
+        "deadlineStatus": "Check the official deadline",
+        "summary": "Job Title : Part-time Enumerator ASCEND – Uganda Function : Monitoring, Evaluation & Learning (support field-level data collection) Department : Country Programs Reports To : Monitoring Evaluation and Learning (MEL) Associate Position Type : Part-time Duration : Six (6) Months Location : Abim (7), Alebtong (4), Serere (7) About Village Enterprise Village Enterprise’s mission is",
+        "indicators": [],
+        "verification": {
+          "contentHash": "ea23d81e116881111f614a233016abe4933cd3cf3504abeb7bb6ad1b38046eb3",
+          "status": "official-source",
+          "label": "Official employer source",
+          "checkedAt": "2026-12-17T08:31:01.453Z",
+          "flags": []
+        },
+        "sourceUrl": "https://villageenterprise.careers.flair.hr/positions/a78Jw00000F8EJhIAN",
+        "applicationUrl": "https://villageenterprise.careers.flair.hr/positions/a78Jw00000F8EJhIAN",
+        "lastCheckedAt": "2026-12-17T08:31:01.453Z",
+        "firstSeenAt": "2026-12-17T08:30:26.654Z",
+        "descriptionPath": "data/jobs/uganda/42ccab5b818e557939a039c2d9feeaa6.json",
+        "pagePath": "jobs/uganda/part-time-enumerator-ascend-uganda-village-enterprise/"
       }
     },
     {
@@ -270,12 +310,12 @@
           "contentHash": "13b112ed957d0a88d8508f06e9cc3ee61495a6741514a94d408db3c1358d95be",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:18:14.920Z",
+          "checkedAt": "2026-12-17T08:31:34.518Z",
           "flags": []
         },
         "sourceUrl": "https://uetcl.go.ug/2026/11/23/protection-engineer/",
         "applicationUrl": "https://uetcl.go.ug/2026/11/23/protection-engineer/",
-        "lastCheckedAt": "2026-12-17T05:18:14.920Z",
+        "lastCheckedAt": "2026-12-17T08:31:34.518Z",
         "firstSeenAt": "2026-12-17T03:50:13.857Z",
         "pagePath": "jobs/uganda/protection-engineer-uganda-electricity-transmission-company/"
       }
@@ -309,12 +349,12 @@
           "contentHash": "13b112ed957d0a88d8508f06e9cc3ee61495a6741514a94d408db3c1358d95be",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:18:01.058Z",
+          "checkedAt": "2026-12-17T08:31:01.742Z",
           "flags": []
         },
         "sourceUrl": "https://redcrossug.org/opportunity/director-supply-chain-and-estates-management/",
         "applicationUrl": "https://redcrossug.org/opportunity/director-supply-chain-and-estates-management/",
-        "lastCheckedAt": "2026-12-17T05:18:01.058Z",
+        "lastCheckedAt": "2026-12-17T08:31:01.742Z",
         "firstSeenAt": "2026-12-17T03:50:13.857Z",
         "pagePath": "jobs/uganda/director-supply-chain-and-estates-management-uganda-red-cross-society/"
       }
@@ -348,14 +388,54 @@
           "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "status": "official-source",
           "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-17T05:17:37.047Z",
+          "checkedAt": "2026-12-17T08:30:27.458Z",
           "flags": []
         },
         "sourceUrl": "https://reliefweb.int/node/4242811",
         "applicationUrl": "https://reliefweb.int/node/4242811",
-        "lastCheckedAt": "2026-12-17T05:17:37.047Z",
+        "lastCheckedAt": "2026-12-17T08:30:27.458Z",
         "firstSeenAt": "2026-12-17T01:53:51.851Z",
         "pagePath": "jobs/uganda/global-head-programme-implementation-support-christian-blind-mission-15eadc80/"
+      }
+    },
+    {
+      "id": "m-kopa:89dfcbef-f541-4995-b44a-f1566b14e962",
+      "slug": "field-sales-manager-masaka-m-kopa",
+      "closedAt": null,
+      "job": {
+        "id": "m-kopa:89dfcbef-f541-4995-b44a-f1566b14e962",
+        "source": "M-KOPA Careers",
+        "sourceId": "m-kopa",
+        "sourceType": "official-employer",
+        "level": "Senior / management",
+        "sector": "Energy",
+        "title": "Field Sales Manager - Masaka",
+        "employer": "M-KOPA",
+        "location": "Uganda",
+        "district": "Uganda",
+        "workplace": "On-site or field-based",
+        "employmentType": "Full-time",
+        "category": "Energy",
+        "education": "See official listing",
+        "experience": "See official listing",
+        "publishedAt": "2026-12-17T08:26:02.288+00:00",
+        "deadline": null,
+        "deadlineStatus": "Check the official deadline",
+        "summary": "We are looking for a Field Sales Manager to lead the recruitment and management of Direct Sales Representatives (DSRs), drive sales quota attainment, and expand sales channels across an assigned geographical location in Uganda. This role offers the opportunity to own your territory—building a high-performing field sales team that delivers results, upholds brand values, and driv",
+        "indicators": [],
+        "verification": {
+          "contentHash": "70f127832b6261e4edb3a3d7f74cdf2e4a360cf761a557f934e0506cb0f02f44",
+          "status": "official-source",
+          "label": "Official employer source",
+          "checkedAt": "2026-12-17T08:30:36.477Z",
+          "flags": []
+        },
+        "sourceUrl": "https://jobs.ashbyhq.com/M-KOPA/89dfcbef-f541-4995-b44a-f1566b14e962",
+        "applicationUrl": "https://jobs.ashbyhq.com/M-KOPA/89dfcbef-f541-4995-b44a-f1566b14e962/application",
+        "lastCheckedAt": "2026-12-17T08:30:36.477Z",
+        "firstSeenAt": "2026-12-17T08:30:26.654Z",
+        "descriptionPath": "data/jobs/uganda/89cdfef2669fb2a97aeaa523bfcc9a39.json",
+        "pagePath": "jobs/uganda/field-sales-manager-masaka-m-kopa/"
       }
     },
     {
@@ -389,15 +469,55 @@
           "contentHash": "d9ecb4d22a6c28592f59a27c084660b70805a7c2893caf69acb4eead2324b8b9",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:47.779Z",
+          "checkedAt": "2026-12-17T08:30:45.413Z",
           "flags": []
         },
         "sourceUrl": "https://job-boards.greenhouse.io/raisingthevillage/jobs/4488366009",
         "applicationUrl": "https://job-boards.greenhouse.io/raisingthevillage/jobs/4488366009",
-        "lastCheckedAt": "2026-12-17T05:17:47.779Z",
+        "lastCheckedAt": "2026-12-17T08:30:45.413Z",
         "firstSeenAt": "2026-12-17T03:34:56.379Z",
         "descriptionPath": "data/jobs/uganda/c25979d0e5e516183ca42629344c0ae2.json",
         "pagePath": "jobs/uganda/manager-mel-monitoring-evaluation-and-learning-raising-the-village/"
+      }
+    },
+    {
+      "id": "givedirectly:4762012005",
+      "slug": "senior-manager-fraud-detection-at-scale-givedirectly",
+      "closedAt": null,
+      "job": {
+        "id": "givedirectly:4762012005",
+        "source": "GiveDirectly Careers",
+        "sourceId": "givedirectly",
+        "sourceType": "official-employer",
+        "level": "Senior / management",
+        "sector": "NGO & Humanitarian",
+        "title": "Senior Manager, Fraud Detection at Scale",
+        "employer": "GiveDirectly",
+        "location": "Kenya, Uganda, Rwanda and Malawi",
+        "district": "Uganda",
+        "workplace": "On-site or field-based",
+        "employmentType": "See official listing",
+        "category": "NGO & Humanitarian",
+        "education": "See official listing",
+        "experience": "See official listing",
+        "publishedAt": "2026-12-09T01:59:11-05:00",
+        "deadline": null,
+        "deadlineStatus": "Check the official deadline",
+        "summary": "About GiveDirectly What if the most effective way to fight poverty was also the simplest: give people money and trust them to decide what they need? Since 2011, GiveDirectly has proven that idea at scale. We’ve delivered more than $1B in cash directly to 2+ million people living in poverty and crisis across 15 countries, and rigorous research shows the results: healthier kids, ",
+        "indicators": [],
+        "verification": {
+          "contentHash": "e93d84f797f7f3f7abddea0d713df88352a82178c0c0c2062ee88bd647367887",
+          "status": "official-source",
+          "label": "Official employer source",
+          "checkedAt": "2026-12-17T08:30:30.614Z",
+          "flags": []
+        },
+        "sourceUrl": "https://job-boards.greenhouse.io/givedirectly/jobs/4762012005",
+        "applicationUrl": "https://job-boards.greenhouse.io/givedirectly/jobs/4762012005",
+        "lastCheckedAt": "2026-12-17T08:30:30.614Z",
+        "firstSeenAt": "2026-12-17T08:30:26.654Z",
+        "descriptionPath": "data/jobs/uganda/c9fb7ce22c4776133457923db41980d1.json",
+        "pagePath": "jobs/uganda/senior-manager-fraud-detection-at-scale-givedirectly/"
       }
     },
     {
@@ -429,12 +549,12 @@
           "contentHash": "300ea34f6606a712670f8b43895629f5627e2642a689e29668f65133d3700281",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:45.192Z",
+          "checkedAt": "2026-12-17T08:30:40.774Z",
           "flags": []
         },
         "sourceUrl": "https://sunking.pinpointhq.com/en/postings/7a59e6a6-5a80-47ac-ae43-f805bf465e90",
         "applicationUrl": "https://sunking.pinpointhq.com/en/postings/7a59e6a6-5a80-47ac-ae43-f805bf465e90",
-        "lastCheckedAt": "2026-12-17T05:17:45.192Z",
+        "lastCheckedAt": "2026-12-17T08:30:40.774Z",
         "firstSeenAt": "2026-12-16T11:54:23.552Z",
         "descriptionPath": "data/jobs/uganda/e5df1f9407515a8858771cfa50486bb4.json",
         "pagePath": "jobs/uganda/tele-collection-agent-sun-king/"
@@ -469,12 +589,12 @@
           "contentHash": "5da540844d5c408f7b89808168402e6eea74c8c552d2362c2f3bcef8bc0739c5",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:43.035Z",
+          "checkedAt": "2026-12-17T08:30:36.476Z",
           "flags": []
         },
         "sourceUrl": "https://jobs.ashbyhq.com/M-KOPA/83708c97-d511-4174-9960-e679a527df71",
         "applicationUrl": "https://jobs.ashbyhq.com/M-KOPA/83708c97-d511-4174-9960-e679a527df71/application",
-        "lastCheckedAt": "2026-12-17T05:17:43.035Z",
+        "lastCheckedAt": "2026-12-17T08:30:36.476Z",
         "firstSeenAt": "2026-12-16T11:54:23.552Z",
         "descriptionPath": "data/jobs/uganda/9884f4076db1b26119fab885b4b66a27.json",
         "pagePath": "jobs/uganda/product-security-lead-m-kopa/"
@@ -511,12 +631,12 @@
           "contentHash": "825a85f8ff797db7d73d8a093ec5bac592a0e07cb5294073d808cce5f08e49ee",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:39.513Z",
+          "checkedAt": "2026-12-17T08:30:30.698Z",
           "flags": []
         },
         "sourceUrl": "https://oneacrefund.org/vacancies/?gh_jid=8476212",
         "applicationUrl": "https://oneacrefund.org/vacancies/?gh_jid=8476212",
-        "lastCheckedAt": "2026-12-17T05:17:39.513Z",
+        "lastCheckedAt": "2026-12-17T08:30:30.698Z",
         "firstSeenAt": "2026-12-16T11:54:23.552Z",
         "descriptionPath": "data/jobs/uganda/e37cfca864e00ea01db218ff5d5034a8.json",
         "pagePath": "jobs/uganda/uganda-senior-procurement-specialist-fixed-term-one-acre-fund/"
@@ -635,12 +755,12 @@
           "contentHash": "68b0cd1b08975b4aab546297ba81aaf9a1589b3e11c0d8fa5d8f2f97cc5998d7",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:43.035Z",
+          "checkedAt": "2026-12-17T08:30:36.476Z",
           "flags": []
         },
         "sourceUrl": "https://jobs.ashbyhq.com/M-KOPA/cbbc569c-24f1-4b80-81dc-f6d25dc2c6b7",
         "applicationUrl": "https://jobs.ashbyhq.com/M-KOPA/cbbc569c-24f1-4b80-81dc-f6d25dc2c6b7/application",
-        "lastCheckedAt": "2026-12-17T05:17:43.035Z",
+        "lastCheckedAt": "2026-12-17T08:30:36.476Z",
         "firstSeenAt": "2026-12-15T23:43:51.740Z",
         "descriptionPath": "data/jobs/uganda/f443a3b965483423b9b8c23989134e18.json",
         "pagePath": "jobs/uganda/sales-executive-kayunga-m-kopa/"
@@ -717,12 +837,12 @@
           "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "status": "official-source",
           "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-17T05:17:37.047Z",
+          "checkedAt": "2026-12-17T08:30:27.458Z",
           "flags": []
         },
         "sourceUrl": "https://reliefweb.int/node/4242456",
         "applicationUrl": "https://reliefweb.int/node/4242456",
-        "lastCheckedAt": "2026-12-17T05:17:37.047Z",
+        "lastCheckedAt": "2026-12-17T08:30:27.458Z",
         "firstSeenAt": "2026-12-13T13:48:07.460Z",
         "pagePath": "jobs/uganda/content-development-associate-fixed-term-one-acre-fund-d0386232/"
       }
@@ -756,12 +876,12 @@
           "contentHash": "43d50275b29309af0ee2146f6b89cc398b154f31f37ec605b63bea80cb653229",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:42.958Z",
+          "checkedAt": "2026-12-17T08:30:36.307Z",
           "flags": []
         },
         "sourceUrl": "https://job-boards.greenhouse.io/educate/jobs/8476094",
         "applicationUrl": "https://job-boards.greenhouse.io/educate/jobs/8476094",
-        "lastCheckedAt": "2026-12-17T05:17:42.958Z",
+        "lastCheckedAt": "2026-12-17T08:30:36.307Z",
         "firstSeenAt": "2026-12-12T06:05:05.943Z",
         "descriptionPath": "data/jobs/uganda/33bb0c9de3a603034778f55acdbfab21.json",
         "pagePath": "jobs/uganda/logistics-coordinator-educate/"
@@ -796,12 +916,12 @@
           "contentHash": "c45cb67f309e0abdf5db636c25b2f2ea8bbdaa7d170319707fef16f4644f3c9a",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:42.959Z",
+          "checkedAt": "2026-12-17T08:30:36.308Z",
           "flags": []
         },
         "sourceUrl": "https://job-boards.greenhouse.io/educate/jobs/8475913",
         "applicationUrl": "https://job-boards.greenhouse.io/educate/jobs/8475913",
-        "lastCheckedAt": "2026-12-17T05:17:42.959Z",
+        "lastCheckedAt": "2026-12-17T08:30:36.308Z",
         "firstSeenAt": "2026-12-11T11:06:23.187Z",
         "descriptionPath": "data/jobs/uganda/f01979323374f5aef6635bbfb1e2a555.json",
         "pagePath": "jobs/uganda/programme-coordinator-partnership-educate/"
@@ -836,12 +956,12 @@
           "contentHash": "60e1db3cd79f965cace6048a0fe70f241f52062a3628cfb570421985876defc5",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:39.459Z",
+          "checkedAt": "2026-12-17T08:30:30.615Z",
           "flags": []
         },
         "sourceUrl": "https://job-boards.greenhouse.io/givedirectly/jobs/4761201005",
         "applicationUrl": "https://job-boards.greenhouse.io/givedirectly/jobs/4761201005",
-        "lastCheckedAt": "2026-12-17T05:17:39.459Z",
+        "lastCheckedAt": "2026-12-17T08:30:30.615Z",
         "firstSeenAt": "2026-12-08T11:11:38.337Z",
         "descriptionPath": "data/jobs/uganda/d85f74ab6c55d85b92bff6da35c42040.json",
         "pagePath": "jobs/uganda/treasury-associate-remote-givedirectly/"
@@ -876,12 +996,12 @@
           "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "status": "official-source",
           "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-17T05:17:37.046Z",
+          "checkedAt": "2026-12-17T08:30:27.457Z",
           "flags": []
         },
         "sourceUrl": "https://reliefweb.int/node/4228424",
         "applicationUrl": "https://reliefweb.int/node/4228424",
-        "lastCheckedAt": "2026-12-17T05:17:37.046Z",
+        "lastCheckedAt": "2026-12-17T08:30:27.457Z",
         "firstSeenAt": "2026-12-08T11:11:38.337Z",
         "pagePath": "jobs/uganda/senior-portfolio-manager-ntds-christian-blind-mission-030fad99/"
       }
@@ -915,12 +1035,12 @@
           "contentHash": "b13c2af6aac4720abca41eecbcf5b6a43764f2096da3bb78255cd18bcbe2caf9",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:43.029Z",
+          "checkedAt": "2026-12-17T08:30:36.470Z",
           "flags": []
         },
         "sourceUrl": "https://jobs.ashbyhq.com/M-KOPA/50c6ddb6-80ab-4f5d-86ab-4e4b084e4f59",
         "applicationUrl": "https://jobs.ashbyhq.com/M-KOPA/50c6ddb6-80ab-4f5d-86ab-4e4b084e4f59/application",
-        "lastCheckedAt": "2026-12-17T05:17:43.029Z",
+        "lastCheckedAt": "2026-12-17T08:30:36.470Z",
         "firstSeenAt": "2026-12-07T23:13:12.820Z",
         "descriptionPath": "data/jobs/uganda/e4dde46cd13986c20fdbf400fa488ef6.json",
         "pagePath": "jobs/uganda/retail-manager-m-kopa/"
@@ -955,12 +1075,12 @@
           "contentHash": "464400bd387ef909c28661200aede92611706dc859af62060e9e6c3484f16689",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:43.598Z",
+          "checkedAt": "2026-12-17T08:30:38.711Z",
           "flags": []
         },
         "sourceUrl": "https://eadb.org/site/assets/files/4544/advert_manager_real_estate_and_jd.pdf",
         "applicationUrl": "https://eadb.org/site/assets/files/4544/advert_manager_real_estate_and_jd.pdf",
-        "lastCheckedAt": "2026-12-17T05:17:43.598Z",
+        "lastCheckedAt": "2026-12-17T08:30:38.711Z",
         "firstSeenAt": "2026-12-04T15:17:18.529Z",
         "pagePath": "jobs/uganda/manager-real-estate-development-and-management-east-african-development-bank/"
       }
@@ -994,12 +1114,12 @@
           "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "status": "official-source",
           "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-17T05:17:37.047Z",
+          "checkedAt": "2026-12-17T08:30:27.457Z",
           "flags": []
         },
         "sourceUrl": "https://reliefweb.int/node/4241356",
         "applicationUrl": "https://reliefweb.int/node/4241356",
-        "lastCheckedAt": "2026-12-17T05:17:37.047Z",
+        "lastCheckedAt": "2026-12-17T08:30:27.457Z",
         "firstSeenAt": "2026-12-04T15:17:18.529Z",
         "pagePath": "jobs/uganda/head-of-programme-danish-refugee-council-8ec0fa33/"
       }
@@ -1035,12 +1155,12 @@
           "contentHash": "39101cb991d16a735e8f9bbe30f9990b329414fb0b6b0868cd23cf327ac5622e",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:42.996Z",
+          "checkedAt": "2026-12-17T08:30:36.413Z",
           "flags": []
         },
         "sourceUrl": "https://job-boards.eu.greenhouse.io/jumia/jobs/5044598101",
         "applicationUrl": "https://job-boards.eu.greenhouse.io/jumia/jobs/5044598101",
-        "lastCheckedAt": "2026-12-17T05:17:42.996Z",
+        "lastCheckedAt": "2026-12-17T08:30:36.413Z",
         "firstSeenAt": "2026-12-04T15:17:18.529Z",
         "descriptionPath": "data/jobs/uganda/e347f6d397aa8061239c898a4b43b378.json",
         "pagePath": "jobs/uganda/social-media-manager-jumia-full-time-jumia/"
@@ -1075,12 +1195,12 @@
           "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "status": "official-source",
           "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-17T05:17:37.046Z",
+          "checkedAt": "2026-12-17T08:30:27.457Z",
           "flags": []
         },
         "sourceUrl": "https://reliefweb.int/node/4240802",
         "applicationUrl": "https://reliefweb.int/node/4240802",
-        "lastCheckedAt": "2026-12-17T05:17:37.046Z",
+        "lastCheckedAt": "2026-12-17T08:30:27.457Z",
         "firstSeenAt": "2026-12-03T03:00:31.808Z",
         "pagePath": "jobs/uganda/education-technical-coordinator-international-rescue-committee-bd59830c/"
       }
@@ -1116,12 +1236,12 @@
           "contentHash": "93c69323d919ac7d140d96aab5712f0c0bf4680af53e594dee7df7663d870634",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:41.888Z",
+          "checkedAt": "2026-12-17T08:30:34.949Z",
           "flags": []
         },
         "sourceUrl": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22219",
         "applicationUrl": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22219",
-        "lastCheckedAt": "2026-12-17T05:17:41.888Z",
+        "lastCheckedAt": "2026-12-17T08:30:34.949Z",
         "firstSeenAt": "2026-12-03T03:00:31.808Z",
         "descriptionPath": "data/jobs/uganda/5e089ffa07b10a55e82534cd96b41030.json",
         "pagePath": "jobs/uganda/protection-technical-assistant-uganda-kampala-norwegian-refugee-council/"
@@ -1156,12 +1276,12 @@
           "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "status": "official-source",
           "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-17T05:17:37.046Z",
+          "checkedAt": "2026-12-17T08:30:27.457Z",
           "flags": []
         },
         "sourceUrl": "https://reliefweb.int/node/4239986",
         "applicationUrl": "https://reliefweb.int/node/4239986",
-        "lastCheckedAt": "2026-12-17T05:17:37.046Z",
+        "lastCheckedAt": "2026-12-17T08:30:27.457Z",
         "firstSeenAt": "2026-11-27T01:53:55.120Z",
         "pagePath": "jobs/uganda/program-design-director-spark-microgrants-edfefc38/"
       }
@@ -1195,12 +1315,12 @@
           "contentHash": "d472e54d236a391e72932651f69ad81436a87ef172b16321ee47ae93ec20556a",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:42.957Z",
+          "checkedAt": "2026-12-17T08:30:36.307Z",
           "flags": []
         },
         "sourceUrl": "https://job-boards.greenhouse.io/educate/jobs/8201130",
         "applicationUrl": "https://job-boards.greenhouse.io/educate/jobs/8201130",
-        "lastCheckedAt": "2026-12-17T05:17:42.957Z",
+        "lastCheckedAt": "2026-12-17T08:30:36.307Z",
         "firstSeenAt": "2026-11-27T13:01:58.211Z",
         "descriptionPath": "data/jobs/uganda/8b3ba6d5d7f041c000f194905e370ad0.json",
         "pagePath": "jobs/uganda/implementation-manager-educate/"
@@ -1235,12 +1355,12 @@
           "contentHash": "bb7e3d4f42ec7ce4d67f4b33c0f320fb0d1cc4d66a6c0f4cc492f84b492bdb61",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:39.510Z",
+          "checkedAt": "2026-12-17T08:30:30.697Z",
           "flags": []
         },
         "sourceUrl": "https://oneacrefund.org/vacancies/?gh_jid=8030422",
         "applicationUrl": "https://oneacrefund.org/vacancies/?gh_jid=8030422",
-        "lastCheckedAt": "2026-12-17T05:17:39.510Z",
+        "lastCheckedAt": "2026-12-17T08:30:30.697Z",
         "firstSeenAt": "2026-11-24T14:12:18.288Z",
         "descriptionPath": "data/jobs/uganda/59381712d2bf56ac000e4400b1204913.json",
         "pagePath": "jobs/uganda/program-expansion-associate-fixed-term-one-acre-fund/"
@@ -1275,12 +1395,12 @@
           "contentHash": "fb098bff26aac5c2108228520182e6a616f9550dbffadaf8e637b6a6c955ea97",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:39.513Z",
+          "checkedAt": "2026-12-17T08:30:30.698Z",
           "flags": []
         },
         "sourceUrl": "https://oneacrefund.org/vacancies/?gh_jid=8405570",
         "applicationUrl": "https://oneacrefund.org/vacancies/?gh_jid=8405570",
-        "lastCheckedAt": "2026-12-17T05:17:39.513Z",
+        "lastCheckedAt": "2026-12-17T08:30:30.698Z",
         "firstSeenAt": "2026-11-20T20:40:10.533Z",
         "descriptionPath": "data/jobs/uganda/3d721e8d718de358f96e2d933215ba21.json",
         "pagePath": "jobs/uganda/uganda-head-of-government-relations-and-partnerships-one-acre-fund/"
@@ -1315,12 +1435,12 @@
           "contentHash": "b3a77ecc3580ba85da074ad444fa84349142dcbc169e6c06976ea5a318f091a7",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:39.510Z",
+          "checkedAt": "2026-12-17T08:30:30.696Z",
           "flags": []
         },
         "sourceUrl": "https://oneacrefund.org/vacancies/?gh_jid=7760602",
         "applicationUrl": "https://oneacrefund.org/vacancies/?gh_jid=7760602",
-        "lastCheckedAt": "2026-12-17T05:17:39.510Z",
+        "lastCheckedAt": "2026-12-17T08:30:30.696Z",
         "firstSeenAt": "2026-11-19T20:55:38.925Z",
         "descriptionPath": "data/jobs/uganda/b263787a98732f085697f4b3bbd69736.json",
         "pagePath": "jobs/uganda/grants-finance-senior-associate-manager-one-acre-fund/"
@@ -1355,12 +1475,12 @@
           "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "status": "official-source",
           "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-17T05:17:37.046Z",
+          "checkedAt": "2026-12-17T08:30:27.457Z",
           "flags": []
         },
         "sourceUrl": "https://reliefweb.int/node/4231868",
         "applicationUrl": "https://reliefweb.int/node/4231868",
-        "lastCheckedAt": "2026-12-17T05:17:37.046Z",
+        "lastCheckedAt": "2026-12-17T08:30:27.457Z",
         "firstSeenAt": "2026-11-18T01:14:25.910Z",
         "pagePath": "jobs/uganda/uganda-regional-data-coordinator-fixed-term-one-acre-fund-88ba4e64/"
       }
@@ -1394,12 +1514,12 @@
           "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "status": "official-source",
           "label": "ReliefWeb (OCHA) source",
-          "checkedAt": "2026-12-17T05:17:37.046Z",
+          "checkedAt": "2026-12-17T08:30:27.457Z",
           "flags": []
         },
         "sourceUrl": "https://reliefweb.int/node/4235139",
         "applicationUrl": "https://reliefweb.int/node/4235139",
-        "lastCheckedAt": "2026-12-17T05:17:37.046Z",
+        "lastCheckedAt": "2026-12-17T08:30:27.457Z",
         "firstSeenAt": "2026-11-18T01:14:25.910Z",
         "pagePath": "jobs/uganda/regional-safety-security-director-international-rescue-committee-9f2f693a/"
       }
@@ -1433,12 +1553,12 @@
           "contentHash": "b9008415e06c129144bcbd286c32e396a12b80271780a40150c40321396ab242",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:43.033Z",
+          "checkedAt": "2026-12-17T08:30:36.474Z",
           "flags": []
         },
         "sourceUrl": "https://jobs.ashbyhq.com/M-KOPA/9fb2f88f-2f49-4a63-850f-94b2db35099d",
         "applicationUrl": "https://jobs.ashbyhq.com/M-KOPA/9fb2f88f-2f49-4a63-850f-94b2db35099d/application",
-        "lastCheckedAt": "2026-12-17T05:17:43.033Z",
+        "lastCheckedAt": "2026-12-17T08:30:36.474Z",
         "firstSeenAt": "2026-11-17T16:25:41.774Z",
         "descriptionPath": "data/jobs/uganda/f791b2ff1993cf7600abc79346e30294.json",
         "pagePath": "jobs/uganda/regional-retail-team-lead-m-kopa/"
@@ -1473,12 +1593,12 @@
           "contentHash": "d7ad88c20821e85513545f938a7ea0b931bc5fb9075e223fbd15367cd69ecc2d",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:45.192Z",
+          "checkedAt": "2026-12-17T08:30:40.774Z",
           "flags": []
         },
         "sourceUrl": "https://sunking.pinpointhq.com/en/postings/418d690b-ed14-47d5-9578-72a5dd49ed30",
         "applicationUrl": "https://sunking.pinpointhq.com/en/postings/418d690b-ed14-47d5-9578-72a5dd49ed30",
-        "lastCheckedAt": "2026-12-17T05:17:45.192Z",
+        "lastCheckedAt": "2026-12-17T08:30:40.774Z",
         "firstSeenAt": "2026-11-11T19:50:09.162Z",
         "descriptionPath": "data/jobs/uganda/5ff520e7b26ad8c8090509a946072d80.json",
         "pagePath": "jobs/uganda/regional-business-manager-clean-cooking-lpg-uganda-sun-king/"
@@ -1515,12 +1635,12 @@
           "contentHash": "5c33204d8c4be5fecbe83a3a0d6e4c0423612f412d9444faef4e2b460fcb7054",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:45.192Z",
+          "checkedAt": "2026-12-17T08:30:40.774Z",
           "flags": []
         },
         "sourceUrl": "https://sunking.pinpointhq.com/en/postings/4a31dff1-183b-45dd-ab1f-9c56c59a5986",
         "applicationUrl": "https://sunking.pinpointhq.com/en/postings/4a31dff1-183b-45dd-ab1f-9c56c59a5986",
-        "lastCheckedAt": "2026-12-17T05:17:45.192Z",
+        "lastCheckedAt": "2026-12-17T08:30:40.774Z",
         "firstSeenAt": "2026-11-11T19:50:09.162Z",
         "descriptionPath": "data/jobs/uganda/818e1576da2f09249c42197bd59bbde8.json",
         "pagePath": "jobs/uganda/regional-distribution-manager-clean-cooking-lpg-uganda-sun-king/"
@@ -1557,12 +1677,12 @@
           "contentHash": "332ddd57f91757ed0fb78416a0947d64e6aab984ea2a28f66a8d6bcfee6b2c46",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:39.512Z",
+          "checkedAt": "2026-12-17T08:30:30.697Z",
           "flags": []
         },
         "sourceUrl": "https://oneacrefund.org/vacancies/?gh_jid=8358985",
         "applicationUrl": "https://oneacrefund.org/vacancies/?gh_jid=8358985",
-        "lastCheckedAt": "2026-12-17T05:17:39.512Z",
+        "lastCheckedAt": "2026-12-17T08:30:30.697Z",
         "firstSeenAt": "2026-11-06T19:39:02.185Z",
         "descriptionPath": "data/jobs/uganda/249bb63ca8d025fa01d5d81ea33ab081.json",
         "pagePath": "jobs/uganda/uganda-agroforestry-lead-fixed-term-one-acre-fund/"
@@ -1597,12 +1717,12 @@
           "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:43.406Z",
+          "checkedAt": "2026-12-17T08:30:37.291Z",
           "flags": []
         },
         "sourceUrl": "https://apply.workable.com/j/594A289C53",
         "applicationUrl": "https://apply.workable.com/j/594A289C53/apply",
-        "lastCheckedAt": "2026-12-17T05:17:43.406Z",
+        "lastCheckedAt": "2026-12-17T08:30:37.291Z",
         "firstSeenAt": "2026-11-03T11:15:41.914Z",
         "pagePath": "jobs/uganda/research-analyst-uganda-laterite/"
       }
@@ -1638,12 +1758,12 @@
           "contentHash": "ad819cf20a12533b6cd06404b0c5054c0b27d83834157a726d64d110128e87a9",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:39.513Z",
+          "checkedAt": "2026-12-17T08:30:30.697Z",
           "flags": []
         },
         "sourceUrl": "https://oneacrefund.org/vacancies/?gh_jid=8345580",
         "applicationUrl": "https://oneacrefund.org/vacancies/?gh_jid=8345580",
-        "lastCheckedAt": "2026-12-17T05:17:39.513Z",
+        "lastCheckedAt": "2026-12-17T08:30:30.697Z",
         "firstSeenAt": "2026-11-02T19:43:56.097Z",
         "descriptionPath": "data/jobs/uganda/cd99adbb55749a15177f884337abc3e0.json",
         "pagePath": "jobs/uganda/uganda-field-operations-lead-fixed-term-one-acre-fund/"
@@ -1680,12 +1800,12 @@
           "contentHash": "fb49bdd6cb19011dfaf55c8c2e0710ad9cec89306fd1733447c45752b631c2c4",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:43.030Z",
+          "checkedAt": "2026-12-17T08:30:36.471Z",
           "flags": []
         },
         "sourceUrl": "https://jobs.ashbyhq.com/M-KOPA/ac87dffb-3a32-4197-94da-4cdb250d230d",
         "applicationUrl": "https://jobs.ashbyhq.com/M-KOPA/ac87dffb-3a32-4197-94da-4cdb250d230d/application",
-        "lastCheckedAt": "2026-12-17T05:17:43.030Z",
+        "lastCheckedAt": "2026-12-17T08:30:36.471Z",
         "firstSeenAt": "2026-10-31T10:22:40.082Z",
         "descriptionPath": "data/jobs/uganda/cfc90f61d61752e1f21e074025956519.json",
         "pagePath": "jobs/uganda/retention-manager-m-kopa/"
@@ -1720,12 +1840,12 @@
           "contentHash": "9b69483d841cdc51d7971aa1755fe884f8a7f5912247154cb5a57d119cf7059f",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:43.483Z",
+          "checkedAt": "2026-12-17T08:30:38.125Z",
           "flags": []
         },
         "sourceUrl": "https://careers-chai.icims.com/jobs/15676/associate%2c-sexual%2c-reproductive%2c-maternal-and-newborn-health/job",
         "applicationUrl": "https://careers-chai.icims.com/jobs/15676/associate%2c-sexual%2c-reproductive%2c-maternal-and-newborn-health/job",
-        "lastCheckedAt": "2026-12-17T05:17:43.483Z",
+        "lastCheckedAt": "2026-12-17T08:30:38.125Z",
         "firstSeenAt": "2026-10-30T09:05:29.147Z",
         "descriptionPath": "data/jobs/uganda/e809ee86f039aa8e304f20259d8ce751.json",
         "pagePath": "jobs/uganda/associate-sexual-reproductive-maternal-and-newborn-health-clinton-health-access-initiative/"
@@ -1763,12 +1883,12 @@
           "contentHash": "293d3e35d27c6f0b8ceef8a640e8d3cfd15c90dda377e948ab0eb51812949828",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:41.888Z",
+          "checkedAt": "2026-12-17T08:30:34.950Z",
           "flags": []
         },
         "sourceUrl": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/20449",
         "applicationUrl": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/20449",
-        "lastCheckedAt": "2026-12-17T05:17:41.888Z",
+        "lastCheckedAt": "2026-12-17T08:30:34.950Z",
         "firstSeenAt": "2026-10-30T09:05:29.147Z",
         "descriptionPath": "data/jobs/uganda/24353f6425c8e8672e5d1acf7a6995fa.json",
         "pagePath": "jobs/uganda/ict-technical-assistant-uganda-isingiro-norwegian-refugee-council/"
@@ -1803,12 +1923,12 @@
           "contentHash": "cc67100ec100cd933a266c5d74e75a2c52417847e97fd24a5e2d8f44bbd8e406",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:42.156Z",
+          "checkedAt": "2026-12-17T08:30:35.043Z",
           "flags": []
         },
         "sourceUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu8c/",
         "applicationUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu8c/",
-        "lastCheckedAt": "2026-12-17T05:17:42.156Z",
+        "lastCheckedAt": "2026-12-17T08:30:35.043Z",
         "firstSeenAt": "2026-10-30T09:05:29.147Z",
         "descriptionPath": "data/jobs/uganda/fa97457f396af18fdef19f57c9422de5.json",
         "pagePath": "jobs/uganda/plant-operator-officer-brac-international/"
@@ -1845,12 +1965,12 @@
           "contentHash": "d51a1cb9f9944661e540861060ec93472e886a8cb14af3d270dca8def8553110",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:42.158Z",
+          "checkedAt": "2026-12-17T08:30:35.045Z",
           "flags": []
         },
         "sourceUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu8g/",
         "applicationUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu8g/",
-        "lastCheckedAt": "2026-12-17T05:17:42.158Z",
+        "lastCheckedAt": "2026-12-17T08:30:35.045Z",
         "firstSeenAt": "2026-10-30T09:05:29.147Z",
         "descriptionPath": "data/jobs/uganda/12445ee7f5bc2017fdf8d8b40ebafa28.json",
         "pagePath": "jobs/uganda/quality-assurance-officer-brac-international/"
@@ -1927,12 +2047,12 @@
           "contentHash": "c717ae22f06a7198c7fc235cc16c75d947254574ba8121bcded62dd4959db288",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:39.509Z",
+          "checkedAt": "2026-12-17T08:30:30.694Z",
           "flags": []
         },
         "sourceUrl": "https://oneacrefund.org/vacancies/?gh_jid=8132333",
         "applicationUrl": "https://oneacrefund.org/vacancies/?gh_jid=8132333",
-        "lastCheckedAt": "2026-12-17T05:17:39.509Z",
+        "lastCheckedAt": "2026-12-17T08:30:30.694Z",
         "firstSeenAt": "2026-10-30T09:05:29.147Z",
         "descriptionPath": "data/jobs/uganda/8cb9ef6c22472559b8be751ec9869cc1.json",
         "pagePath": "jobs/uganda/global-mel-manager-senior-manager-one-acre-fund/"
@@ -1969,12 +2089,12 @@
           "contentHash": "f70868c88a92a616ada994119f52ebb6fc95b89e3f76553e0fdcbd611f0a6ebd",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:42.157Z",
+          "checkedAt": "2026-12-17T08:30:35.044Z",
           "flags": []
         },
         "sourceUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu84/",
         "applicationUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu84/",
-        "lastCheckedAt": "2026-12-17T05:17:42.157Z",
+        "lastCheckedAt": "2026-12-17T08:30:35.044Z",
         "firstSeenAt": "2026-10-30T09:05:29.147Z",
         "descriptionPath": "data/jobs/uganda/4e980a1978422433301782eb93010ea5.json",
         "pagePath": "jobs/uganda/production-manager-brac-international/"
@@ -2009,12 +2129,12 @@
           "contentHash": "fe1a551d1d52ae074df89f7773cf830a1582ae2b47ebe5f0ebc376deb5143d21",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:43.483Z",
+          "checkedAt": "2026-12-17T08:30:38.125Z",
           "flags": []
         },
         "sourceUrl": "https://careers-chai.icims.com/jobs/15673/program-manager%2c-sexual%2c-reproductive%2c-maternal-and-newborn-health/job",
         "applicationUrl": "https://careers-chai.icims.com/jobs/15673/program-manager%2c-sexual%2c-reproductive%2c-maternal-and-newborn-health/job",
-        "lastCheckedAt": "2026-12-17T05:17:43.483Z",
+        "lastCheckedAt": "2026-12-17T08:30:38.125Z",
         "firstSeenAt": "2026-10-30T09:05:29.147Z",
         "descriptionPath": "data/jobs/uganda/739bd5df8bb671e65487a53f1982de8a.json",
         "pagePath": "jobs/uganda/program-manager-sexual-reproductive-maternal-and-newborn-health-clinton-health-access-initiative/"
@@ -2049,12 +2169,12 @@
           "contentHash": "1259e70f1d2776d349a75ae0221ca89ae372a3f20ccf5f18ff3e95d8cad57d27",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:42.159Z",
+          "checkedAt": "2026-12-17T08:30:35.046Z",
           "flags": []
         },
         "sourceUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu8y/",
         "applicationUrl": "https://bracinternational.hire.trakstar.com/jobs/fk0zu8y/",
-        "lastCheckedAt": "2026-12-17T05:17:42.159Z",
+        "lastCheckedAt": "2026-12-17T08:30:35.046Z",
         "firstSeenAt": "2026-10-30T09:05:29.147Z",
         "descriptionPath": "data/jobs/uganda/8ba243c80dd99fe6d1d997c55ab5e076.json",
         "pagePath": "jobs/uganda/sales-marketing-manager-brac-international/"
@@ -2091,12 +2211,12 @@
           "contentHash": "74dd8ab20f8a884539d4462f33af5b3039eab16acfa61170da0863eb8469ed9f",
           "status": "official-source",
           "label": "Official employer source",
-          "checkedAt": "2026-12-17T05:17:43.484Z",
+          "checkedAt": "2026-12-17T08:30:38.126Z",
           "flags": []
         },
         "sourceUrl": "https://careers-chai.icims.com/jobs/15672/senior-associate%2c-sexual%2c-reproductive%2c-maternal-and-newborn-health/job",
         "applicationUrl": "https://careers-chai.icims.com/jobs/15672/senior-associate%2c-sexual%2c-reproductive%2c-maternal-and-newborn-health/job",
-        "lastCheckedAt": "2026-12-17T05:17:43.484Z",
+        "lastCheckedAt": "2026-12-17T08:30:38.126Z",
         "firstSeenAt": "2026-10-30T09:05:29.147Z",
         "descriptionPath": "data/jobs/uganda/18d9cfd3301b4cd3529cff272d9c5035.json",
         "pagePath": "jobs/uganda/senior-associate-sexual-reproductive-maternal-and-newborn-health-clinton-health-access-initiative/"

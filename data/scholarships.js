@@ -10,7 +10,7 @@ window.SCHOLARSHIPS = [
     "levels": [
       "Master's"
     ],
-    "checked": "2026-09-26",
+    "checked": "2026-12-17",
     "summary": "UK government awards for a one-year master's. Requires two years' work experience after your degree.",
     "url": "https://www.chevening.org/scholarships/",
     "watch": {

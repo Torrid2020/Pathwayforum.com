@@ -209,7 +209,8 @@ const sourceSettings = {
  'marie-stopes': {method:'watch', url:'https://www.mariestopes.or.ug/careers/vacancies/'},
  esc: {method:'watch', url:'https://esc.go.ug/', adapter:'https://esc.go.ug/feed/'},
  jsc: {method:'watch', url:'https://www.jsc.go.ug/careers/', adapter:'https://www.jsc.go.ug/feed/'},
- eacop: {method:'workday', adapter:'eacop.wd3.myworkdayjobs.com/EACOP'}
+ // Its Workday job system refuses the updater (HTTP 429), so the public pages are read.
+ eacop: {method:'watch'}
 };
 export const employerSources = [...rows,...additions,...more].map(([id,employer,sector,url,method,adapter])=>({id,name:employer+' Careers',employer,sector,url,method,adapter:adapter||null,trust:'official',...(singleIds.has(id)?{singleFetch:true}:{})})).map(source=>advertPages[source.id]?{...source,method:'advert-pages',adapter:advertPages[source.id],singleFetch:false}:source)
   .map(source=>sourceSettings[source.id]?{...source,singleFetch:false,...sourceSettings[source.id]}:source);

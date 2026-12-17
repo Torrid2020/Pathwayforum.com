@@ -33,7 +33,7 @@ export function parseRssAdverts(xml,source,{now=Date.now()}={}){
  const items=[parsed.rss.channel.item||[]].flat();
  const records=items.flatMap(item=>{
   const title=plain(item.title),url=href(item.link,source.url),date=Date.parse(item.pubDate),body=plain(item['content:encoded']||item.description);
-  if(!/advert|vacanc/i.test(title)||/fraud|fake|shortlist|interview|appointed|appointment list|results|procurement|tender/i.test(title))return[];
+  if(!/advert|vacanc/i.test(title)||/admissions?|scholarship|auction|\bbids?\b|expressions? of interest|fraud|fake|shortlist|interview|appointed|appointment list|results|procurement|tender/i.test(title))return[];
   if(!url||new URL(url).hostname.replace(/^www\./,'')!==new URL(source.url).hostname.replace(/^www\./,''))return[];
   // An undated legacy notice is not evidence of a current recruitment round.
   if(!Number.isFinite(date)||date<now-30*86400000||date>now+86400000)return[];
@@ -104,7 +104,7 @@ export function parseDatedList(html,source){
  return Object.assign(list([],new Set(links.map(l=>l.url)).size),{manualReview:true,note:'Vacancy titles are readable, but closing dates are inside separate adverts. Manual review is required under the one-request limit; no undated archived jobs are imported.'});
 }
 export async function fetchOfficial(source,io){
- const url=source.method==='pinpoint'?source.adapter:source.method==='official-list'&&source.adapter?source.adapter:source.url;
+ const url=source.method==='pinpoint'?source.adapter:['official-list','rss-advert'].includes(source.method)&&source.adapter?source.adapter:source.url;
  if(source.method==='pinpoint')return parsePinpoint(await io.json(url));
  const response=await io.request(url),html=await response.text();
  const parsers={'rss-advert':parseRssAdverts,'pdf-advert':parsePdfAdverts,'nssf-list':parseNssfList,kakira:parseKakira,eadb:parseEadb,kcca:parseKcca,'official-list':parseOfficialList,'dated-list':parseDatedList};

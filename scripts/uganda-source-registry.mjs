@@ -159,5 +159,26 @@ const additions = [
   "https://erp.ucc.co.ug/jobs"
  ]
 ];
-const singleIds = new Set(['nssf-uganda',...additions.map(r=>r[0])]);
-export const employerSources = [...rows,...additions].map(([id,employer,sector,url,method,adapter])=>({id,name:employer+' Careers',employer,sector,url,method,adapter:adapter||null,trust:'official',...(singleIds.has(id)?{singleFetch:true}:{})}));
+// Added 17 December 2026.
+const more = [
+ ['raising-the-village','Raising The Village','NGO & Humanitarian','https://job-boards.greenhouse.io/raisingthevillage','greenhouse','raisingthevillage'],
+ ['uwa','Uganda Wildlife Authority','Public institution','https://ugandawildlife.org/career-opportunities/','rss-advert','https://ugandawildlife.org/feed/'],
+ ['ursb','Uganda Registration Services Bureau','Public institution','https://ursb.go.ug/careers/','rss-advert','https://ursb.go.ug/feed/'],
+ ['ira','Insurance Regulatory Authority','Public institution','https://ira.go.ug/jobs/','rss-advert','https://ira.go.ug/feed/'],
+ ['era','Electricity Regulatory Authority','Energy','https://www.era.go.ug/vacancies/','rss-advert','https://www.era.go.ug/feed/'],
+ ['eacop','East African Crude Oil Pipeline','Energy','https://www.eacop.com/eacop-careers/','rss-advert','https://www.eacop.com/feed/'],
+ ['pearl-bank','Pearl Bank Uganda','Banking','https://www.pearlbank.co.ug/careers/','rss-advert','https://www.pearlbank.co.ug/feed/'],
+ ['must','Mbarara University of Science and Technology','Education','https://www.must.ac.ug/about-us/careers/','rss-advert','https://www.must.ac.ug/feed/'],
+ ['gulu-university','Gulu University','Education','https://gu.ac.ug/jobs-careers/','rss-advert','https://gu.ac.ug/feed/'],
+ ['idi','Infectious Diseases Institute','Health','https://idi.mak.ac.ug/opportunities/','rss-advert','https://idi.mak.ac.ug/feed/'],
+ ['taso','TASO Uganda','Health','https://tasouganda.org/jobs-and-internships/','rss-advert','https://tasouganda.org/feed/'],
+ ['marie-stopes','Marie Stopes Uganda','Health','https://www.mariestopes.or.ug/careers/','rss-advert','https://www.mariestopes.or.ug/feed/'],
+ ['red-cross','Uganda Red Cross Society','NGO & Humanitarian','https://redcrossug.org/jobs/','rss-advert','https://redcrossug.org/feed/'],
+ ['nwsc','National Water and Sewerage Corporation','Public institution','https://careers.nwsc.co.ug/careers','directory'],
+ ['ucu','Uganda Christian University','Education','https://alpha.ucu.ac.ug/careers','directory'],
+ ['busitema','Busitema University','Education','https://www.busitema.ac.ug/human-resource/vacancies','directory'],
+ ['rhsp','Rakai Health Sciences Program','Health','https://www.rhsp.org/jobs','directory'],
+ ['rhu','Reproductive Health Uganda','Health','https://www.rhu.or.ug/careers/','directory']
+];
+const singleIds = new Set(['nssf-uganda',...additions.map(r=>r[0]),...more.filter(r=>r[4]==='rss-advert').map(r=>r[0])]);
+export const employerSources = [...rows,...additions,...more].map(([id,employer,sector,url,method,adapter])=>({id,name:employer+' Careers',employer,sector,url,method,adapter:adapter||null,trust:'official',...(singleIds.has(id)?{singleFetch:true}:{})}));

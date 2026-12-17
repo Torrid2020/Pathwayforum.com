@@ -9,3 +9,12 @@ export const isUgandaLocation = value => places.test(String(value || ''));
 export function ugandaLocations(values) {
  return values.filter(isUgandaLocation).join('; ');
 }
+
+// The district filter shows a Ugandan town only. Adverts that cover several countries
+// or name no town are grouped under "Uganda".
+const towns = UGANDA_PLACES.filter(place => place !== 'Uganda');
+const townPattern = new RegExp('\\b(?:' + towns.map(place => place.replace(/ /g, '[ -]+')).join('|') + ')\\b', 'i');
+export function ugandaDistrict(location) {
+  const found = String(location || '').match(townPattern)?.[0].replace(/[ -]+/g, ' ').toLowerCase();
+  return towns.find(place => place.toLowerCase() === found) || 'Uganda';
+}

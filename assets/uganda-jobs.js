@@ -132,6 +132,8 @@ fetch("data/uganda-jobs.json", { cache: "no-store" })
     jobs = (data.jobs || []).map(job=>({...job,level:job.level||inferLevel(job)})).filter(job => !job.deadline || !Number.isFinite(Date.parse(job.deadline)) || Date.parse(job.deadline)>=Date.now());
     $("#updated").textContent = `Updated ${age(data.generatedAt)}`;
     setOptions("#district", jobs.map((job) => job.district));
+    const unnamed = $("#district").querySelector('option[value="Uganda"]');
+    if (unnamed) unnamed.textContent = "Uganda (town not stated)";
     setOptions("#category", jobs.map((job) => job.category));
     setOptions("#type", jobs.map((job) => job.employmentType));
     const params=new URLSearchParams(location.search);

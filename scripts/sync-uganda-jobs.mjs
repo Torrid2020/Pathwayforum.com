@@ -3,7 +3,7 @@ import {generateJobPages} from './job-pages.mjs';
 import {loadRemovals,isRemoved} from './job-removals.mjs';
 import {storeDescriptions,listJob} from './job-description-store.mjs';
 import {applyReviewDecision} from './uganda-review-decisions.mjs';
-import {isUgandaLocation} from '../assets/uganda-locations.mjs';
+import {isUgandaLocation,ugandaDistrict} from '../assets/uganda-locations.mjs';
 import {reliefWebDuplicate,JOB_USER_AGENT} from './uganda-reliefweb.mjs';
 import {normalizeDeadline,cleanLocation} from '../assets/uganda-data.mjs';
 import {inferLevel,compareUgandaJobs} from '../assets/uganda-levels.mjs';
@@ -245,7 +245,7 @@ async function main() {
     const deadline=normalizeDeadline(raw.deadline, now);
     const location=cleanLocation(raw.location);
     if(!isUgandaLocation(location))continue;
-    const job={...normalizeJobMetadata(raw),location,district:location.split(',')[0],deadline,deadlineStatus:deadline?raw.deadlineStatus:"Check the official deadline"};
+    const job={...normalizeJobMetadata(raw),location,district:ugandaDistrict(location),deadline,deadlineStatus:deadline?raw.deadlineStatus:"Check the official deadline"};
     const key = (job.employer + "|" + job.title + "|" + job.location).toLowerCase().replace(/\W/g, "");
     if (!unique.has(key) && ![...unique.values()].some(existing=>reliefWebDuplicate(existing,job))) unique.set(key, job);
   }

@@ -59,11 +59,38 @@ export function normalizeHimalayas(j){
   const identity=j.guid||j.jobSlug||j.slug||slug(title);
   return {id:"himalayas:"+(j.companySlug||slug(j.companyName))+":"+identity,source:"Himalayas",sourceId:String(identity),title,company:j.companyName||"Employer",logo:j.companyLogo||null,summary:text(j.excerpt||body).slice(0,280),_description:j.description||null,employmentType:j.employmentType||"Not stated",level:(j.seniority||[]).join(", ")||"Not stated",salary:j.minSalary?{min:j.minSalary,max:j.maxSalary||null,currency:j.currency||"USD",period:j.salaryPeriod||"year"}:null,eligibility:{label:worldwide?"Worldwide":restrictions.join(", "),regions,countries:codes,confidence:worldwide||codes.length?"verified":"review"},timezoneRestrictions:j.timezoneRestrictions||[],publishedAt:j.pubDate?(typeof j.pubDate==="number"?new Date(j.pubDate*1000).toISOString():j.pubDate):null,expiresAt:j.expiryDate?(typeof j.expiryDate==="number"?new Date(j.expiryDate*1000).toISOString():j.expiryDate):null,applicationUrl:j.applicationLink,sourceUrl:j.guid||j.applicationLink||"https://himalayas.app",studentFit:fit,safety:{status:flags.length?"review":"passed",flags},lastSeenAt:now.toISOString()};
 }
+const POOLING=/\b(?:pooling|talent (?:pool|pipeline|community|network)|future (?:opportunit(?:y|ies)|openings?|vacanc(?:y|ies))|expressions? of interest|general application)\b/i;
+export const PER_COMPANY=3;
+// Expects jobs already sorted best first.
+export function trimRemoteJobs(jobs){
+  const seen=new Map();
+  return jobs.filter(job=>{
+    if(POOLING.test(job.title))return false;
+    const company=String(job.company).toLowerCase().replace(/\W/g,"");
+    seen.set(company,(seen.get(company)||0)+1);
+    return seen.get(company)<=PER_COMPANY;
+  });
+}
+const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+// Jobicy asks for requests one at a time, with a wait after a "too many requests" reply.
+async function inTurn(urls){
+  const results=[];
+  for(const url of urls){
+    let result;
+    for(let attempt=0;attempt<2;attempt++){
+      try{result={status:"fulfilled",value:await get(url)};break}
+      catch(error){result={status:"rejected",reason:error};if(!String(error).includes("429")||attempt)break;await pause(20000)}
+    }
+    results.push(result);
+    await pause(2000);
+  }
+  return results;
+}
 async function main(){
   const sourceStatus={}, collected=[];
   const jobicyGeos=["anywhere","apac","latam","emea"];
   const jobicyRequests=jobicyGeos.flatMap(geo=>[{geo,tag:null},...["intern","junior","graduate"].map(tag=>({geo,tag}))]);
-  const jobicy=await Promise.allSettled(jobicyRequests.map(({geo,tag})=>get("https://jobicy.com/api/v2/remote-jobs?count=200&geo="+geo+(tag?"&tag="+encodeURIComponent(tag):""))));
+  const jobicy=await inTurn(jobicyRequests.map(({geo,tag})=>"https://jobicy.com/api/v2/remote-jobs?count=100&geo="+geo+(tag?"&tag="+encodeURIComponent(tag):"")));
   jobicy.forEach((result,i)=>{const request=jobicyRequests[i],name="Jobicy "+request.geo+(request.tag?" "+request.tag:"");sourceStatus[name]=result.status==="fulfilled"?"ok":String(result.reason);if(result.status==="fulfilled")collected.push(...(result.value.jobs||[]).map(normalizeJobicy))});
   const himQueries=["worldwide=true&sort=recent&page=1","worldwide=true&type=intern&sort=recent&page=1","worldwide=true&type=part-time&sort=recent&page=1","worldwide=true&experience=entry-level&sort=recent&page=1"];
   himQueries.push(...[1,2,3].map(page=>"country=UG&seniority=Entry-level&page="+page));
@@ -78,7 +105,7 @@ async function main(){
   }
   let jobs=[...unique.values()].filter(j=>j.eligibility.regions.length&&j.studentFit.evidence&&j.studentFit.score>=45&&j.safety.status!=="review"&&!senior.test(j.title)&&!/\b(?:mid[- ]level|senior|manager|director|executive)\b/i.test(j.level)&&!irrelevant.test(j.title)).sort((a,b)=>b.studentFit.score-a.studentFit.score||String(b.publishedAt||"").localeCompare(String(a.publishedAt||""))).slice(0,180);
   const removals=await loadRemovals();
-  jobs=jobs.filter(job=>!isRemoved(job,removals));
+  jobs=trimRemoteJobs(jobs.filter(job=>!isRemoved(job,removals)));
   if(!jobs.length&&!Object.values(sourceStatus).some(status=>status==="ok"))throw new Error("All sources failed; existing feed left untouched.");
   if(!process.argv.includes("--dry-run"))jobs=await generateJobPages("remote",jobs);
   const payload={generatedAt:now.toISOString(),targetRegions:["Africa","South America","Asia"],jobCount:jobs.length,sources:sourceStatus,methodology:"Automated source, location, student-fit and safety screening. Applicants must confirm all details on the official listing.",jobs};

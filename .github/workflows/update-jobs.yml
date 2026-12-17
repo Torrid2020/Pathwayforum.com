@@ -1,7 +1,7 @@
 name: Update verified remote jobs
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -50,7 +50,7 @@ jobs:
           gh label create jobs-feed --color D93F0B --description "Automated remote jobs feed" 2>/dev/null || true
           existing=$(gh issue list --label jobs-feed --state open --json number --jq '.[0].number // empty')
           if [ -z "$existing" ]; then
-            gh issue create --title "Remote jobs feed update failed" --label jobs-feed --body "The hourly workflow failed. Review the latest Actions run before changing the existing public feed."
+            gh issue create --title "Remote jobs feed update failed" --label jobs-feed --body "The scheduled workflow failed. Review the latest Actions run before changing the existing public feed."
           fi
         env:
           GH_TOKEN: ${{ github.token }}

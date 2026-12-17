@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {normalizeHimalayas} from './update-jobs.mjs';
+import {normalizeHimalayas,trimRemoteJobs} from './update-jobs.mjs';
 import {trustMarkup} from '../assets/job-trust.mjs';
 test('Himalayas preserves API applicationLink exactly and never substitutes employer URLs',()=>{
  const input={title:'Junior Analyst',applicationLink:'https://himalayas.app/job/example?utm_source=api',url:'https://employer.example/direct',guid:'https://himalayas.app/job/example',companyName:'Example',seniority:['Entry-level']};
@@ -22,4 +22,10 @@ test('remote board remains noindex and has no JobPosting structured data',()=>{
  const html=fs.readFileSync(new URL('../jobs.html',import.meta.url),'utf8');
  assert.match(html,/<meta name="robots" content="noindex, follow">/);
  assert(!/JobPosting|application\/ld\+json/i.test(html));
+});
+
+test('talent-pool adverts are dropped and one company cannot fill the board',()=>{
+ const job=(company,title)=>({company,title});
+ const kept=trimRemoteJobs([job('Acme','Junior VA - For Pooling Purposes'),job('Acme','A'),job('Acme','B'),job('ACME ','C'),job('Acme','D'),job('Other','Data Intern')]);
+ assert.deepEqual(kept.map(j=>j.title),['A','B','C','Data Intern']);
 });

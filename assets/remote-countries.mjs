@@ -4,9 +4,10 @@
 export const REGIONS = {
  africa: ['DZ','AO','BJ','BW','BF','BI','CV','CM','CF','TD','KM','CD','CG','CI','DJ','EG','GQ','ER','SZ','ET','GA','GM','GH','GN','GW','KE','LS','LR','LY','MG','MW','ML','MR','MU','MA','MZ','NA','NE','NG','RW','ST','SN','SC','SL','SO','ZA','SS','SD','TZ','TG','TN','UG','ZM','ZW'],
  southAmerica: ['AR','BO','BR','CL','CO','EC','GY','PY','PE','SR','UY','VE'],
- asia: ['AF','AM','AZ','BH','BD','BT','BN','KH','CN','CY','GE','IN','ID','IR','IQ','IL','JP','JO','KZ','KW','KG','LA','LB','MY','MV','MN','MM','NP','KP','KR','OM','PK','PS','PH','QA','SA','SG','LK','SY','TW','TJ','TH','TL','TR','TM','AE','UZ','VN','YE']
+ asia: ['AF','AM','AZ','BD','BT','BN','KH','CN','GE','IN','ID','JP','KZ','KG','LA','MY','MV','MN','MM','NP','KP','KR','PK','PH','SG','LK','TW','TJ','TH','TL','TM','UZ','VN'],
+ middleEast: ['AE','BH','CY','IL','IQ','IR','JO','KW','LB','OM','PS','QA','SA','SY','TR','YE']
 };
-export const REGION_NAMES = {africa: 'Africa', southAmerica: 'South America', asia: 'Asia'};
+export const REGION_NAMES = {africa: 'Africa', southAmerica: 'South America', asia: 'Asia', middleEast: 'Middle East'};
 export const regionOf = code => Object.keys(REGIONS).find(name => REGIONS[name].includes(code)) || null;
 
 const display = new Intl.DisplayNames(['en'], {type: 'region'});

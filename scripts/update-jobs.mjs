@@ -52,7 +52,9 @@ export function eligibilityFrom(names){
     else if(key==="latam"||key==="latin america"||key==="south america")open.add("southAmerica");
     else if(key==="apac"||key==="asia")open.add("asia");
     else if(key==="africa")open.add("africa");
-    else if(key==="emea"){open.add("africa");unsure=true}
+    else if(key==="middle east")open.add("middleEast");
+    else if(key==="mena"){open.add("africa");open.add("middleEast")}
+    else if(key==="emea"){open.add("africa");open.add("middleEast");unsure=true}
     else{const code=/^[a-z]{2}$/i.test(name)?name.toUpperCase():countryCode(name);if(code)countries.add(code)}
   }
   const regions=worldwide?ALL_REGIONS:[...new Set([...open,...[...countries].map(regionOf).filter(Boolean)])];
@@ -149,7 +151,7 @@ async function main(){
   const jobicyRequests=jobicyGeos.flatMap(geo=>[{geo,tag:null},...["intern","junior","graduate"].map(tag=>({geo,tag}))]);
   const jobicy=await inTurn(jobicyRequests.map(({geo,tag})=>"https://jobicy.com/api/v2/remote-jobs?count=100&geo="+geo+(tag?"&tag="+encodeURIComponent(tag):"")));
   jobicy.forEach((result,i)=>{const request=jobicyRequests[i],name="Jobicy "+request.geo+(request.tag?" "+request.tag:"");sourceStatus[name]=result.status==="fulfilled"?"ok":String(result.reason);if(result.status==="fulfilled")collected.push(...(result.value.jobs||[]).map(normalizeJobicy))});
-  await himalayas([["worldwide","worldwide=true",80],["UG","country=UG",150],...["KE","NG","GH","ZA","TZ","RW","ET","ZM","IN","PH","PK","BD"].map(c=>[c,"country="+c,5])],sourceStatus,collected);
+  await himalayas([["worldwide","worldwide=true",80],["UG","country=UG",150],...["KE","NG","GH","ZA","TZ","RW","ET","ZM","IN","PH","PK","BD","AE","SA","JO","BR","AR","CO"].map(c=>[c,"country="+c,5])],sourceStatus,collected);
   let previous=null;
   try{previous=JSON.parse(await fs.readFile(OUTPUT,"utf8"))}catch{}
   // If a service could not be read in full, keep what it listed recently and has not expired.
@@ -172,7 +174,7 @@ async function main(){
   if(!jobs.length&&!Object.values(sourceStatus).some(status=>status==="ok"))throw new Error("All sources failed; existing feed left untouched.");
   if(!process.argv.includes("--dry-run"))jobs=await pagesFor(jobs);
   const count=test=>jobs.filter(test).length;
-  const payload={generatedAt:now.toISOString(),targetRegions:["Africa","South America","Asia"],jobCount:jobs.length,sources:sourceStatus,methodology:"Automated source, location, level and safety screening. Applicants must confirm all details on the official listing.",jobs};
+  const payload={generatedAt:now.toISOString(),targetRegions:["Africa","South America","Asia","Middle East"],jobCount:jobs.length,sources:sourceStatus,methodology:"Automated source, location, level and safety screening. Applicants must confirm all details on the official listing.",jobs};
   console.log(JSON.stringify({jobs:jobs.length,beginner:count(j=>j.beginner),uganda:count(j=>acceptsCountry(j,"UG")),kenya:count(j=>acceptsCountry(j,"KE")),india:count(j=>acceptsCountry(j,"IN")),brazil:count(j=>acceptsCountry(j,"BR")),sources:Object.entries(sourceStatus).filter(([,v])=>v!=="ok")}));
   if(process.argv.includes("--dry-run"))return;
   const stable=list=>JSON.stringify((list||[]).map(({lastSeenAt,...job})=>job));

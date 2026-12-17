@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {normalizeHimalayas,trimRemoteJobs,isBeginner,PER_COMPANY} from './update-jobs.mjs';
-import {acceptsCountry,countryCode} from '../assets/remote-countries.mjs';
+import {acceptsCountry,countryCode,regionOf} from '../assets/remote-countries.mjs';
 import {trustMarkup} from '../assets/job-trust.mjs';
 test('Himalayas preserves API applicationLink exactly and never substitutes employer URLs',()=>{
  const input={title:'Junior Analyst',applicationLink:'https://himalayas.app/job/example?utm_source=api',url:'https://employer.example/direct',guid:'https://himalayas.app/job/example',companyName:'Example',seniority:['Entry-level']};
@@ -44,6 +44,12 @@ test('a job is shown only to countries it accepts',()=>{
  assert(acceptsCountry(posting({locationRestrictions:['LATAM']}),'CO'));
  const elsewhere=posting({locationRestrictions:['United States','Canada']});
  assert.equal(elsewhere.eligibility.regions.length,0);assert.equal(elsewhere.safety.status,'review');
+});
+test('the Middle East is its own group, and EMEA roles reach it',()=>{
+ assert.equal(regionOf('AE'),'middleEast');assert.equal(regionOf('EG'),'africa');assert.equal(regionOf('IN'),'asia');
+ const emea=posting({locationRestrictions:['EMEA']});
+ assert(acceptsCountry(emea,'JO'));assert(acceptsCountry(emea,'UG'));assert(!acceptsCountry(emea,'IN'));
+ assert(!acceptsCountry(posting({locationRestrictions:['APAC']}),'SA'));
 });
 test('country names used by the job services resolve to codes',()=>{
  for(const [name,code] of [['Uganda','UG'],['Myanmar','MM'],['Côte d\'Ivoire','CI'],['Democratic Republic of the Congo','CD'],['Viet Nam','VN'],['Brazil','BR']])assert.equal(countryCode(name),code,name);

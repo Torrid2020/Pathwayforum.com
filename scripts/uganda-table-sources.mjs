@@ -13,6 +13,18 @@ const rows=html=>[...clean(html).matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map(
 const absolute=(href,base)=>{try{const url=new URL(he.decode(href),base);return url.protocol==='https:'?url.href:null}catch{return null}};
 const readAdvert='Read the official advert for requirements and how to apply.';
 
+// Some sites send an automated reader a different page. Say what arrived, so it can be told
+// apart from a layout change. A refusal is reported, never worked around.
+async function readTable(source,request,parse){
+ const response=await request(source.url),html=await response.text();
+ try{return parse(html)}
+ catch(error){
+  const title=plain(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]).slice(0,60);
+  throw Error(error.message+' (HTTP '+response.status+', '+html.length+' characters, page title: '+(title||'none')+')');
+ }
+}
+export const fetchJcrc=(source,{request,now=Date.now()})=>readTable(source,request,html=>parseJcrc(html,source.url,{now}));
+
 // Joint Clinical Research Centre: serial number, job title, closing date, link to the advert.
 export function parseJcrc(html,base,{now=Date.now()}={}){
  const records=[];let listed=0;
@@ -48,7 +60,7 @@ export function parseFincaList(html,base,{now=Date.now()}={}){
 }
 
 export async function fetchFinca(source,{request,now=Date.now()}){
- const found=parseFincaList(await(await request(source.url)).text(),source.url,{now});
+ const found=await readTable(source,request,html=>parseFincaList(html,source.url,{now}));
  const records=[];
  for(const {branches,...job}of found){
   let details='';

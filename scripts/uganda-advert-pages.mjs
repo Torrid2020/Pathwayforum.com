@@ -28,7 +28,7 @@ const NOT_A_JOB=/scholarship|fellowship program|mobility|admission|tender|\bbids
 function titleOf(html,label){
  const heading=plain(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]);
  const tab=plain(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]).replace(/\s+[|–—-]\s+[^|–—-]*$/,'');
- let title=[label,heading,tab].find(t=>t&&t.length>=4&&t.length<=160&&!GENERIC.test(t))||'';
+ let title=[label,heading,tab].find(t=>t&&t.length>=4&&t.length<=260&&!GENERIC.test(t))||'';
  title=title.replace(/^(?:(?:external |internal )?job advert(?:isement)?|position (?:for|of)|advert(?:isement)? for)\b\s*(?:[-–:]\s*)?(?=[A-Za-z(])/i,'').trim();
  if(title&&!/[a-z]/.test(title))title=title.toLowerCase().replace(/\b[a-z]/g,c=>c.toUpperCase());
  return title;

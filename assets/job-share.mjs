@@ -11,7 +11,7 @@ const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;'
 const enc = encodeURIComponent;
 const X_LIMIT = 280, X_URL_LENGTH = 23; // X counts every link as 23 characters
 
-export const jobUrl = job => SITE + String(job.pagePath || '').replace(/^\/+/, '');
+export const jobUrl = job => !job.pagePath && job.eligibility ? SITE + 'jobs?job=' + encodeURIComponent(job.id) : SITE + String(job.pagePath || '').replace(/^\/+/, '');
 const employerOf = job => job.employer || job.company || '';
 const placeOf = job => job.location || (job.eligibility?.label ? 'Remote (' + job.eligibility.label + ')' : '');
 
@@ -80,7 +80,7 @@ export function shareRowMarkup(job, url = jobUrl(job), now = Date.now()) {
 
 // Small share button for a job card in a list.
 export function cardShareButton(job, now = Date.now()) {
-  if (!job.pagePath) return '';
+  if (!job.pagePath && !job.eligibility) return '';
   const url = jobUrl(job);
   return `<button type="button" class="share-card" data-share-url="${esc(url)}" data-share-title="${esc(job.title + (employerOf(job) ? ' at ' + employerOf(job) : ''))}" data-share-text="${esc(lines(job, now).join('\n'))}" aria-label="Share ${esc(job.title)}">${icon('share')}<span>Share</span></button>`;
 }

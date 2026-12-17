@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {advertLinks,parseAdvert,fetchAdvertPages,firstDate,fetchUcu,fetchPearl} from './uganda-advert-pages.mjs';
+import {advertLinks,parseAdvert,fetchAdvertPages,firstDate,fetchUcu,fetchPearl,watchLinks,parsePdf,fetchWatched} from './uganda-advert-pages.mjs';
 import {stampFirstSeen} from './uganda-first-seen.mjs';
 const now=Date.parse('2026-12-17T00:00:00Z');
 const page=body=>'<html><h1>Finance Officer</h1><body>'+body+'</body></html>';
@@ -60,4 +60,22 @@ test('a bot check is reported as unread, never as a closed advert',async()=>{
 test('keeps dashes that are part of a job title',()=>{
   const job=parseAdvert('<title>National Consultant - Solar Engineering - Uganda</title>Deadline: 30 January 2027',{url:'https://example.org/jobs/x',label:''},{now});
   assert.equal(job.title,'National Consultant - Solar Engineering');
+});
+
+test('watched pages follow role and advert links, not menus, forms or shortlists',()=>{
+  const html='<nav><a href="/careers/officer-menu/">Officer menu</a></nav><a href="/careers/">Vacancies</a><a href="/careers/finance-officer/">Finance Officer</a><a href="/wp-content/uploads/2026/12/External-Advert-5.pdf">External Advert 5</a><a href="/notices/shortlist-officer/">Shortlist</a><a href="/forms/officer-application-form.pdf">Form</a><a href="/about/">About</a>';
+  assert.deepEqual(watchLinks(html,'https://example.org/careers/').map(l=>l.label),['Finance Officer','External Advert 5']);
+});
+test('a PDF is listed only in the month it was uploaded',()=>{
+  const link=month=>({url:'https://example.org/wp-content/uploads/2026/'+month+'/External-Advert.pdf',label:'Download'});
+  assert.equal(parsePdf(link('12'),{now}).title,'External Advert');
+  assert.equal(parsePdf(link('08'),{now}),null);
+});
+test('a watched page needs a closing date and survives a broken feed',async()=>{
+  const list='<a href="/jobs/a/">Finance Officer</a><a href="/jobs/b/">Records Officer</a>';
+  const request=async url=>({text:async()=>url.endsWith('careers/')?list:url.endsWith('/a/')?'<h1>Finance Officer</h1>Deadline: 30 January 2027':'<h1>Records Officer</h1>Posted Date: 2026-12-10'});
+  const records=await fetchWatched({url:'https://example.org/careers/'},{request,feed:async()=>{throw Error('feed down')},now,pause:0});
+  assert.deepEqual(records.map(r=>r.title),['Finance Officer']);
+  const none=await fetchWatched({url:'https://example.org/careers/'},{request:async()=>({text:async()=>'<p>No post/vacancy available</p>'}),feed:async()=>[],now,pause:0});
+  assert.equal(none.note,'Official careers page reports no open positions.');
 });

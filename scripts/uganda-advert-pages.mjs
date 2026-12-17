@@ -61,7 +61,7 @@ function after(text,keyword){
 
 const slugTitle=url=>decodeURIComponent(new URL(url).pathname.replace(/\/+$/,'').split('/').pop()).replace(/[-_]+/g,' ').replace(/\b[a-z]/g,c=>c.toUpperCase());
 
-export function parseAdvert(raw,link,{now=Date.now(),fromSlug=false}={}){
+export function parseAdvert(raw,link,{now=Date.now(),fromSlug=false,requireDate=false}={}){
  const html=clean(raw),text=plain(html);
  const title=(fromSlug?slugTitle(link.url):titleOf(html,link.label)).replace(/,?\s*#\d{4,}.*$/,'');
  if(!title||NOT_A_JOB.test(title))return null;
@@ -72,7 +72,7 @@ export function parseAdvert(raw,link,{now=Date.now(),fromSlug=false}={}){
   ||new URL(link.url).pathname.match(/\/(20\d\d)\/(\d\d)\/(\d\d)\//)?.slice(1).join('-')||null;
  const deadline=closes?closes+'T20:59:59.000Z':null;
  if(deadline){if(Date.parse(deadline)<=now||Date.parse(deadline)>now+200*DAY)return null}
- else if(!posted||Date.parse(posted)<now-30*DAY||Date.parse(posted)>now+DAY)return null;
+ else if(requireDate||!posted||Date.parse(posted)<now-30*DAY||Date.parse(posted)>now+DAY)return null;
  const station=text.match(/(?:[Dd]uty [Ss]tation|DUTY STATION|[Ll]ocation)\s*:?\s*([A-Z][A-Za-z]+(?: Portal)?)/)?.[1];
  const town=station&&isUgandaLocation(station)?ugandaDistrict(station):ugandaDistrict(title);
  return {id:link.url,title,location:town==='Uganda'?'Uganda':town+', Uganda',deadline,publishedAt:posted?posted+'T00:00:00.000Z':null,
@@ -133,4 +133,52 @@ export async function fetchPearl(source,{request,now=Date.now()}){
    publishedAt:null,description:'Read the official advert for requirements and how to apply.',fullDescription:null,sourceUrl:url,applicationUrl:url});
  });
  return Object.assign(records,{recordsRead:listed,manualReview:!listed,note:listed?listed+' adverts listed; '+records.length+' still open.':'No adverts in the expected layout on the careers page.'});
+}
+
+// Careers pages with nothing open today, whose future advert addresses are unknown.
+// Follows links that name a role or an advert, alongside the employer's news feed.
+const ROLE=/\b(officer|manager|assistant|engineer|specialist|analyst|coordinator|director|accountant|technician|intern|trainee|lecturer|nurse|driver|supervisor|consultant|administrator|clinician|counsell?or|auditor|secretary|advert(?:isement)?|vacanc(?:y|ies))\b/i;
+const NOT_AN_ADVERT=/application.?form|short.?list|schedule|results?|report|strategic|policy|charter|guide|organo|structure|message|profile|biograph|tender|\bbids?\b|scholarship|admission|interview|confirmation|validation|fraud/i;
+const NOTHING_OPEN=/no (?:current |available |open |post\/)*(?:job |post )?(?:jobs|vacanc(?:y|ies)|positions|openings|opportunities)/i;
+
+export function watchLinks(html,base){
+ const main=clean(html).replace(/<(nav|header|footer)\b[\s\S]*?<\/\1>/gi,' ');
+ const here=new URL(base).pathname.replace(/\/+$/,'');
+ return advertLinks(main,base,'.').filter(({url,label})=>{
+  const path=decodeURIComponent(new URL(url).pathname).replace(/[-_]+/g,' '),text=(label.length>120?'':label)+' '+path;
+  return new URL(url).pathname.replace(/\/+$/,'')!==here&&!/\/(category|tag|author)\//i.test(url)&&ROLE.test(text)&&!NOT_AN_ADVERT.test(text);
+ });
+}
+
+// A PDF cannot be read here, so it is listed only when uploaded this month.
+export function parsePdf(link,{now=Date.now()}={}){
+ const url=new URL(link.url),upload=url.pathname.match(/\/(20\d\d)\/(\d\d)\/([^/]+)\.pdf$/i);
+ if(!upload||upload[1]+'-'+upload[2]!==new Date(now).toISOString().slice(0,7))return null;
+ const named=link.label&&!GENERIC.test(link.label)&&link.label.length<=200?link.label:decodeURIComponent(upload[3]).replace(/[-_]+/g,' ');
+ return {id:link.url,title:named.trim(),location:'Uganda',deadline:null,publishedAt:upload[1]+'-'+upload[2]+'-01T00:00:00.000Z',
+  description:'Read the official advert for requirements and how to apply.',fullDescription:null,sourceUrl:link.url,applicationUrl:link.url};
+}
+
+async function readPage(source,{request,now,pause}){
+ const html=await(await request(source.url)).text(),links=watchLinks(html,source.url).slice(0,LIMIT),records=[];
+ for(const link of links){
+  if(/\.pdf$/i.test(new URL(link.url).pathname)){const record=parsePdf(link,{now});if(record)records.push(record);continue}
+  await new Promise(resolve=>setTimeout(resolve,pause));
+  try{const record=parseAdvert(await(await request(link.url)).text(),link,{now,requireDate:true});if(record)records.push(record)}catch{}
+ }
+ return {records,links:links.length,none:!links.length&&NOTHING_OPEN.test(plain(html))};
+}
+
+export async function fetchWatched(source,{request,feed,now=Date.now(),pause=1000}){
+ const [page,news]=await Promise.allSettled([readPage(source,{request,now,pause}),feed()]);
+ if(page.status==='rejected'&&news.status==='rejected')throw page.reason;
+ const found=page.value?.records||[],seen=new Set(),records=[];
+ for(const record of [...found,...(news.value||[])]){
+  const key=String(record.title).toLowerCase().replace(/[^a-z0-9]/g,'');
+  if(!seen.has(key)){seen.add(key);records.push(record)}
+ }
+ const note=page.status==='rejected'?'Careers page could not be read today; news feed checked.'
+  :page.value.none&&!records.length?'Official careers page reports no open positions.'
+  :'Careers page'+(news.status==='fulfilled'?' and news feed':'')+' checked; '+records.length+' open advert(s) found.';
+ return Object.assign(records,{recordsRead:(page.value?.links||0)+(news.value?.length||0),note});
 }

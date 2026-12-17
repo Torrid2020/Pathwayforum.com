@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:33:13.126Z",
+  "updatedAt": "2026-12-17T10:27:14.434Z",
   "policy": "Official career directory. Connected means a recruitment adapter responded; it does not imply a current suitable vacancy. Manual review sources are not automatically imported without structured data.",
   "sources": [
     {
@@ -17,7 +17,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "TypeError: fetch failed",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "nssf-uganda",
@@ -35,7 +35,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "fetch failed",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "mtn-uganda",
@@ -52,7 +52,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "airtel-uganda",
@@ -69,7 +69,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Career page reached; no structured vacancies available. Review the official page manually.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "uganda-airlines",
@@ -86,7 +86,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "ura",
@@ -103,7 +103,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Career page reached; no structured vacancies available. Review the official page manually.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "ucaa",
@@ -121,7 +121,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "9 adverts opened; 0 still open.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "totalenergies",
@@ -138,7 +138,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Career page reached; no structured vacancies available. Review the official page manually.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "makerere",
@@ -155,7 +155,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "stanbic",
@@ -172,7 +172,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "absa",
@@ -189,7 +189,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "HTTP 429",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "finca",
@@ -206,7 +206,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "2 adverts listed; 2 still open.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "brac-bank",
@@ -223,7 +223,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 2 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "equity",
@@ -240,7 +240,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Career page reached; no structured vacancies available. Review the official page manually.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "centenary",
@@ -259,7 +259,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "1 adverts opened; 0 still open.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "world-vision",
@@ -276,7 +276,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "Error: 429 from https://worldvision.wd1.myworkdayjobs.com/wday/cxs/worldvision/WorldVisionInternational/jobs",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "givedirectly",
@@ -293,7 +293,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 2 vacancy records read; 2 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "one-acre-fund",
@@ -310,7 +310,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 7 vacancy records read; 7 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "living-goods",
@@ -327,7 +327,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 2 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "brac-international",
@@ -344,7 +344,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 9 vacancy records read; 4 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "irc",
@@ -361,7 +361,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Career page reached; no structured vacancies available. Review the official page manually.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "mercy-corps",
@@ -378,7 +378,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 6 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "save-children",
@@ -395,7 +395,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "HTTP 403",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "drc",
@@ -412,7 +412,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "HTTP 403",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "nrc",
@@ -429,7 +429,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 2 vacancy records read; 2 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "plan",
@@ -446,7 +446,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 1 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "unicef",
@@ -466,7 +466,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "2 adverts opened; 2 still open.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "wfp",
@@ -483,7 +483,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "unhcr",
@@ -500,7 +500,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "HTTP 429",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "diageo",
@@ -517,7 +517,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "HTTP 429",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "path",
@@ -534,7 +534,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "HTTP 429",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "educate",
@@ -545,13 +545,13 @@
       "method": "greenhouse",
       "adapter": "educate",
       "trust": "official",
-      "recordsRead": 3,
-      "publishedCount": 3,
+      "recordsRead": 4,
+      "publishedCount": 4,
       "reviewCount": 0,
       "contentFetches": null,
       "status": "connected",
-      "message": "Automatic collector checked the recruitment source. 3 vacancy records read; 3 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "message": "Automatic collector checked the recruitment source. 4 vacancy records read; 4 passed publication filters.",
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "jumia",
@@ -568,7 +568,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 1 vacancy records read; 1 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "m-kopa",
@@ -585,7 +585,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 48 vacancy records read; 6 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "wateraid",
@@ -602,7 +602,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 3 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "chai",
@@ -619,7 +619,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 3 vacancy records read; 3 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "sunking",
@@ -631,13 +631,13 @@
       "adapter": "https://sunking.pinpointhq.com/postings.json",
       "trust": "official",
       "singleFetch": true,
-      "recordsRead": 199,
+      "recordsRead": 197,
       "publishedCount": 3,
       "reviewCount": 0,
       "contentFetches": 1,
       "status": "connected",
-      "message": "Automatic collector checked the recruitment source. 199 vacancy records read; 3 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "message": "Automatic collector checked the recruitment source. 197 vacancy records read; 3 passed publication filters.",
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "laterite",
@@ -655,7 +655,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 7 vacancy records read; 1 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "vivo-energy",
@@ -673,7 +673,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 26 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "tugende",
@@ -691,7 +691,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "kakira",
@@ -709,7 +709,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 5 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "eadb",
@@ -727,7 +727,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 1 vacancy records read; 1 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "hsc",
@@ -745,7 +745,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "One entry per advert; summary/complete copies are grouped. Only adverts with an unexpired date on the official list are published.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "esc",
@@ -763,7 +763,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Careers page and news feed checked; 0 open advert(s) found.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "jsc",
@@ -781,7 +781,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Careers page and news feed checked; 0 open advert(s) found.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "iom",
@@ -799,7 +799,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "fhi360",
@@ -817,7 +817,7 @@
       "contentFetches": 0,
       "status": "manual-review",
       "message": "robots.txt returned HTTP 429; vacancy endpoint was not fetched.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "baylor-uganda",
@@ -835,7 +835,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Official recruitment page explicitly reports no open positions.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "kcca",
@@ -853,7 +853,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Only adverts with a readable, future closing date are published; old adverts are excluded.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "udb",
@@ -871,7 +871,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Official recruitment page explicitly reports no open positions.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "uetcl",
@@ -889,7 +889,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "7 adverts opened; 1 still open.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "ucc",
@@ -907,7 +907,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Official recruitment page explicitly reports no open positions.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "raising-the-village",
@@ -924,7 +924,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 1 vacancy records read; 1 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "uwa",
@@ -942,7 +942,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "1 adverts opened; 0 still open.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "ursb",
@@ -960,7 +960,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "2 adverts opened; 2 still open.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "ira",
@@ -972,13 +972,13 @@
       "adapter": "https://ira.go.ug/feed/",
       "trust": "official",
       "singleFetch": false,
-      "recordsRead": 0,
+      "recordsRead": 1,
       "publishedCount": 0,
       "reviewCount": 0,
       "contentFetches": null,
-      "status": "unavailable",
-      "message": "fetch failed",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "status": "connected",
+      "message": "Careers page and news feed checked; 0 open advert(s) found.",
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "era",
@@ -996,7 +996,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Careers page and news feed checked; 0 open advert(s) found.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "eacop",
@@ -1014,7 +1014,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Careers page and news feed checked; 0 open advert(s) found.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "pearl-bank",
@@ -1025,13 +1025,13 @@
       "method": "pearl",
       "trust": "official",
       "singleFetch": false,
-      "recordsRead": 3,
+      "recordsRead": 0,
       "publishedCount": 0,
       "reviewCount": 0,
       "contentFetches": null,
-      "status": "connected",
-      "message": "3 adverts listed; 0 still open.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "status": "unavailable",
+      "message": "fetch failed",
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "must",
@@ -1049,7 +1049,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Careers page and news feed checked; 0 open advert(s) found.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "gulu-university",
@@ -1067,7 +1067,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "1 adverts opened; 0 still open.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "idi",
@@ -1085,7 +1085,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "3 adverts opened; 1 still open.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "taso",
@@ -1103,7 +1103,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Official careers page reports no open positions.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "marie-stopes",
@@ -1121,7 +1121,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Official careers page reports no open positions.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "red-cross",
@@ -1139,7 +1139,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "1 adverts opened; 1 still open.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "nwsc",
@@ -1156,7 +1156,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Listed for you to browse; vacancies are not imported automatically.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "ucu",
@@ -1174,7 +1174,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "fetch failed",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "busitema",
@@ -1192,7 +1192,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "15 adverts opened; 0 still open.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "rhsp",
@@ -1209,7 +1209,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Listed for you to browse; vacancies are not imported automatically.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "rhu",
@@ -1226,7 +1226,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Listed for you to browse; vacancies are not imported automatically.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "jcrc",
@@ -1243,7 +1243,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "30 adverts listed; 3 still open.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "village-enterprise",
@@ -1260,7 +1260,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "3 positions listed; 1 in Uganda.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "finance-trust",
@@ -1277,8 +1277,8 @@
       "reviewCount": 0,
       "contentFetches": null,
       "status": "connected",
-      "message": "10 adverts opened; 0 still open; 2 could not be read.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "message": "10 adverts opened; 0 still open.",
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "amref",
@@ -1295,7 +1295,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     },
     {
       "id": "makchs",
@@ -1313,7 +1313,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "5 adverts opened; 0 still open.",
-      "checkedAt": "2026-12-17T08:33:13.126Z"
+      "checkedAt": "2026-12-17T10:27:14.434Z"
     }
   ],
   "aggregators": [

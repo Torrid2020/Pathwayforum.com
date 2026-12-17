@@ -14,7 +14,7 @@ test('RSS makes exactly one Uganda C240 request, no appname or per-item fetch',a
 });
 test('configured API replaces RSS and requests only the selected fields with UGA filter',async()=>{
  const calls=[];const result=await fetchReliefWeb({appname:'approved-test',fetcher:async(u,o)=>{calls.push([u,o]);return {ok:true,json:async()=>({data:[{id:1,fields:{title:'Officer',source:[{name:'Example'}],city:[{name:'Kampala'}],date:{closing:'2026-11-20'},url:'https://reliefweb.int/job/1'}}]})}}});
- assert.equal(calls.length,1);assert(calls[0][0].startsWith('https://api.reliefweb.int/'));const payload=JSON.parse(calls[0][1].body);assert.equal(payload.filter.conditions[0].value,'UGA');assert(!payload.fields.include.includes('body'));assert.equal(result.mode,'api');assert.equal(result.records[0].employer,'Example');
+ assert.equal(calls.length,1);assert(calls[0][0].startsWith('https://api.reliefweb.int/'));const payload=JSON.parse(calls[0][1].body);assert.equal(payload.filter.conditions[0].value,'UGA');assert(!payload.fields.include.includes('body'));assert.match(payload.filter.conditions[1].value.from,/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\+00:00$/);assert.equal(result.mode,'api');assert.equal(result.records[0].employer,'Example');
 });
 test('blocked RSS is reported without retries',async()=>{let count=0;await assert.rejects(()=>fetchReliefWeb({fetcher:async()=>{count++;return {ok:false,status:406}}}),/RSS HTTP 406/);assert.equal(count,1)});
 test('de-duplication recognises URL and similar employer/title, retaining different levels',()=>{

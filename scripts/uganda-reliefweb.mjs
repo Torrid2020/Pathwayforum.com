@@ -28,7 +28,7 @@ export async function fetchReliefWeb({appname,fetcher=fetch,now=new Date()}={}) 
   const options = {headers:{'User-Agent':JOB_USER_AGENT,Accept:api?'application/json':'application/rss+xml, application/xml'},signal:AbortSignal.timeout(25000)};
   if (api) {
     options.method='POST';options.headers['content-type']='application/json';
-    options.body=JSON.stringify({limit:100,fields:{include:['title','source.name','date.closing','date.created','experience','city.name','url']},filter:{operator:'AND',conditions:[{field:'country.iso3',value:'UGA'},{field:'date.closing',value:{from:now.toISOString()}}]}});
+    options.body=JSON.stringify({limit:100,fields:{include:['title','source.name','date.closing','date.created','experience','city.name','url']},filter:{operator:'AND',conditions:[{field:'country.iso3',value:'UGA'},{field:'date.closing',value:{from:now.toISOString().replace(/\.\d{3}Z$/,'+00:00')}}]}});
   }
   // Exactly one request per run, with no RSS retry or per-item page fetches.
   const response = await fetcher(url, options);

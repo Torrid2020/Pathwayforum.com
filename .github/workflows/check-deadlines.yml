@@ -41,7 +41,7 @@ jobs:
           fi
           git add data/scholarships.js
           git commit -m "$message"
-          git push
+          bash scripts/push-with-retry.sh
           # Pushes made by this workflow don't always trigger a Pages build on their own.
           gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || true
         env:

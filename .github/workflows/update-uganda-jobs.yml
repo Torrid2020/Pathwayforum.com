@@ -44,7 +44,7 @@ jobs:
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add -A data/uganda-jobs.json data/uganda-jobs-review.json data/uganda-job-sources.json data/uganda-first-seen.json data/uganda-source-health.json data/jobs/uganda data/job-pages-uganda.json jobs/uganda sitemap.xml
           git commit -m "Refresh verified Uganda jobs"
-          git push
+          bash scripts/push-with-retry.sh
           gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || true
         env:
           GH_TOKEN: ${{ github.token }}

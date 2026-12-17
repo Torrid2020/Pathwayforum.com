@@ -35,7 +35,7 @@ jobs:
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add -A data/remote-jobs.json data/remote-summary.json data/jobs/remote data/job-pages-remote.json jobs/remote
           git commit -m "Refresh verified remote jobs"
-          git push
+          bash scripts/push-with-retry.sh
           gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || true
         env:
           GH_TOKEN: ${{ github.token }}

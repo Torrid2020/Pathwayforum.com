@@ -1,0 +1,806 @@
+{
+ "worldvision|integratedprojectofficer": {
+  "first": "2026-10-28T14:53:48.217Z",
+  "last": "2026-10-28"
+ },
+ "dfcubank|agentbankingconsultantopenpositionsallregions": {
+  "first": "2026-10-28T19:47:10.295Z",
+  "last": "2026-10-30"
+ },
+ "dfcubank|fleetadministrationmanager1position": {
+  "first": "2026-10-28T19:47:10.295Z",
+  "last": "2026-10-28"
+ },
+ "dfcubank|seniorsecurityofficerdf71position": {
+  "first": "2026-10-28T19:47:10.295Z",
+  "last": "2026-10-28"
+ },
+ "nssfuganda|seniormanagerpartnershipsbusinessdevelopmentmdas": {
+  "first": "2026-10-28T19:47:10.295Z",
+  "last": "2026-11-03"
+ },
+ "givedirectly|fieldofficer": {
+  "first": "2026-10-29T22:26:23.187Z",
+  "last": "2026-10-30"
+ },
+ "stanbicbankuganda|financevaluemanagementofficerpersonalprivatebanking": {
+  "first": "2026-10-29T23:53:47.316Z",
+  "last": "2026-11-01"
+ },
+ "bracugandabank|itservicedeskofficer": {
+  "first": "2026-10-29T23:53:47.316Z",
+  "last": "2026-11-05"
+ },
+ "bracugandabank|itsecurityofficer": {
+  "first": "2026-10-29T23:53:47.316Z",
+  "last": "2026-11-05"
+ },
+ "mtnuganda|analystp10programcustomeroperations": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-10-30"
+ },
+ "danishrefugeecouncil|protectionspecialist": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-11-02"
+ },
+ "planinternational|gbviecasemanagementworker": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-10-30"
+ },
+ "bracugandabank|itinfrastructuresupportofficer": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-11-05"
+ },
+ "clintonhealthaccessinitiative|associatesexualreproductivematernalandnewbornhealth": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-12-17"
+ },
+ "norwegianrefugeecouncil|icttechnicalassistantugandaisingiro": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-12-17"
+ },
+ "bracinternational|plantoperatorofficer": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-12-17"
+ },
+ "bracinternational|qualityassuranceofficer": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-12-17"
+ },
+ "oneacrefund|ugandafinanceassociate": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-11-16"
+ },
+ "mtnuganda|managerpayments": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-11-03"
+ },
+ "danishrefugeecouncil|engineeringandshelterteamleader": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-11-06"
+ },
+ "clintonhealthaccessinitiative|programmanagersexualreproductivematernalandnewbornhealth": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-12-17"
+ },
+ "clintonhealthaccessinitiative|seniorassociatesexualreproductivematernalandnewbornhealth": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-12-17"
+ },
+ "oneacrefund|globalmelmanagerseniormanager": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-12-17"
+ },
+ "stanbicbankuganda|headinternalcontrol": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-11-02"
+ },
+ "stanbicbankuganda|investmentbankingvicepresidentdebtfinancingsolutions": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-11-04"
+ },
+ "bracinternational|productionmanager": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-12-17"
+ },
+ "bracinternational|salesmarketingmanager": {
+  "first": "2026-10-30T09:05:29.147Z",
+  "last": "2026-12-17"
+ },
+ "diageougandabreweries|commercialperformanceanalystkampala": {
+  "first": "2026-10-30T13:45:12.028Z",
+  "last": "2026-10-30"
+ },
+ "path|consultantdigitalfamilyplanningregisterapplicationugandacountryprogram": {
+  "first": "2026-10-30T13:45:12.028Z",
+  "last": "2026-12-17"
+ },
+ "educate|financeofficer": {
+  "first": "2026-10-30T14:18:45.740Z",
+  "last": "2026-11-03"
+ },
+ "wateraid|projectassistantshametoactions2aproject": {
+  "first": "2026-10-30T14:18:45.740Z",
+  "last": "2026-11-06"
+ },
+ "wateraid|headofbusinessdevelopmentandpartnerships": {
+  "first": "2026-10-30T14:18:45.740Z",
+  "last": "2026-11-06"
+ },
+ "educate|headoffinanceoperationsuganda": {
+  "first": "2026-10-30T14:18:45.740Z",
+  "last": "2026-12-14"
+ },
+ "wateraid|headofprogrammes": {
+  "first": "2026-10-30T14:18:45.740Z",
+  "last": "2026-11-06"
+ },
+ "jumia|headofsalesnetworkjumiafulltime": {
+  "first": "2026-10-30T14:18:45.740Z",
+  "last": "2026-11-24"
+ },
+ "educate|seniorsoftwareqaengineer": {
+  "first": "2026-10-30T14:18:45.740Z",
+  "last": "2026-11-15"
+ },
+ "absabankuganda|nocorporategrade": {
+  "first": "2026-10-30T14:28:57.175Z",
+  "last": "2026-11-03"
+ },
+ "unicef|healthspecialistno3temporaryposition5months00137574kampalauganda": {
+  "first": "2026-10-31T10:22:40.082Z",
+  "last": "2026-11-02"
+ },
+ "mkopa|officeassistant": {
+  "first": "2026-10-31T10:22:40.082Z",
+  "last": "2026-11-02"
+ },
+ "mkopa|salesexecutivefortportal": {
+  "first": "2026-10-31T10:22:40.082Z",
+  "last": "2026-12-07"
+ },
+ "mkopa|fieldsalesmanagermukono": {
+  "first": "2026-10-31T10:22:40.082Z",
+  "last": "2026-12-01"
+ },
+ "mkopa|financemanageruganda": {
+  "first": "2026-10-31T10:22:40.082Z",
+  "last": "2026-11-10"
+ },
+ "mkopa|retentionmanager": {
+  "first": "2026-10-31T10:22:40.082Z",
+  "last": "2026-12-17"
+ },
+ "oneacrefund|ugandafieldoperationsleadfixedterm": {
+  "first": "2026-11-02T19:43:56.097Z",
+  "last": "2026-12-17"
+ },
+ "kakirasugar|supervisoraudit": {
+  "first": "2026-11-03T11:15:41.914Z",
+  "last": "2026-12-07"
+ },
+ "kakirasugar|supervisorcaneloading": {
+  "first": "2026-11-03T11:15:41.914Z",
+  "last": "2026-11-07"
+ },
+ "kakirasugar|registeredmidwife": {
+  "first": "2026-11-03T11:15:41.914Z",
+  "last": "2026-11-12"
+ },
+ "kakirasugar|superintendentcivil": {
+  "first": "2026-11-03T11:15:41.914Z",
+  "last": "2026-11-12"
+ },
+ "healthservicecommission|hscexternaladvertno2ofoctober2026multipleposts": {
+  "first": "2026-11-03T11:15:41.914Z",
+  "last": "2026-11-21"
+ },
+ "healthservicecommission|hscinternaladvertno1ofoctober2026multipleposts": {
+  "first": "2026-11-03T11:15:41.914Z",
+  "last": "2026-11-21"
+ },
+ "sunking|fraudanalystuganda": {
+  "first": "2026-11-03T11:15:41.914Z",
+  "last": "2026-11-25"
+ },
+ "laterite|researchanalystuganda": {
+  "first": "2026-11-03T11:15:41.914Z",
+  "last": "2026-12-17"
+ },
+ "kakirasugar|executiveassistanttoprojectdirector": {
+  "first": "2026-11-03T11:15:41.914Z",
+  "last": "2026-11-06"
+ },
+ "eastafricandevelopmentbank|managerprocurement": {
+  "first": "2026-11-03T11:15:41.914Z",
+  "last": "2026-11-10"
+ },
+ "mtnuganda|supervisortrainingcustomeroperations": {
+  "first": "2026-11-03T19:45:34.796Z",
+  "last": "2026-11-09"
+ },
+ "mtnuganda|specialistproductsqualityassurancetesting": {
+  "first": "2026-11-03T19:45:34.796Z",
+  "last": "2026-11-11"
+ },
+ "mtnuganda|managerdigitalchannels": {
+  "first": "2026-11-03T19:45:34.796Z",
+  "last": "2026-11-11"
+ },
+ "givedirectly|associatefieldmanagerexternalrelations": {
+  "first": "2026-11-05T11:26:52.631Z",
+  "last": "2026-11-19"
+ },
+ "bracinternational|assistantofficeraimsupportandreporting": {
+  "first": "2026-11-06T19:39:02.185Z",
+  "last": "2026-11-19"
+ },
+ "bracinternational|drivergulu": {
+  "first": "2026-11-06T19:39:02.185Z",
+  "last": "2026-11-19"
+ },
+ "bracinternational|driverkampala": {
+  "first": "2026-11-06T19:39:02.185Z",
+  "last": "2026-11-19"
+ },
+ "bracinternational|programofficermultiplelocations": {
+  "first": "2026-11-06T19:39:02.185Z",
+  "last": "2026-11-19"
+ },
+ "vivoenergy|marketingmanager": {
+  "first": "2026-11-06T19:39:02.185Z",
+  "last": "2026-11-25"
+ },
+ "bracinternational|seniorofficerhumanresourcearua": {
+  "first": "2026-11-06T19:39:02.185Z",
+  "last": "2026-11-25"
+ },
+ "bracinternational|seniorofficerhumanresourcefortportal": {
+  "first": "2026-11-06T19:39:02.185Z",
+  "last": "2026-11-25"
+ },
+ "bracinternational|seniorofficerhumanresourcegulu": {
+  "first": "2026-11-06T19:39:02.185Z",
+  "last": "2026-11-25"
+ },
+ "bracinternational|seniorofficerhumanresourcekamuli": {
+  "first": "2026-11-06T19:39:02.185Z",
+  "last": "2026-11-25"
+ },
+ "bracinternational|seniorofficerhumanresourcembale": {
+  "first": "2026-11-06T19:39:02.185Z",
+  "last": "2026-11-25"
+ },
+ "bracinternational|seniorofficerhumanresourcepallisa": {
+  "first": "2026-11-06T19:39:02.185Z",
+  "last": "2026-11-25"
+ },
+ "bracinternational|seniorofficerinformationtechnologyiganga": {
+  "first": "2026-11-06T19:39:02.185Z",
+  "last": "2026-11-25"
+ },
+ "bracinternational|seniorofficerinformationtechnologykampala": {
+  "first": "2026-11-06T19:39:02.185Z",
+  "last": "2026-11-25"
+ },
+ "bracinternational|seniorofficerinformationtechnologygulu": {
+  "first": "2026-11-06T19:39:02.185Z",
+  "last": "2026-11-25"
+ },
+ "oneacrefund|ugandaagroforestryleadfixedterm": {
+  "first": "2026-11-06T19:39:02.185Z",
+  "last": "2026-12-17"
+ },
+ "mtnuganda|coordinatorprojectsupportandcapextechnology": {
+  "first": "2026-11-09T19:59:28.592Z",
+  "last": "2026-11-13"
+ },
+ "unicef|nationaldataconsultantstrengthengovnmntcapacityonclimaterelatedlossdamagedevelopmentofacountrysupportsystemproposalwashenvironmentclimatekampalaofficebased5months596877": {
+  "first": "2026-11-09T19:59:28.592Z",
+  "last": "2026-11-13"
+ },
+ "mtnuganda|senioranalystcustomervaluemanagementmarketing": {
+  "first": "2026-11-09T19:59:28.592Z",
+  "last": "2026-11-13"
+ },
+ "mtnuganda|generalmanagergrowthandnewbusinessenterprisemanagement": {
+  "first": "2026-11-09T19:59:28.592Z",
+  "last": "2026-11-16"
+ },
+ "path|temporaryresearchassistantsdatacollectorstocollectdataforthevalueandpreferencestudyuganda": {
+  "first": "2026-11-09T19:59:28.592Z",
+  "last": "2026-11-10"
+ },
+ "worldfoodprogramme|programmeassistantcooperatingpartnermanagementteamcpmtsc5kampala": {
+  "first": "2026-11-10T15:11:04.230Z",
+  "last": "2026-11-23"
+ },
+ "worldvision|projectofficerfmnr": {
+  "first": "2026-11-10T21:25:00.043Z",
+  "last": "2026-11-18"
+ },
+ "worldfoodprogramme|programmeassociatecashbasedtransferscbtsc6moroto": {
+  "first": "2026-11-11T11:24:25.345Z",
+  "last": "2026-11-24"
+ },
+ "eastafricandevelopmentbank|managercreditrisk": {
+  "first": "2026-11-11T11:24:25.345Z",
+  "last": "2026-11-23"
+ },
+ "eastafricandevelopmentbank|managerlegalservices": {
+  "first": "2026-11-11T11:24:25.345Z",
+  "last": "2026-11-23"
+ },
+ "norwegianrefugeecouncil|cleanerugandakampala": {
+  "first": "2026-11-11T19:50:09.162Z",
+  "last": "2026-11-16"
+ },
+ "danishrefugeecouncil|administrativeassistant": {
+  "first": "2026-11-11T19:50:09.162Z",
+  "last": "2026-11-17"
+ },
+ "dfcubank|creditcontrolofficer1position": {
+  "first": "2026-11-11T19:50:09.162Z",
+  "last": "2026-11-19"
+ },
+ "dfcubank|teamleader8211reconciliation1position": {
+  "first": "2026-11-11T19:50:09.162Z",
+  "last": "2026-11-19"
+ },
+ "sunking|regionalbusinessmanagercleancookinglpguganda": {
+  "first": "2026-11-11T19:50:09.162Z",
+  "last": "2026-12-17"
+ },
+ "sunking|regionaldistributionmanagercleancookinglpguganda": {
+  "first": "2026-11-11T19:50:09.162Z",
+  "last": "2026-12-17"
+ },
+ "dfcubank|peoplecultureoperationsofficergradedf51position": {
+  "first": "2026-11-12T11:45:16.705Z",
+  "last": "2026-11-18"
+ },
+ "sunking|sunkingshopexecutivedokolo": {
+  "first": "2026-11-12T11:45:16.705Z",
+  "last": "2026-12-07"
+ },
+ "sunking|sunkingshopexecutivekamuli": {
+  "first": "2026-11-12T11:45:16.705Z",
+  "last": "2026-12-07"
+ },
+ "sunking|sunkingshopexecutivekumi": {
+  "first": "2026-11-12T11:45:16.705Z",
+  "last": "2026-12-07"
+ },
+ "sunking|sunkingshopexecutivemayuge": {
+  "first": "2026-11-12T11:45:16.705Z",
+  "last": "2026-12-07"
+ },
+ "sunking|sunkingshopexecutivemityana": {
+  "first": "2026-11-12T11:45:16.705Z",
+  "last": "2026-12-07"
+ },
+ "sunking|sunkingshopexecutivemubende": {
+  "first": "2026-11-12T11:45:16.705Z",
+  "last": "2026-12-07"
+ },
+ "sunking|sunkingshopexecutivepallisa": {
+  "first": "2026-11-12T11:45:16.705Z",
+  "last": "2026-12-07"
+ },
+ "sunking|areabusinessmanagerdokolo": {
+  "first": "2026-11-12T11:45:16.705Z",
+  "last": "2026-12-07"
+ },
+ "sunking|areabusinessmanagerkamuli": {
+  "first": "2026-11-12T11:45:16.705Z",
+  "last": "2026-12-07"
+ },
+ "sunking|areabusinessmanagerkumi": {
+  "first": "2026-11-12T11:45:16.705Z",
+  "last": "2026-12-07"
+ },
+ "sunking|areabusinessmanagermayuge": {
+  "first": "2026-11-12T11:45:16.705Z",
+  "last": "2026-12-07"
+ },
+ "sunking|areabusinessmanagermityana": {
+  "first": "2026-11-12T11:45:16.705Z",
+  "last": "2026-12-07"
+ },
+ "sunking|areabusinessmanagermubende": {
+  "first": "2026-11-12T11:45:16.705Z",
+  "last": "2026-12-07"
+ },
+ "sunking|areabusinessmanagerpallisa": {
+  "first": "2026-11-12T11:45:16.705Z",
+  "last": "2026-12-07"
+ },
+ "wateraid|communityfacilitatorwashsrhrproject": {
+  "first": "2026-11-12T20:22:08.582Z",
+  "last": "2026-11-25"
+ },
+ "wateraid|projectofficerwashsrhrproject": {
+  "first": "2026-11-12T20:22:08.582Z",
+  "last": "2026-11-25"
+ },
+ "sunking|sunkingshopexecutivembale": {
+  "first": "2026-11-12T20:22:08.582Z",
+  "last": "2026-12-07"
+ },
+ "educate|deliveryofficerexpinternalopportunity": {
+  "first": "2026-11-13T11:28:13.781Z",
+  "last": "2026-11-15"
+ },
+ "danishrefugeecouncil|administrationofficer": {
+  "first": "2026-11-16T19:48:23.373Z",
+  "last": "2026-11-29"
+ },
+ "bracugandabank|supervisorregulatorycomplianceamlcft": {
+  "first": "2026-11-17T16:25:41.774Z",
+  "last": "2026-11-20"
+ },
+ "bracugandabank|securityofficer": {
+  "first": "2026-11-17T16:25:41.774Z",
+  "last": "2026-11-24"
+ },
+ "kakirasugar|supervisorirrigation": {
+  "first": "2026-11-17T16:25:41.774Z",
+  "last": "2026-11-30"
+ },
+ "bracinternational|technicalsectorofficeragriculturegulu": {
+  "first": "2026-11-17T16:25:41.774Z",
+  "last": "2026-11-25"
+ },
+ "bracinternational|technicalsectorofficerlivestockgulu": {
+  "first": "2026-11-17T16:25:41.774Z",
+  "last": "2026-11-25"
+ },
+ "ugandaairlines|chieffinanceofficer": {
+  "first": "2026-11-17T16:25:41.774Z",
+  "last": "2026-12-01"
+ },
+ "mkopa|regionalretailteamlead": {
+  "first": "2026-11-17T16:25:41.774Z",
+  "last": "2026-12-17"
+ },
+ "coregroup|cgppconsultantrosteroutbreakpreparednessreadinessandresponsepolioeradicationmaternalandchildhealth": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-12-17"
+ },
+ "christianblindmission|requestforproposalsrfpexternalauditservices": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-12-04"
+ },
+ "laterite|researchanalyst": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-11-28"
+ },
+ "internationalrescuecommittee|supplychaincoordinator": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-11-25"
+ },
+ "catholicreliefservices|technicaladvisoriiclimatechangelandscaperestoration": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-11-30"
+ },
+ "oneacrefund|ugandacustomerservicerepresentativefixedterm": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-12-01"
+ },
+ "oneacrefund|ugandaregionaldatacoordinatorfixedterm": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-12-17"
+ },
+ "drdenismukwegefoundation|conflictrelatedsexualviolenceprojectmanagerourvoiceourjusticeovojproject": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-11-22"
+ },
+ "zoa|financemanagernationalposition": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-11-25"
+ },
+ "internationalrescuecommittee|projectdirectorplaymatters": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-11-30"
+ },
+ "internationalrescuecommittee|regionalsafetysecuritydirector": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-12-17"
+ },
+ "impactinitiatives|seniordataanalystforethiopiabasedinkampala": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-11-30"
+ },
+ "sparkmicrogrants|seniorinnovationassociate": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-12-15"
+ },
+ "internationalrescuecommittee|seniorprogramqualityandlearningofficerpowerpartnership": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-11-25"
+ },
+ "catholicreliefservices|seniorprojectofficercommunications": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-11-30"
+ },
+ "catholicreliefservices|seniorprojectofficerprivatesectorengagementandmarkets": {
+  "first": "2026-11-18T01:14:25.910Z",
+  "last": "2026-11-20"
+ },
+ "bracinternational|technicalsectorofficereducationgulu": {
+  "first": "2026-11-18T12:10:13.856Z",
+  "last": "2026-11-25"
+ },
+ "danishrefugeecouncil|nationalanticipatoryactionmanager": {
+  "first": "2026-11-18T12:10:13.856Z",
+  "last": "2026-12-01"
+ },
+ "unofficeforthecoordinationofhumanitarianaffairs|associatehumanitarianaffairsofficeraccountabilityandimpactteamaitliaisonp2": {
+  "first": "2026-11-18T20:51:14.560Z",
+  "last": "2026-11-19"
+ },
+ "bracinternational|technicalsectorofficercommunitymobilizationtsocmgulu": {
+  "first": "2026-11-18T20:51:14.560Z",
+  "last": "2026-11-25"
+ },
+ "cordaid|regionalhumanitarianmanagerhorneasterncentralandsouthernafrica": {
+  "first": "2026-11-19T12:03:52.938Z",
+  "last": "2026-11-30"
+ },
+ "oneacrefund|grantsfinanceseniorassociatemanager": {
+  "first": "2026-11-19T20:55:38.925Z",
+  "last": "2026-12-17"
+ },
+ "oneacrefund|ugandaheadofgovernmentrelationsandpartnerships": {
+  "first": "2026-11-20T20:40:10.533Z",
+  "last": "2026-12-17"
+ },
+ "kakirasugar|technicaltraineragriculture": {
+  "first": "2026-11-23T13:33:49.570Z",
+  "last": "2026-12-07"
+ },
+ "internationalorganizationformigration|cfaug0082026dataanalysistandadministratorochaconsultanta3positions": {
+  "first": "2026-11-24T02:31:56.835Z",
+  "last": "2026-11-29"
+ },
+ "msactionaiddenmark|digitalplatformsanddesignofficer": {
+  "first": "2026-11-24T02:31:56.835Z",
+  "last": "2026-12-05"
+ },
+ "msactionaiddenmark|globalplatformdigitallearningspecialist": {
+  "first": "2026-11-24T02:31:56.835Z",
+  "last": "2026-12-05"
+ },
+ "msactionaiddenmark|globalplatformnetworkcoordinator": {
+  "first": "2026-11-24T02:31:56.835Z",
+  "last": "2026-12-05"
+ },
+ "kakirasugar|superintedentshiftmechanical": {
+  "first": "2026-11-24T14:12:18.288Z",
+  "last": "2026-12-08"
+ },
+ "kakirasugar|supervisoroutgrowers": {
+  "first": "2026-11-24T14:12:18.288Z",
+  "last": "2026-12-08"
+ },
+ "oneacrefund|programexpansionassociatefixedterm": {
+  "first": "2026-11-24T14:12:18.288Z",
+  "last": "2026-12-17"
+ },
+ "internationalorganizationformigration|cfaug0072026mappingoftraininginstitutionsandalignmentofcertificationpathways": {
+  "first": "2026-11-25T00:04:05.610Z",
+  "last": "2026-12-01"
+ },
+ "ugandaairlines|flightdispatcher": {
+  "first": "2026-11-25T19:32:47.143Z",
+  "last": "2026-12-09"
+ },
+ "worldvision|directorinnovationandcontinuousanalyticsassuranceinternalaudit": {
+  "first": "2026-11-25T19:32:47.143Z",
+  "last": "2026-12-15"
+ },
+ "danishrefugeecouncil|projectofficereconomicrecovery": {
+  "first": "2026-11-26T17:16:01.533Z",
+  "last": "2026-12-02"
+ },
+ "internationalorganizationformigration|vnug0012026driverg2kampalauganda2positions": {
+  "first": "2026-11-26T17:16:01.533Z",
+  "last": "2026-12-11"
+ },
+ "internationalorganizationformigration|vnug0022026liaisonassistantg4kampalauganda1position": {
+  "first": "2026-11-26T17:16:01.533Z",
+  "last": "2026-12-11"
+ },
+ "internationalorganizationformigration|vnug0032026seniordriverg3kampalauganda1position": {
+  "first": "2026-11-26T17:16:01.533Z",
+  "last": "2026-12-11"
+ },
+ "bracugandabank|itapplicationsupportofficer": {
+  "first": "2026-11-27T01:53:55.120Z",
+  "last": "2026-12-02"
+ },
+ "agencyfortechnicalcooperationanddevelopment|juniordataanalyst": {
+  "first": "2026-11-27T01:53:55.120Z",
+  "last": "2026-12-08"
+ },
+ "agencyfortechnicalcooperationanddevelopment|regionalfinanceofficer": {
+  "first": "2026-11-27T01:53:55.120Z",
+  "last": "2026-12-08"
+ },
+ "sparkmicrogrants|deputychieffinancialofficer": {
+  "first": "2026-11-27T01:53:55.120Z",
+  "last": "2026-12-10"
+ },
+ "sparkmicrogrants|programdesigndirector": {
+  "first": "2026-11-27T01:53:55.120Z",
+  "last": "2026-12-17"
+ },
+ "danishrefugeecouncil|protectionofficerchildlabourpreventionandresponsiblebusinessconductrbc": {
+  "first": "2026-11-27T13:01:58.211Z",
+  "last": "2026-12-03"
+ },
+ "educate|implementationmanager": {
+  "first": "2026-11-27T13:01:58.211Z",
+  "last": "2026-12-17"
+ },
+ "malteserinternational|regionalcommunicationscoordinatorafrica": {
+  "first": "2026-11-27T23:41:07.270Z",
+  "last": "2026-12-17"
+ },
+ "worldfoodprogramme|aviationassistantfinanceandadministrationssa5kampalakajjansi": {
+  "first": "2026-11-28T17:45:38.912Z",
+  "last": "2026-12-11"
+ },
+ "worldfoodprogramme|aviationassistantssa5kampalakajjansi": {
+  "first": "2026-11-28T17:45:38.912Z",
+  "last": "2026-12-11"
+ },
+ "worldfoodprogramme|businesssupportassistantaviationssa4kampalakajjansi": {
+  "first": "2026-11-28T17:45:38.912Z",
+  "last": "2026-12-11"
+ },
+ "worldfoodprogramme|businesssupportassistanttaskingandbookingssa4kampalakajjansi": {
+  "first": "2026-11-28T17:45:38.912Z",
+  "last": "2026-12-11"
+ },
+ "bracugandabank|loancollectionofficers": {
+  "first": "2026-11-30T14:18:58.573Z",
+  "last": "2026-12-04"
+ },
+ "mtnuganda|accountspecialistcommercial": {
+  "first": "2026-12-02T03:26:01.078Z",
+  "last": "2026-12-04"
+ },
+ "danishrefugeecouncil|genderassistant": {
+  "first": "2026-12-02T03:26:01.078Z",
+  "last": "2026-12-09"
+ },
+ "norwegianrefugeecouncil|protectionofficerugandakampala": {
+  "first": "2026-12-03T03:00:31.808Z",
+  "last": "2026-12-05"
+ },
+ "internationalrescuecommittee|educationtechnicalcoordinator": {
+  "first": "2026-12-03T03:00:31.808Z",
+  "last": "2026-12-17"
+ },
+ "norwegianrefugeecouncil|protectiontechnicalassistantugandakampala": {
+  "first": "2026-12-03T03:00:31.808Z",
+  "last": "2026-12-17"
+ },
+ "helpachild|financemanageruganda": {
+  "first": "2026-12-03T03:00:31.808Z",
+  "last": "2026-12-05"
+ },
+ "stanbicbankuganda|corporatesalesmanagerglobalmarkets": {
+  "first": "2026-12-04T04:45:10.585Z",
+  "last": "2026-12-08"
+ },
+ "mtnuganda|specialistcorporateaccounts": {
+  "first": "2026-12-04T15:17:18.529Z",
+  "last": "2026-12-11"
+ },
+ "eastafricandevelopmentbank|managerrealestatedevelopmentandmanagement": {
+  "first": "2026-12-04T15:17:18.529Z",
+  "last": "2026-12-17"
+ },
+ "danishrefugeecouncil|headofprogramme": {
+  "first": "2026-12-04T15:17:18.529Z",
+  "last": "2026-12-17"
+ },
+ "jumia|socialmediamanagerjumiafulltime": {
+  "first": "2026-12-04T15:17:18.529Z",
+  "last": "2026-12-17"
+ },
+ "ctgcommittedtogood|heavydutydriver": {
+  "first": "2026-12-05T18:22:21.487Z",
+  "last": "2026-12-08"
+ },
+ "planinternational|projectmanagerocha": {
+  "first": "2026-12-07T08:52:32.989Z",
+  "last": "2026-12-11"
+ },
+ "mkopa|retailmanager": {
+  "first": "2026-12-07T23:13:12.820Z",
+  "last": "2026-12-17"
+ },
+ "givedirectly|treasuryassociateremote": {
+  "first": "2026-12-08T11:11:38.337Z",
+  "last": "2026-12-17"
+ },
+ "christianblindmission|seniorportfoliomanagerntds": {
+  "first": "2026-12-08T11:11:38.337Z",
+  "last": "2026-12-17"
+ },
+ "mtnuganda|graduatetrainee": {
+  "first": "2026-12-09T11:54:35.900Z",
+  "last": "2026-12-10"
+ },
+ "educate|programmecoordinatorpartnership": {
+  "first": "2026-12-11T11:06:23.187Z",
+  "last": "2026-12-17"
+ },
+ "educate|logisticscoordinator": {
+  "first": "2026-12-12T06:05:05.943Z",
+  "last": "2026-12-17"
+ },
+ "oneacrefund|contentdevelopmentassociatefixedterm": {
+  "first": "2026-12-13T13:48:07.460Z",
+  "last": "2026-12-17"
+ },
+ "fhi360|responsepreparednessandoutbreakcoordinator": {
+  "first": "2026-12-13T13:48:07.460Z",
+  "last": "2026-12-13"
+ },
+ "fhi360|technicaladvisorglobalhealthsecurityoutbreakpreparednessandresponse": {
+  "first": "2026-12-13T13:48:07.460Z",
+  "last": "2026-12-13"
+ },
+ "worldvision|resourcedevelopmentspecialistwash": {
+  "first": "2026-12-13T13:48:07.460Z",
+  "last": "2026-12-15"
+ },
+ "hekseper|multipurposecashassistancempcaofficernakivalerefugeesettlementuganda": {
+  "first": "2026-12-15T02:33:28.062Z",
+  "last": "2026-12-17"
+ },
+ "hekseper|protectiongenderbasedviolenceofficernakivalerefugeesettlementuganda": {
+  "first": "2026-12-15T02:33:28.062Z",
+  "last": "2026-12-17"
+ },
+ "unhcr|interagencycoordinationassociate": {
+  "first": "2026-12-15T23:43:51.740Z",
+  "last": "2026-12-17"
+ },
+ "unhcr|registrationassociate": {
+  "first": "2026-12-15T23:43:51.740Z",
+  "last": "2026-12-17"
+ },
+ "mkopa|salesexecutivekayunga": {
+  "first": "2026-12-15T23:43:51.740Z",
+  "last": "2026-12-17"
+ },
+ "unhcr|seniorprotectionassociate": {
+  "first": "2026-12-15T23:43:51.740Z",
+  "last": "2026-12-17"
+ },
+ "sunking|telecollectionagent": {
+  "first": "2026-12-16T11:54:23.552Z",
+  "last": "2026-12-17"
+ },
+ "mkopa|productsecuritylead": {
+  "first": "2026-12-16T11:54:23.552Z",
+  "last": "2026-12-17"
+ },
+ "oneacrefund|ugandaseniorprocurementspecialistfixedterm": {
+  "first": "2026-12-16T11:54:23.552Z",
+  "last": "2026-12-17"
+ },
+ "christianblindmission|globalheadprogrammeimplementationsupport": {
+  "first": "2026-12-17T01:53:51.851Z",
+  "last": "2026-12-17"
+ },
+ "raisingthevillage|managermelmonitoringevaluationandlearning": {
+  "first": "2026-12-17T03:34:56.379Z",
+  "last": "2026-12-17"
+ }
+}

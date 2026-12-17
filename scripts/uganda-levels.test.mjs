@@ -47,3 +47,8 @@ test('clear title signals apply only without stronger experience evidence',()=>{
   for(const title of ['Analyst','Business Partner','Professional']) assert.equal(inferLevel({title}), 'Not stated');
   assert.equal(inferLevel({title:'Senior Technician',experience:'1 year'}), 'Senior / management');
 });
+
+test('newest jobs come first, then entry and mid level within the same day',()=>{
+  const jobs=[{title:'Old Officer',firstSeenAt:'2026-11-01T01:00:00Z'},{title:'New Director',firstSeenAt:'2026-12-17T01:00:00Z'},{title:'New Officer',firstSeenAt:'2026-12-17T09:00:00Z'}];
+  assert.deepEqual(jobs.sort(compareUgandaJobs).map(j=>j.title),['New Officer','New Director','Old Officer']);
+});

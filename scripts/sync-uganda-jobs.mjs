@@ -6,6 +6,7 @@ import {applyReviewDecision} from './uganda-review-decisions.mjs';
 import {isUgandaLocation,ugandaDistrict} from '../assets/uganda-locations.mjs';
 import {reliefWebDuplicate,JOB_USER_AGENT} from './uganda-reliefweb.mjs';
 import {normalizeDeadline,cleanLocation} from '../assets/uganda-data.mjs';
+import {stampFirstSeen} from './uganda-first-seen.mjs';
 import {inferLevel,compareUgandaJobs} from '../assets/uganda-levels.mjs';
 import fs from "node:fs/promises";
 import {employerSources} from './uganda-source-registry.mjs';
@@ -13,6 +14,7 @@ import {collectExtraSources,collectReliefWeb} from './uganda-extra-sources.mjs';
 import {listingProblem} from './employer-verification.mjs';
 
 const OUTPUT = new URL("../data/uganda-jobs.json", import.meta.url);
+const SEEN = new URL('../data/uganda-first-seen.json', import.meta.url);
 const REVIEW = new URL("../data/uganda-jobs-review.json", import.meta.url);
 const SEARCH_URL = "https://worldvision.wd1.myworkdayjobs.com/wday/cxs/worldvision/WorldVisionInternational/jobs";
 const PUBLIC_BASE = "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational";
@@ -252,7 +254,11 @@ async function main() {
   const deduped = [...unique.values()].map(job=>({...job,level:!job.level||job.level==='Not stated'?inferLevel(job):job.level}));
   const removals=await loadRemovals();
   const decided=deduped.filter(job=>!isRemoved(job,removals)).map(job=>applyReviewDecision(job,decisions));
-  let jobs = decided.filter(job => job.verification.status === "official-source" && (!job.deadline||Date.parse(job.deadline)>Date.now())).sort(compareUgandaJobs);
+  const open = decided.filter(job => job.verification.status === "official-source" && (!job.deadline||Date.parse(job.deadline)>Date.now()));
+  let seenBefore={};try{seenBefore=JSON.parse(await fs.readFile(SEEN,'utf8'))}catch{}
+  const seen=stampFirstSeen(open,seenBefore,now);
+  let jobs = seen.jobs.sort(compareUgandaJobs);
+  if(!process.argv.includes("--dry-run"))await fs.writeFile(SEEN,JSON.stringify(seen.registry,null,1)+'\n');
   const review = decided.filter(job => job.verification.status === "review").map(listJob);
   if(!process.argv.includes("--dry-run"))jobs=await generateJobPages("uganda",jobs);
   const feed = {
@@ -260,7 +266,7 @@ async function main() {
     country: "Uganda",
     jobCount: jobs.length,
     sources: sourceStatus,
-    methodology: "Official employer feeds, reviewed employer submissions and configured humanitarian APIs. Expired vacancies are excluded. Levels are inferred from titles, experience and descriptions, with entry and mid-level roles shown before senior positions; confirm requirements with the employer. Source checks do not guarantee suitability or hiring.",
+    methodology: "Official employer feeds, reviewed employer submissions and configured humanitarian APIs. Expired vacancies are excluded. Levels are inferred from titles, experience and descriptions, with the newest jobs shown first; confirm requirements with the employer. Source checks do not guarantee suitability or hiring.",
     jobs
   };
   if (process.argv.includes("--dry-run")) {

@@ -23,7 +23,15 @@ export function inferLevel(job) {
 export function compareUgandaJobs(a, b) {
   const senior = job => (job.level || inferLevel(job)) === LEVELS[3];
   const closes = job => Number.isFinite(Date.parse(job.deadline)) ? Date.parse(job.deadline) : Infinity;
-  return Number(senior(a)) - Number(senior(b)) || closes(a) - closes(b) || String(a.title).localeCompare(String(b.title));
+  // Newest day first; within a day, entry and mid-level before senior.
+  const added = job => Math.floor((Date.parse(job.firstSeenAt) || 0) / 86400000);
+  return added(b) - added(a) || Number(senior(a)) - Number(senior(b)) || closes(a) - closes(b) || String(a.title).localeCompare(String(b.title));
+}
+
+export const isNewJob = (job, now = Date.now()) => now - Date.parse(job.firstSeenAt) < 3 * 86400000;
+export function compareClosing(a, b) {
+  const closes = job => Number.isFinite(Date.parse(job.deadline)) ? Date.parse(job.deadline) : Infinity;
+  return (closes(a) - closes(b) || 0) || compareUgandaJobs(a, b);
 }
 
 export const ugandaExamples = jobs => jobs.filter(job => [LEVELS[1], LEVELS[2]].includes(job.level || inferLevel(job))).sort(compareUgandaJobs).slice(0, 2);

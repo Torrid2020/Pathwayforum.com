@@ -3,6 +3,7 @@ import {createRobotsPolicy,singleFetchClient} from './uganda-single-fetch.mjs';
 import {suspiciousRecruitment} from './recruitment-language.mjs';
 import {contentHash} from './uganda-review-decisions.mjs';
 import {isUgandaLocation} from '../assets/uganda-locations.mjs';
+import {fetchAdvertPages} from './uganda-advert-pages.mjs';
 import {fetchPublicAts} from './uganda-public-ats.mjs';
 import {fetchReliefWeb,JOB_USER_AGENT} from './uganda-reliefweb.mjs';
 import {normalizeDeadline,cleanLocation} from '../assets/uganda-data.mjs';
@@ -42,7 +43,7 @@ export async function collectExtraSources(){
  async function worker(){while(cursor<sources.length){
   const s=sources[cursor++],client=s.singleFetch?singleFetchClient(checkPolicy):null,io=client||{request,json};
   try{
-   const records=await(s.method==='directory'?Object.assign([],{manualReview:true,note:'Listed for you to browse; vacancies are not imported automatically.'}):s.method==='greenhouse'?greenhouse(s):s.method==='smartrecruiters'?smart(s):s.method==='workday'?workday(s,io):s.method==='structured'?structured(s):['ashby','workable','lever'].includes(s.method)?fetchPublicAts(s,io.json):s.singleFetch&&s.method!=='oracle'?fetchOfficial(s,io):fetchAutomatic(s,{request:io.request,json:io.json,strip,structuredJobs,fromSchema}));
+   const records=await(s.method==='advert-pages'?fetchAdvertPages(s,{request:async url=>{await checkPolicy(url);return request(url)}}):s.method==='directory'?Object.assign([],{manualReview:true,note:'Listed for you to browse; vacancies are not imported automatically.'}):s.method==='greenhouse'?greenhouse(s):s.method==='smartrecruiters'?smart(s):s.method==='workday'?workday(s,io):s.method==='structured'?structured(s):['ashby','workable','lever'].includes(s.method)?fetchPublicAts(s,io.json):s.singleFetch&&s.method!=='oracle'?fetchOfficial(s,io):fetchAutomatic(s,{request:io.request,json:io.json,strip,structuredJobs,fromSchema}));
    const jobs=records.map(j=>normal(s,j)).filter(Boolean),manual=records.manualReview||(s.method==='structured'&&!records.length);
    results.push({source:s,jobs:manual?[]:jobs,status:manual?'manual-review':'connected',recordsRead:records.recordsRead??records.length,contentFetches:client?.count??null,message:records.note||(manual?'Career page reached; no structured vacancies available. Review the official page manually.':'Automatic collector checked the recruitment source. '+(records.recordsRead??records.length)+' vacancy records read; '+jobs.filter(j=>j.verification.status==='official-source').length+' passed publication filters.')});
   }catch(e){results.push({source:s,jobs:[],recordsRead:0,contentFetches:client?.count??null,status:e.sourceStatus||(s.singleFetch||s.method==='ucaa'?'manual-review':'unavailable'),message:e.message})}

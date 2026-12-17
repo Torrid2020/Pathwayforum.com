@@ -3,7 +3,7 @@ import {createDescriptionView} from './job-description-view.mjs';
 import {trustMarkup} from './job-trust.mjs';
 import {cardShareButton,bindCardShares} from './job-share.mjs';
 import {normalizeDeadline} from './uganda-data.mjs';
-import {inferLevel,compareUgandaJobs} from './uganda-levels.mjs';
+import {inferLevel,compareUgandaJobs,compareClosing,isNewJob} from './uganda-levels.mjs';
 const ugandaDate = value => new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Kampala',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(value));
 function deadlineLabel(job){if(!normalizeDeadline(job.deadline))return 'Check the official deadline';const end=new Date(job.deadline);if(!Number.isFinite(end.getTime()))return 'Check the official deadline';if(end.getTime()<Date.now())return 'Closed';const days=Math.round((Date.parse(ugandaDate(end))-Date.parse(ugandaDate(Date.now())))/86400000);return days===0?'Closes today':days===1?'Closes tomorrow':'Closes in '+days+' days';}
 const descriptionView=createDescriptionView(document.querySelector('#full-description'));
@@ -43,7 +43,7 @@ function filtered() {
     (!$("#district").value || job.district === $("#district").value) &&
     (!$("#category").value || job.category === $("#category").value) &&
     (!$("#type").value || job.employmentType === $("#type").value)
-  ).sort(compareUgandaJobs);
+  ).sort($("#sort").value === "closing" ? compareClosing : compareUgandaJobs);
 }
 
 bindCardShares(document.querySelector('#grid'));
@@ -51,14 +51,14 @@ function render() {
   const list = filtered();
   $("#count").textContent = list.length;
   $("#count-noun").textContent=list.length===1?"job":"jobs";
-  $("#grid").innerHTML = list.length ? list.map((job,index) => `${job.level==='Senior / management'&&(index===0||list[index-1].level!=='Senior / management')?'<h3 class="senior-heading">Senior and management roles</h3>':''}
+  $("#grid").innerHTML = list.length ? list.map((job) => `
     <article class="card">
       <div class="company"><div class="logo">${esc(initials(job.employer))}</div><div><b>${esc(job.employer)}</b><small>✓ ${esc(job.verification.label)}</small></div><button class="save ${saved.has(job.id) ? "on" : ""}" type="button" data-save="${esc(job.id)}" aria-pressed="${saved.has(job.id)}" aria-label="Save ${esc(job.title)}">${saved.has(job.id) ? "Saved" : "Save"}</button></div>
-      <h3><a href="${esc(job.pagePath||'?job='+encodeURIComponent(job.id))}">${esc(job.title)}</a></h3>
+      <h3>${isNewJob(job)?'<span class="tag" style="background:#b34408;color:#fff;margin-right:8px;vertical-align:middle">New</span>':''}<a href="${esc(job.pagePath||'?job='+encodeURIComponent(job.id))}">${esc(job.title)}</a></h3>
       <div class="meta"><span class="tag">${esc(job.level)}</span><span class="tag">${esc(job.location)}</span><span class="tag">${esc(job.employmentType)}</span><span class="tag">${esc(job.category)}</span></div>
       ${trustMarkup(job)}
       ${cardShareButton(job)}
-      <div class="foot"><span>${esc(job.workplace)}</span><a class="view" href="${esc(job.pagePath||'?job='+encodeURIComponent(job.id))}">View details →</a></div>
+      <div class="foot"><span>${esc(job.workplace)}${job.firstSeenAt?' · Added '+age(job.firstSeenAt):''}</span><a class="view" href="${esc(job.pagePath||'?job='+encodeURIComponent(job.id))}">View details →</a></div>
     </article>`).join("") : '<div class="empty"><h3>No matching jobs right now.</h3><p>Clear a filter or check again after the next automatic update.</p></div>';
   if(!jobs.length){$("#count").parentElement.hidden=true;$("#grid").innerHTML='<div class="empty"><p>New jobs are checked daily. Join our WhatsApp group to hear first.</p><a class="button" href="https://chat.whatsapp.com/LSOORCNih13GDiMtwgfoce">Join WhatsApp</a></div>';}
   document.querySelectorAll("[data-save]").forEach((button) => button.addEventListener("click", () => {
@@ -109,7 +109,7 @@ function closeDetail(push = true) {
   scrollTo(0, 0);
 }
 
-["query", "district", "category", "type", "sector", "level"].forEach((id) => $("#" + id).addEventListener(id === "query" ? "input" : "change", render));
+["query", "district", "category", "type", "sector", "level", "sort"].forEach((id) => $("#" + id).addEventListener(id === "query" ? "input" : "change", render));
 $("#saved-toggle").addEventListener("click", (event) => {
   showSaved = !showSaved;
   event.currentTarget.classList.toggle("active", showSaved);

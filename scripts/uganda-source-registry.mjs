@@ -181,4 +181,15 @@ const more = [
  ['rhu','Reproductive Health Uganda','Health','https://www.rhu.or.ug/careers/','directory']
 ];
 const singleIds = new Set(['nssf-uganda',...additions.map(r=>r[0]),...more.filter(r=>r[4]==='rss-advert').map(r=>r[0])]);
-export const employerSources = [...rows,...additions,...more].map(([id,employer,sector,url,method,adapter])=>({id,name:employer+' Careers',employer,sector,url,method,adapter:adapter||null,trust:'official',...(singleIds.has(id)?{singleFetch:true}:{})}));
+// Listing page plus one request per advert; the value picks out the advert links.
+const advertPages = {
+ idi: '^/opportunities/home/selected_job/\\d+',
+ 'red-cross': '^/opportunity/[^/]+',
+ ursb: '^/jobs/[^/]+',
+ uwa: '^/jobs/[^/]+',
+ 'gulu-university': '^/career_opportunity/[^/]+',
+ busitema: '^/human-resource/vacancies/[^/]+/?$',
+ uetcl: '^/20\\d\\d/\\d\\d/\\d\\d/[^/]+',
+ 'nssf-uganda': '^/specials/featured-jobs/[^/]+'
+};
+export const employerSources = [...rows,...additions,...more].map(([id,employer,sector,url,method,adapter])=>({id,name:employer+' Careers',employer,sector,url,method,adapter:adapter||null,trust:'official',...(singleIds.has(id)?{singleFetch:true}:{})})).map(source=>advertPages[source.id]?{...source,method:'advert-pages',adapter:advertPages[source.id],singleFetch:false}:source);

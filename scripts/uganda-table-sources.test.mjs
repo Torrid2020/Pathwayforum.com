@@ -26,6 +26,14 @@ test('FINCA table gives the dates and branches, with the advert text when it loa
  assert.match(jobs[0].description,/Branches: Katwe, Jinja\. Summary The Teller/);
 });
 
+test('FINCA advert text stops before the application form and site footer',async()=>{
+ const list='<table><tbody><tr><td>Teller</td><td></td><td>Katwe</td><td>14/12/2026 - 29/12/2026</td><td><a href="https://finca.ug/job/teller-3/">Apply</a></td></tr></tbody></table>';
+ const advert='<p>Summary The Teller serves customers. Deadline: 29th December 2026</p><p>Apply for Job First Name * Last Name * Upload your CV * Submit</p><p>© FINCA. All Rights Reserved Contact 0800262262 This website uses cookies. Accept</p>';
+ const jobs=await fetchFinca({url:'https://finca.ug/career/'},{now,request:async url=>reply(url.endsWith('/career/')?list:advert)});
+ assert.match(jobs[0].fullDescription,/^Summary The Teller serves customers\. Deadline: 29th December 2026$/);
+ assert.doesNotMatch(jobs[0].description,/cookies|0800262262|First Name|Upload your CV/);
+});
+
 test('only Uganda positions are opened on a Flair board',async()=>{
  const list='<a href="/positions/a1">Enumerator Contract \u2022 Part time \u2022 Uganda</a><a href="/positions/a2">Associate \u2022 Kenya</a>';
  const opened=[];

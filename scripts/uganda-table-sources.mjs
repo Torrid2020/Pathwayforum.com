@@ -67,7 +67,7 @@ export async function fetchFinca(source,{request,now=Date.now()}){
   try{
    const text=plain((await(await request(job.sourceUrl)).text()).replace(/<(nav|header|footer)\b[\s\S]*?<\/\1>/gi,' '));
    const at=text.search(/\bSummary\b|\bKey Duties\b|About FINCA/i);
-   if(at>=0)details=text.slice(at,at+5000);
+   if(at>=0)details=text.slice(at,at+5000).split(/\s*(?:Apply for Job\b|First Name\s*\*|©\s*FINCA|All Rights Reserved)/i)[0].trim();
   }catch{}
   records.push({...job,description:'Branches: '+branches.join(', ')+'. '+(details||readAdvert),fullDescription:details||null});
  }

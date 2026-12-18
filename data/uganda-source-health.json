@@ -4,7 +4,8 @@
   "failingSince": "2026-11-21T02:45:28.333Z"
  },
  "nssf-uganda": {
-  "lastSupplied": "2026-11-03"
+  "lastSupplied": "2026-11-03",
+  "failingSince": "2026-12-18T13:18:41.401Z"
  },
  "mtn-uganda": {
   "lastSupplied": "2026-12-11"
@@ -13,7 +14,7 @@
   "lastSupplied": "2026-12-09"
  },
  "stanbic": {
-  "lastSupplied": "2026-12-08"
+  "lastSupplied": "2026-12-18"
  },
  "absa": {
   "lastSupplied": "2026-11-03",
@@ -23,7 +24,8 @@
   "lastSupplied": "2026-12-18"
  },
  "brac-bank": {
-  "lastSupplied": "2026-12-04"
+  "lastSupplied": "2026-12-04",
+  "failingSince": "2026-12-18T13:18:41.401Z"
  },
  "world-vision": {
   "lastSupplied": "2026-12-15",
@@ -46,7 +48,8 @@
   "lastSupplied": "2026-12-18"
  },
  "plan": {
-  "lastSupplied": "2026-12-11"
+  "lastSupplied": "2026-12-11",
+  "failingSince": "2026-12-18T13:18:41.401Z"
  },
  "unicef": {
   "lastSupplied": "2026-12-18"

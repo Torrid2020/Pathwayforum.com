@@ -61,3 +61,11 @@ body .hero h1,body .detail h2,body .article h2,body .toolbar h2,body .section-he
 .job-hub-list .share-card{margin-top:4px}
 .form-warnings{list-style:none;margin:16px 0;padding:0}.form-warnings li{margin:8px 0;padding:12px 14px;border-radius:8px;line-height:1.6;border:1px solid #e0b24a;background:#fff8e6;color:#4a3500}.form-warnings li.problem{border-color:#d4635f;background:#fdeceb;color:#6b1713}.form-warnings:focus{outline:2px solid var(--blue,#1b57b8);outline-offset:2px}.verify-steps{padding-left:22px}.verify-steps li{margin:8px 0;line-height:1.7}
 @media(max-width:1040px){.pf-actions{grid-column:3}.pf-nav{grid-column:auto;}.pf-nav.open{box-shadow:0 0 0 100vmax rgba(7,31,77,.4);clip-path:inset(0 -100vmax -100vmax -100vmax)}.pf-nav .jobs-menu summary{padding:14px 0;border-bottom:1px solid #edf2f8}.pf-nav>a:last-child{border-bottom:0}}
+
+.jobs-banner{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 14px;padding:12px 20px;background:var(--pf-navy);color:#fff;text-decoration:none;font-size:15px;line-height:1.4;text-align:center}
+.jobs-banner:hover,.jobs-banner:focus-visible{background:#0a2a66}
+.jobs-banner:focus-visible{outline:3px solid #f0a060;outline-offset:-3px}
+.jobs-banner-tag{background:var(--pf-gold);color:#fff;font-weight:700;font-size:12px;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:999px}
+.jobs-banner-text strong{margin-right:6px}
+.jobs-banner-cta{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.jobs-banner{font-size:14px;padding:10px 14px}.jobs-banner-text{flex-basis:100%}}

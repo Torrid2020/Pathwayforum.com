@@ -69,3 +69,12 @@ body .hero h1,body .detail h2,body .article h2,body .toolbar h2,body .section-he
 .jobs-banner-text strong{margin-right:6px}
 .jobs-banner-cta{font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:600px){.jobs-banner{font-size:14px;padding:10px 14px}.jobs-banner-text{flex-basis:100%}}
+/* Home page credit card: Rise & Reasons with Youths Aligned Support (YAS). */
+.credit-card{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;max-width:400px;width:100%;justify-self:center;padding:22px 22px 24px;text-align:center}
+.credit-card figcaption{font-size:15px;line-height:1.5;color:#344763;margin-bottom:18px}
+.credit-card figcaption strong{color:#071f4d}
+.credit-logos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:end}
+.credit-logos>div{display:flex;flex-direction:column;align-items:center;gap:8px}
+.credit-logos img{display:block;width:100%;max-width:110px;height:auto;object-fit:contain}.credit-logos .credit-photo{aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.credit-logos span{font-size:12px;font-weight:600;color:#344763;line-height:1.3}
+@media(max-width:700px){.credit-card{max-width:340px;padding:20px 16px 22px}.credit-logos{gap:10px}}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T05:29:59.126Z",
+  "updatedAt": "2026-12-19T17:16:41.834Z",
   "entries": [
     {
       "id": "himalayas:reap-hr-consultancy:https://himalayas.app/companies/reap-hr-consultancy/jobs/recruitment-internship-for-fresh-graduate-work-experience-trainee-remote-job-3641877734",
@@ -45,7 +45,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/375e332a9674346544f217264d4ac18f.json",
         "pagePath": "jobs/remote/recruitment-internship-for-fresh-graduate-work-experience-trainee-remote-job-reap-hr-consultancy/"
@@ -94,7 +94,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/d2b8ec403a756979a17aba58c11c6f4f.json",
         "pagePath": "jobs/remote/intern-talent-acquisition-remote-malayalam-tamil-kannada-telugu-fluent-paytm/"
@@ -151,7 +151,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/d8ae4a9e7c34acd540a0761c6294f782.json",
         "pagePath": "jobs/remote/inside-sales-intern-liftu-tech/"
@@ -205,7 +205,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/676f0b0a4fe7a76b1f4d2455b1a156fd.json",
         "pagePath": "jobs/remote/graduate-trainee-programme-2027-remote-nigeria-christhill-children-school/"
@@ -257,7 +257,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/2247125a53bbb596f9ad7d6a52a9420f.json",
         "pagePath": "jobs/remote/join-yiyi-today-teach-english-online-with-yiyionline-yiyienglish/"
@@ -309,7 +309,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/e03c5529b2c650f4da7988b89b32980f.json",
         "pagePath": "jobs/remote/teach-english-online-join-yiyi-today-yiyienglish/"
@@ -361,10 +361,61 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/9a962cd4903ab02ecaf3466e7ddfbf0f.json",
         "pagePath": "jobs/remote/polish-english-opi-vri-interpretation-kalam/"
+      }
+    },
+    {
+      "id": "himalayas:building-information-management-glw-gmbh:https://himalayas.app/companies/building-information-management-glw-gmbh/jobs/werkstudent-in-im-bereich-bim-gesamtkoordination",
+      "slug": "werkstudent-in-im-bereich-bim-gesamtkoordination-building-information-management-glw-gmbh",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:building-information-management-glw-gmbh:https://himalayas.app/companies/building-information-management-glw-gmbh/jobs/werkstudent-in-im-bereich-bim-gesamtkoordination",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/building-information-management-glw-gmbh/jobs/werkstudent-in-im-bereich-bim-gesamtkoordination",
+        "title": "Werkstudent*in im Bereich BIM-Gesamtkoordination",
+        "company": "Building Information Management GLW GmbH",
+        "logo": "https://cdn-images.himalayas.app/5c4a64b0msm1bbt018ezck1tqxay",
+        "summary": "Ihre Aufgaben • Unterstützung in der BIM-Gesamtkoordination: Mitarbeit bei der Koordination von BIM-Prozessen auf Projektebene.",
+        "employmentType": "Internship",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Worldwide",
+          "worldwide": true,
+          "countries": "",
+          "openRegions": [],
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-18T19:42:59.000Z",
+        "expiresAt": "2027-02-16T19:42:59.000Z",
+        "applicationUrl": "https://himalayas.app/companies/building-information-management-glw-gmbh/jobs/werkstudent-in-im-bereich-bim-gesamtkoordination?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/building-information-management-glw-gmbh/jobs/werkstudent-in-im-bereich-bim-gesamtkoordination",
+        "studentFit": {
+          "score": 83,
+          "reasons": [
+            "Student or entry-level language",
+            "Internship"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
+        "beginner": true,
+        "descriptionPath": "data/jobs/remote/20661bced04b3221a044e82518d76cea.json",
+        "pagePath": "jobs/remote/werkstudent-in-im-bereich-bim-gesamtkoordination-building-information-management-glw-gmbh/"
       }
     },
     {
@@ -409,7 +460,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/f8fd78ed3c4b8ab411bce0733e70131f.json",
         "pagePath": "jobs/remote/software-engineering-internship-remote-vehicle-assistance-rva-motional/"
@@ -460,7 +511,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/f4b3dd58e209d5726ae762fe333424e8.json",
         "pagePath": "jobs/remote/international-legal-research-group-center-for-international-sustainable-development-law/"
@@ -508,7 +559,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/27a17a1c230f9fbae7e0a2e75206052c.json",
         "pagePath": "jobs/remote/practicantes-universitarios-2027-i-bold/"
@@ -556,7 +607,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/254b983c28a1e12a58f6fe1ab42caf0c.json",
         "pagePath": "jobs/remote/field-engineer-intern-ge-vernova/"
@@ -606,7 +657,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/1be1760243e7d8196102d983879b44fd.json",
         "pagePath": "jobs/remote/compliance-engineer-intern-certik/"
@@ -657,7 +708,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/0b81dde4cc782d74f3acd776f26a0d3d.json",
         "pagePath": "jobs/remote/product-design-intern-cirrocraft/"
@@ -707,7 +758,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/b28d72c99d7165c81ca05494a0bd8794.json",
         "pagePath": "jobs/remote/graduate-hr-generalist-apac-canonical/"
@@ -757,7 +808,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/ba0362750aff912d22b807b4af506f1a.json",
         "pagePath": "jobs/remote/international-internship-marketing-sales-management-operations-remote-un-culture-vitale/"
@@ -807,7 +858,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/1a584a19e3492e4d65738cbc4f1e37d1.json",
         "pagePath": "jobs/remote/outbound-growth-intern-nam-latticeflow/"
@@ -858,7 +909,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/3e889c63d89094cf15809b8e2c5441d2.json",
         "pagePath": "jobs/remote/graduate-sales-supply-chain-intern-the-studio/"
@@ -908,7 +959,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/ae848002a79e7b5c29c4b461b2b00914.json",
         "pagePath": "jobs/remote/praktikum-in-der-softwareentwicklung-m-w-d-tng-technology-consulting/"
@@ -958,7 +1009,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/ba7d41ba9b157ca587d8dfa0909882a9.json",
         "pagePath": "jobs/remote/graduate-recruitment-analyst-canonical/"
@@ -1009,7 +1060,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/268d1f5b9974ccb6fcffaef744d99cf2.json",
         "pagePath": "jobs/remote/entrepreneur-in-residence-intern-ops-focus-finmid/"
@@ -1060,7 +1111,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/dbb9899eb63ebc5b902418f5b05aa474.json",
         "pagePath": "jobs/remote/organisational-development-associate-canonical/"
@@ -1110,7 +1161,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/da4274e6b2d32e733a0d8fb49f214886.json",
         "pagePath": "jobs/remote/graduate-talent-scientist-canonical/"
@@ -1160,7 +1211,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/538a71b267b7d6b495aac04f4b8a7a8b.json",
         "pagePath": "jobs/remote/research-intern-gensyn/"
@@ -1208,7 +1259,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/f6d5746f50e80f95b502272d834e454e.json",
         "pagePath": "jobs/remote/tarjimly-wfp-uganda-pilot-intern-miis-clear-global/"
@@ -1259,7 +1310,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/e63db35c536a6a870d7d6207a405be0a.json",
         "pagePath": "jobs/remote/internship-law-policy-and-research-spring-2027-outright-international/"
@@ -1309,7 +1360,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/21e24aa8607b05ce4a8fdb9c274e375a.json",
         "pagePath": "jobs/remote/part-time-virtual-travel-assistant-affiliate-recruiter-management-the-flex/"
@@ -1365,7 +1416,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/d5eea158061786dc5617907ebde551a9.json",
         "pagePath": "jobs/remote/native-us-english-speakers-remote-freelance-project-deccan-ai/"
@@ -1416,7 +1467,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/3d3787411337d7420e68551d3ce294b1.json",
         "pagePath": "jobs/remote/matchmaker-remote-settled-love/"
@@ -1467,7 +1518,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/7c17b0a29b5cb0ed6482b23884ccde27.json",
         "pagePath": "jobs/remote/remote-meteorology-software-qa-scopic/"
@@ -1518,7 +1569,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/93cfc8bb05a4a4da4dc303568e4e8181.json",
         "pagePath": "jobs/remote/malay-ai-evaluation-specialist-singaporean-dialect-handshake/"
@@ -1568,7 +1619,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/556ec395298b65f531f8ed521c564e56.json",
         "pagePath": "jobs/remote/part-time-sales-development-representative-enterprise-ai-division50/"
@@ -1619,7 +1670,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/85e840346d5d40410dfcf9a74bf8cf97.json",
         "pagePath": "jobs/remote/content-creator-vaynermedia/"
@@ -1670,7 +1721,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/0b2ea5bfbed3f9241f6adc4e3df826eb.json",
         "pagePath": "jobs/remote/selfies-japan-telus-international-ai-inc/"
@@ -1721,7 +1772,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/29806577d01f496fc7d2a7155b97b343.json",
         "pagePath": "jobs/remote/selfies-jordan-telus-international-ai-inc/"
@@ -1772,7 +1823,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/f61725663dd75f8cf7aef2108b6da05a.json",
         "pagePath": "jobs/remote/selfies-georgia-telus-international-ai-inc/"
@@ -1823,7 +1874,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/317f3ef758eb9b5c0d82c5f372133160.json",
         "pagePath": "jobs/remote/selfies-cyprus-telus-international-ai-inc/"
@@ -1874,7 +1925,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/0355e72f22628797902e9ed1ad9dc0dd.json",
         "pagePath": "jobs/remote/selfies-bahrain-telus-international-ai-inc/"
@@ -1925,7 +1976,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/826073e57629cf195147a344ba502437.json",
         "pagePath": "jobs/remote/selfies-azerbaijan-telus-international-ai-inc/"
@@ -1976,7 +2027,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/26fe5a8cf9ae59e545254d9db6a41072.json",
         "pagePath": "jobs/remote/selfies-armenia-telus-international-ai-inc/"
@@ -2027,7 +2078,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/f204c40df3ec6a94c0e12c489aab2aed.json",
         "pagePath": "jobs/remote/selfies-uruguay-telus-international-ai-inc/"
@@ -2078,7 +2129,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/00f7e82138b63773b0330507448dc64f.json",
         "pagePath": "jobs/remote/selfies-suriname-telus-international-ai-inc/"
@@ -2129,7 +2180,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/4f91147f39f5ed630bc1d6a4fa94874c.json",
         "pagePath": "jobs/remote/selfies-paraguay-telus-international-ai-inc/"
@@ -2180,7 +2231,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/4263a3e3906425aacb288dfcf93ee5cc.json",
         "pagePath": "jobs/remote/selfies-guyana-telus-international-ai-inc/"
@@ -2231,7 +2282,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/6e72acfbc16855a8258fa9fc9bd9ac80.json",
         "pagePath": "jobs/remote/selfies-ecuador-telus-international-ai-inc/"
@@ -2282,7 +2333,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/7e06bb8152cf18b1130fa4aeb4a183f5.json",
         "pagePath": "jobs/remote/selfies-colombia-telus-international-ai-inc/"
@@ -2333,7 +2384,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/718439e89fb1b51f431cc6337ac6f6e6.json",
         "pagePath": "jobs/remote/selfies-chile-telus-international-ai-inc/"
@@ -2384,7 +2435,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/5eaad8a44e0459b8b530e360f016be7f.json",
         "pagePath": "jobs/remote/selfies-bolivia-telus-international-ai-inc/"
@@ -2434,7 +2485,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/a7c860b837a90eab0ca4a9018dbdff56.json",
         "pagePath": "jobs/remote/don-t-see-what-you-are-looking-for-janes/"
@@ -2485,7 +2536,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/0921d546b8f3c5fbbde38d81ff04cdeb.json",
         "pagePath": "jobs/remote/campus-crew-ambassador-student-program-hackerrank/"
@@ -2536,7 +2587,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/4b105b994b9ca68da6aa75c60ac1547e.json",
         "pagePath": "jobs/remote/cpt-11767-photoshop-graphic-design-photo-production-virtual-assistant-20four7va/"
@@ -2589,7 +2640,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/ea2d77955fac04cc0862064a1e722232.json",
         "pagePath": "jobs/remote/accounts-receivable-specialist-pacvue/"
@@ -2639,7 +2690,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/805ea0d3735c31560342158ce5e97e29.json",
         "pagePath": "jobs/remote/technical-support-representative-emea-foundant-technologies/"
@@ -2690,7 +2741,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/affdfd8da7efa7e368fd546f9004b8c7.json",
         "pagePath": "jobs/remote/business-development-representative-irth/"
@@ -2741,7 +2792,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/459134f8c0828ca7d425a83fe64ad944.json",
         "pagePath": "jobs/remote/email-designer-klaviyo-essence-of-email/"
@@ -2797,7 +2848,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/61a0e33c00715846fb24790c30ea584b.json",
         "pagePath": "jobs/remote/ai-video-evaluator-micro1/"
@@ -2853,7 +2904,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/e923aa046dd8a28ed3ff055b80733307.json",
         "pagePath": "jobs/remote/procurement-clerk-micro1/"
@@ -2909,7 +2960,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/0a51607611b2a17ef0011a9f4ba683d2.json",
         "pagePath": "jobs/remote/travel-agent-micro1/"
@@ -2965,7 +3016,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/3bb76de9f3f8b3eb96885cc39da1d16b.json",
         "pagePath": "jobs/remote/electronics-sales-associate-micro1/"
@@ -3021,7 +3072,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/66e37c822de69853d22617ffb8b0471c.json",
         "pagePath": "jobs/remote/grocery-store-associate-micro1/"
@@ -3072,7 +3123,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/0861e05f5056782d5f2069b1cc7ea166.json",
         "pagePath": "jobs/remote/cpt-11092-bookkeeping-administrative-support-virtual-assistant-20four7va/"
@@ -3127,7 +3178,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/0aeed95a0a2971dec23bfd8389347dcd.json",
         "pagePath": "jobs/remote/non-latam-real-estate-transaction-coordinator-hypr-service/"
@@ -3178,7 +3229,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/262a23329e2a029a2a9f0dbf16889127.json",
         "pagePath": "jobs/remote/life-sciences-research-assistant-micro1/"
@@ -3228,7 +3279,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/d3f68968abd61b0ade6466af65426768.json",
         "pagePath": "jobs/remote/junior-performance-marketer-adult-rtb-europe-careerxtra/"
@@ -3279,7 +3330,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/8db8d7ba29c8ff39f41491a3655994d0.json",
         "pagePath": "jobs/remote/business-analyst-junior-antifraud-disputes-banco-plata-s-a-institucion-de-banca-multiple/"
@@ -3329,7 +3380,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/4aa15f574cb240184f3f13084e3d08d3.json",
         "pagePath": "jobs/remote/inside-sales-representative-abracon/"
@@ -3384,7 +3435,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/6fc22178cc1717fa80e157a53a8701db.json",
         "pagePath": "jobs/remote/non-latam-disposition-specialist-real-estate-closers-for-property-buyers-hypr-service/"
@@ -3434,10 +3485,155 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/5fd738b643d89e52d588c96a6c8c07c6.json",
         "pagePath": "jobs/remote/non-latam-disposition-specialist-hypr-service/"
+      }
+    },
+    {
+      "id": "himalayas:supportninja:https://himalayas.app/companies/supportninja/jobs/real-time-analyst",
+      "slug": "real-time-analyst-supportninja",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:supportninja:https://himalayas.app/companies/supportninja/jobs/real-time-analyst",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/supportninja/jobs/real-time-analyst",
+        "title": "Real Time Analyst",
+        "company": "SupportNinja",
+        "logo": "https://cdn-images.himalayas.app/t9lke0vts8797j7sobbvywf04kds",
+        "summary": "Work Setup: Remote - Philippines *preferably from QC/Manila for 1-2x meetings every 2 months Shift Schedule: TBA (10:00PM - 7:00AM) but flexibility required re: RDs, but most likely Sat Sun Equipment…",
+        "employmentType": "Full-time",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Philippines",
+          "worldwide": false,
+          "countries": "PH",
+          "openRegions": [],
+          "regions": [
+            "asia"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-19T01:15:14.000Z",
+        "expiresAt": "2027-02-17T01:15:14.000Z",
+        "applicationUrl": "https://himalayas.app/companies/supportninja/jobs/real-time-analyst?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/supportninja/jobs/real-time-analyst",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
+        "beginner": true,
+        "descriptionPath": "data/jobs/remote/99b27419129c5222c7b54d3759e53fc7.json",
+        "pagePath": "jobs/remote/real-time-analyst-supportninja/"
+      }
+    },
+    {
+      "id": "himalayas:owow:https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant",
+      "slug": "netsuite-functional-consultant-owow",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:owow:https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant",
+        "title": "NetSuite Functional Consultant",
+        "company": "OWOW",
+        "logo": "https://cdn-images.himalayas.app/vkw8wbo1ej3fpd1ana6vtmgvxdt0",
+        "summary": "About the role We are looking for a NetSuite functional consultant to configure and improve the finance setup for our partners' clients.",
+        "employmentType": "Contract",
+        "level": "Mid-level, Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Worldwide",
+          "worldwide": true,
+          "countries": "",
+          "openRegions": [],
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-18T21:41:03.000Z",
+        "expiresAt": "2027-01-17T15:04:50.000Z",
+        "applicationUrl": "https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
+        "beginner": true,
+        "descriptionPath": "data/jobs/remote/2db08dcb9a1bc42d4f158f2fefcbe4b9.json",
+        "pagePath": "jobs/remote/netsuite-functional-consultant-owow/"
+      }
+    },
+    {
+      "id": "himalayas:canonical:https://himalayas.app/companies/canonical/jobs/sales-development-representative-german-speaker",
+      "slug": "sales-development-representative-german-speaker-canonical",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:canonical:https://himalayas.app/companies/canonical/jobs/sales-development-representative-german-speaker",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/canonical/jobs/sales-development-representative-german-speaker",
+        "title": "Sales Development Representative (German Speaker)",
+        "company": "Canonical",
+        "logo": "https://cdn-images.himalayas.app/re8q1jo71m4lmph4ozuxybpu8nei",
+        "summary": "Canonical ist ein globales softwareunternehmen, das Ubuntu und Open-Source-Unternehmenslösungen für Cloud, Entwicklung, IoT und KI veröffentlicht.",
+        "employmentType": "Full-time",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "108 countries",
+          "worldwide": false,
+          "countries": "AL DZ AD AO AT BY BE BJ BA BW IO BG BF BI CM CF TD KM CG CD HR CY CZ CI DK DJ EG GQ ER EE SZ ET FO FI FR GA GM DE GH GI GR GG GN GW HU IS IE IM IT JE KE XK LV LS LR LY LI LT LU MG MW ML MT MR MU YT MD MC ME MA MZ NA NL NE NG MK NO PL PT RO RW RE SM ST SN RS SC SL SK SI SO ZA SS ES SD SJ SE CH TZ TG TN UG UA GB EH ZM ZW AX",
+          "openRegions": [],
+          "regions": [
+            "africa",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-18T21:20:29.000Z",
+        "expiresAt": "2027-02-16T21:20:29.000Z",
+        "applicationUrl": "https://himalayas.app/companies/canonical/jobs/sales-development-representative-german-speaker?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/canonical/jobs/sales-development-representative-german-speaker",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
+        "beginner": true,
+        "descriptionPath": "data/jobs/remote/693dedb19b2bcb9a11baf79d49a33605.json",
+        "pagePath": "jobs/remote/sales-development-representative-german-speaker-canonical/"
       }
     },
     {
@@ -3484,10 +3680,60 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/a5eb2886f95f3602b2c45905d87783af.json",
         "pagePath": "jobs/remote/volunteer-position-logos-circles-technical-steward-institute-of-free-technology/"
+      }
+    },
+    {
+      "id": "himalayas:rise-data-labs:https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer",
+      "slug": "entry-level-remote-job-generative-ai-content-reviewer-rise-data-labs",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:rise-data-labs:https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer",
+        "title": "Entry-Level Remote Job - Generative AI Content Reviewer",
+        "company": "Rise Data Labs",
+        "logo": "https://cdn-images.himalayas.app/bfdl8w5loza3897b0bic27w6w49q",
+        "summary": "About this opportunity. About Rise Data Labs Rise Data Labs builds high-fidelity data services to power AI systems.",
+        "employmentType": "Contract",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Worldwide",
+          "worldwide": true,
+          "countries": "",
+          "openRegions": [],
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-18T19:31:53.000Z",
+        "expiresAt": "2027-02-27T23:27:48.000Z",
+        "applicationUrl": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
+        "beginner": true,
+        "descriptionPath": "data/jobs/remote/d269fe2e47fe5a220a78e8e318cd18c4.json",
+        "pagePath": "jobs/remote/entry-level-remote-job-generative-ai-content-reviewer-rise-data-labs/"
       }
     },
     {
@@ -3531,7 +3777,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/3047230a9dd87d9378f9c8f4f9cfc2ee.json",
         "pagePath": "jobs/remote/junior-it-support-specialist-touch-support/"
@@ -3578,7 +3824,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/893602f1d5bd06ba5056908bfdbc09e3.json",
         "pagePath": "jobs/remote/india-foreign-exchange-specialist-strategic-pricing-moneygram/"
@@ -3625,7 +3871,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/43d0cbda6b6915c214a6621126877551.json",
         "pagePath": "jobs/remote/qa-testers-wanted-in-the-united-arab-emirates-tester-work/"
@@ -3672,7 +3918,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/be55df2338a81dc6b14e6cb96950d24c.json",
         "pagePath": "jobs/remote/junior-video-editor-remote-philippines-netziah/"
@@ -3725,7 +3971,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/b707b42e88644b93b6fb338dcc01b7cf.json",
         "pagePath": "jobs/remote/v105c-legal-file-management-assistant-job-duck/"
@@ -3777,7 +4023,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/5b90ab4f36a51bbeb51c608550a685af.json",
         "pagePath": "jobs/remote/artemis-ai-data-rater-specialist-italian-v2-welo-global/"
@@ -3827,61 +4073,10 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/8cecb76484bc82b243e01cff683898ea.json",
         "pagePath": "jobs/remote/client-services-representative-norgress/"
-      }
-    },
-    {
-      "id": "jobicy:146028",
-      "slug": "entry-level-communications-specialist-canonical",
-      "closedAt": null,
-      "job": {
-        "id": "jobicy:146028",
-        "source": "Jobicy",
-        "sourceId": "146028",
-        "title": "Entry-level communications specialist",
-        "company": "Canonical",
-        "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
-        "summary": "The role of a Entry-level communications specialist at CanonicalWe’re on the look out for a brilliant B2B Social Media Marketing Manager to join our team and take our communications to the next level…",
-        "employmentType": "Full-time",
-        "level": "Entry-Level, Junior",
-        "salary": null,
-        "eligibility": {
-          "label": "EMEA",
-          "worldwide": false,
-          "countries": "",
-          "openRegions": [
-            "africa",
-            "middleEast"
-          ],
-          "regions": [
-            "africa",
-            "middleEast"
-          ],
-          "confidence": "review"
-        },
-        "publishedAt": "2026-12-17T02:41:28+00:00",
-        "expiresAt": null,
-        "applicationUrl": "https://jobicy.com/jobs/146028-entry-level-communications-specialist",
-        "sourceUrl": "https://jobicy.com/jobs/146028-entry-level-communications-specialist",
-        "studentFit": {
-          "score": 65,
-          "reasons": [
-            "Student or entry-level language"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
-        "beginner": true,
-        "descriptionPath": "data/jobs/remote/ae475a556fac498305c4052b3262e607.json",
-        "pagePath": "jobs/remote/entry-level-communications-specialist-canonical/"
       }
     },
     {
@@ -3927,7 +4122,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/2428fb32da6bd7aca60293f5cbbc1b08.json",
         "pagePath": "jobs/remote/video-collection-latam-freelance-ai-trainer-project-invisible-technologies/"
@@ -3976,7 +4171,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/75a798c735368827db2e10e374ae1de4.json",
         "pagePath": "jobs/remote/junior-b-p-sales-representative-trackman/"
@@ -4025,7 +4220,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/557a6512aa5e81c96adeb86095fa702b.json",
         "pagePath": "jobs/remote/auteur-enseignement-francophone-plantyn-nv/"
@@ -4072,7 +4267,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/e556b96062b7406d370465b92d7e4fe9.json",
         "pagePath": "jobs/remote/sales-development-representatove-sdr-bainbridge-inc/"
@@ -4127,7 +4322,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/4f8b8b7861caff1f6cd2e5eea5860d31.json",
         "pagePath": "jobs/remote/language-alignment-resource-partner-estonian-freelance-ai-trainer-project-invisible-technologies/"
@@ -4176,7 +4371,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/a9a62a69a6b817687a9726bcdbee50b5.json",
         "pagePath": "jobs/remote/technical-content-streamer-major-league-hacking/"
@@ -4231,7 +4426,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/5a1e5c6df9322d70beabadbf4210354b.json",
         "pagePath": "jobs/remote/language-alignment-resource-partner-azerbaijani-freelance-ai-trainer-proje-invisible-technologies/"
@@ -4286,7 +4481,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/a702f5ba3bb2c28a1252a114c6b48785.json",
         "pagePath": "jobs/remote/video-data-collector-insta360-x5-or-x6-series-micro1/"
@@ -4341,7 +4536,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/c999a43216d7cab7d21d30eb61a50bc5.json",
         "pagePath": "jobs/remote/italian-audio-evaluations-specialist-freelance-ai-trainer-project-invisible-technologies/"
@@ -4396,7 +4591,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/69aa3bdea068dddcb15a5df95a575fd4.json",
         "pagePath": "jobs/remote/gravador-a-de-videos-com-smartphone-micro1/"
@@ -4443,7 +4638,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/bfcbb69fb964e1a1eafb0303ca3268cd.json",
         "pagePath": "jobs/remote/junior-media-specialist-luxury-presence/"
@@ -4498,7 +4693,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/ca64eb0226122c8abac032ce9ac2766c.json",
         "pagePath": "jobs/remote/language-alignment-resource-partner-gujarati-freelance-ai-trainer-project-invisible-technologies/"
@@ -4553,7 +4748,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/a077148b71125b5ad608d8f7720dae18.json",
         "pagePath": "jobs/remote/language-alignment-resource-partner-punjabi-freelance-ai-trainer-project-invisible-technologies/"
@@ -4608,7 +4803,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/47bd6cd676e08dc3c18c1d83ccabb4b8.json",
         "pagePath": "jobs/remote/language-alignment-resource-partner-catalan-freelance-ai-trainer-project-invisible-technologies/"
@@ -4663,7 +4858,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/524a7a43aaa4feb91f8600a09435df29.json",
         "pagePath": "jobs/remote/language-alignment-resource-partner-brazilian-portuguese-freelance-ai-trai-invisible-technologies/"
@@ -4718,7 +4913,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/e5849ef1eff7b9ad069d752c2c69a1c6.json",
         "pagePath": "jobs/remote/language-alignment-resource-partner-kazakh-freelance-ai-trainer-project-invisible-technologies/"
@@ -4773,7 +4968,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/ebef690f1a79b0da43774236fdf6d592.json",
         "pagePath": "jobs/remote/language-alignment-resource-partner-latvian-freelance-ai-trainer-project-invisible-technologies/"
@@ -4828,7 +5023,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/5ca9b6a69a1f66b4b15900a33f70bcbc.json",
         "pagePath": "jobs/remote/language-alignment-resource-partner-serbian-freelance-ai-trainer-project-invisible-technologies/"
@@ -4883,7 +5078,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/c788905cd39edba8c81c1889d1e3b741.json",
         "pagePath": "jobs/remote/language-alignment-resource-partner-lithuanian-freelance-ai-trainer-projec-invisible-technologies/"
@@ -4938,7 +5133,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/6c60913146198b67ee76e399ac6e1ecb.json",
         "pagePath": "jobs/remote/language-alignment-resource-partner-czech-freelance-ai-trainer-project-invisible-technologies/"
@@ -4993,7 +5188,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/048c786623563db9698a6b2c2c732df2.json",
         "pagePath": "jobs/remote/language-alignment-resource-partner-norwegian-freelance-ai-trainer-project-invisible-technologies/"
@@ -5046,7 +5241,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/fe91102bcc01037f270c9dd02ee2b711.json",
         "pagePath": "jobs/remote/junior-ubuntu-software-engineer-canonical/"
@@ -5101,7 +5296,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/fe82e7ee3616d387680f52bb39130d7e.json",
         "pagePath": "jobs/remote/arabic-emirati-language-specialist-ai-trainer-invisible-technologies/"
@@ -5156,7 +5351,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/493fd3440923548ca7f1f0325e4a4194.json",
         "pagePath": "jobs/remote/junior-machine-learning-engineer-remote-contract-xperteez-technology/"
@@ -5206,7 +5401,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/04c48ac8d23cf92bd3f06fd77786cf9f.json",
         "pagePath": "jobs/remote/sales-development-representative-outbound-toplent/"
@@ -5255,7 +5450,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/00b01a357b4e785ce0d38a1fee0a738a.json",
         "pagePath": "jobs/remote/content-associate-careerbuddy/"
@@ -5302,7 +5497,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/337b49ec6de703cbe6dd89540829c7bf.json",
         "pagePath": "jobs/remote/freelance-transcriptionist-tigre-uganda-perle/"
@@ -5352,7 +5547,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/1c42c00c311f3af0a608862a12e1597a.json",
         "pagePath": "jobs/remote/puzzle-solver-coding-micro1/"
@@ -5402,7 +5597,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/90d24f487d64f21099c1b8fc3a94f682.json",
         "pagePath": "jobs/remote/video-editor-micro1/"
@@ -5457,7 +5652,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/b8796823fe2ab611264643e7eca36873.json",
         "pagePath": "jobs/remote/vehicle-and-equipment-auction-inspector-micro1/"
@@ -5507,7 +5702,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/d6958a13f620c57ffe24e680f415dea0.json",
         "pagePath": "jobs/remote/online-programming-tutor-freelance-remote-europe-itutoronline/"
@@ -5557,7 +5752,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/1f20a45d50bea188cc63ff72e93c1899.json",
         "pagePath": "jobs/remote/online-accounting-and-finance-tutor-freelance-remote-europe-itutoronline/"
@@ -5607,7 +5802,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/501a13a4cab76eda4b75599431d2a29f.json",
         "pagePath": "jobs/remote/online-law-tutor-freelance-remote-europe-itutoronline/"
@@ -5657,7 +5852,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/90e8133d779c5b713ec265cdfac1cb3c.json",
         "pagePath": "jobs/remote/online-maths-tutor-freelance-remote-europe-itutoronline/"
@@ -5707,7 +5902,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/2ca0c2d15ff079a1afea9f96c057e450.json",
         "pagePath": "jobs/remote/online-statistics-tutor-freelance-remote-europe-itutoronline/"
@@ -5761,7 +5956,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/2d08faebd44993c864a1200ba6fdde13.json",
         "pagePath": "jobs/remote/swedish-speaking-euro-1-500-per-month-customer-support-advocates-patrique-mercier-recruitment-es/"
@@ -5810,7 +6005,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/560d3ec0c49fd23f2214b7d9e8eaefc8.json",
         "pagePath": "jobs/remote/junior-software-engineer-cross-platform-c-multipass-canonical/"
@@ -5865,7 +6060,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/c7f43d00e85f33aacabdab7b6f27501d.json",
         "pagePath": "jobs/remote/paralegal-and-law-school-students-micro1/"
@@ -5919,7 +6114,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/ad7cdd292dafd32feb8f1407163ddc26.json",
         "pagePath": "jobs/remote/private-english-tutor-nachhilfeunterricht/"
@@ -5968,7 +6163,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/214eb86743749bcaae4a058bc3bbab3b.json",
         "pagePath": "jobs/remote/clinical-trials-associate-emea-remote-lifelancer/"
@@ -6018,7 +6213,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/be1c21ada90a9ffd757ac046e11538bd.json",
         "pagePath": "jobs/remote/turkish-linguistic-specialist-owow/"
@@ -6068,7 +6263,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/212f62acfe488781c8446a340c562308.json",
         "pagePath": "jobs/remote/hindi-linguistic-specialist-owow/"
@@ -6118,7 +6313,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/996e50dad91658ea39d8b9107288333d.json",
         "pagePath": "jobs/remote/chinese-linguistic-specialist-owow/"
@@ -6168,7 +6363,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/8f4c741c0fc2f2faddfca0d52859eb97.json",
         "pagePath": "jobs/remote/german-linguistic-specialist-owow/"
@@ -6218,7 +6413,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/e185cc679272053d566e282c1debfb18.json",
         "pagePath": "jobs/remote/french-linguistic-specialist-owow/"
@@ -6273,7 +6468,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/ab6917d41e66884bf639c5109a2f1626.json",
         "pagePath": "jobs/remote/italian-voice-actor-actress-doppiatore-italiano-standard-rai-addestrato-babel-audio/"
@@ -6323,7 +6518,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/0e17a62a289f14d395a5a2b53b506846.json",
         "pagePath": "jobs/remote/native-speakers-for-a-multilingual-voice-recording-transcription-project-summa-linguae-technologies/"
@@ -6378,7 +6573,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/5b6939637eb53b2490d933980bb9ced0.json",
         "pagePath": "jobs/remote/freight-damage-claims-examiner-micro1/"
@@ -6428,7 +6623,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/f330a34cf8175b669583f2204cf34b80.json",
         "pagePath": "jobs/remote/ai-data-quality-analyst-alignerr/"
@@ -6478,7 +6673,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/630cb1e4ebfda215bbc91ef7a337d954.json",
         "pagePath": "jobs/remote/video-annotation-specialist-alignerr/"
@@ -6528,7 +6723,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/ead05e31640db94d9f7eeec963a0a85e.json",
         "pagePath": "jobs/remote/ai-conversation-evaluator-micro1/"
@@ -6577,7 +6772,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/ec19bef623097ef1517bfae38a439c3c.json",
         "pagePath": "jobs/remote/business-development-representative-enterprise-fivetran/"
@@ -6631,7 +6826,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/98e4788a46ab88d59eccf1729dbe8201.json",
         "pagePath": "jobs/remote/teilnehmer-innen-fur-bezahlte-forschungsbefragungen-gesucht-silk-otter-research/"
@@ -6681,7 +6876,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/958325024ef47e7aa2cd8898355cccda.json",
         "pagePath": "jobs/remote/junior-creative-strategist-growthub-agency/"
@@ -6730,7 +6925,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/121a89114200755e118520c03321aa19.json",
         "pagePath": "jobs/remote/accounts-receivable-clerk-canonical/"
@@ -6779,7 +6974,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/962ea9bb413f395fc249dd540b758b8c.json",
         "pagePath": "jobs/remote/accounts-payable-clerk-entry-level-opportunity-canonical/"
@@ -6828,7 +7023,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/e7808a44d8c90b915e365791bb0a3527.json",
         "pagePath": "jobs/remote/reisbegeleider-nkc/"
@@ -6878,7 +7073,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/3baf7c196a654962c015c98301f90bb3.json",
         "pagePath": "jobs/remote/virtual-admin-specialist-it-support-guy/"
@@ -6928,7 +7123,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/a3d83a90c1b7f2ba81d79bfeb15c47cd.json",
         "pagePath": "jobs/remote/polish-ai-data-rater-welocalize/"
@@ -6978,7 +7173,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/b575790900048527fcfcf276542471a6.json",
         "pagePath": "jobs/remote/dutch-ai-data-rater-welocalize/"
@@ -7028,60 +7223,10 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/45950e372d31e1637c18be75cfff91ce.json",
         "pagePath": "jobs/remote/ads-quality-rater-spanish-argentina-welocalize/"
-      }
-    },
-    {
-      "id": "himalayas:logos:https://himalayas.app/companies/logos/jobs/volunteer-position-logos-circles-organiser",
-      "slug": "volunteer-position-logos-circles-organiser-logos",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:logos:https://himalayas.app/companies/logos/jobs/volunteer-position-logos-circles-organiser",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/logos/jobs/volunteer-position-logos-circles-organiser",
-        "title": "Volunteer position: Logos Circles Organiser",
-        "company": "Logos",
-        "logo": "https://cdn-images.himalayas.app/ywypsqrt9yqn4tzx6ks8yr6wihdo",
-        "summary": "Logos is a movement supporting the development of the decentralised web.",
-        "employmentType": "Volunteer",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Worldwide",
-          "worldwide": true,
-          "countries": "",
-          "openRegions": [],
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia",
-            "middleEast"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-11-19T18:18:26.000Z",
-        "expiresAt": "2026-12-19T16:59:40.000Z",
-        "applicationUrl": "https://himalayas.app/companies/logos/jobs/volunteer-position-logos-circles-organiser?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/logos/jobs/volunteer-position-logos-circles-organiser",
-        "studentFit": {
-          "score": 65,
-          "reasons": [
-            "Student or entry-level language"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
-        "beginner": true,
-        "descriptionPath": "data/jobs/remote/bd4e60d39613099250eecb5e4b9a3cdc.json",
-        "pagePath": "jobs/remote/volunteer-position-logos-circles-organiser-logos/"
       }
     },
     {
@@ -7127,7 +7272,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/880eaf48230800cd86aaeaec0f613b01.json",
         "pagePath": "jobs/remote/sales-development-representative-arabic-speaker-canonical/"
@@ -7176,7 +7321,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/e1c81a31e96b9eb1fea94775f540c103.json",
         "pagePath": "jobs/remote/business-development-representative-german-speaking-huzzle/"
@@ -7225,7 +7370,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/b9c0224bcdce57ee28720722dd71afb5.json",
         "pagePath": "jobs/remote/technical-support-engineer-tier-1-europe-action1/"
@@ -7274,7 +7419,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/a3e9ba8ffd55af620ede080d51e78166.json",
         "pagePath": "jobs/remote/service-desk-agent-german-speaking-d-ploy/"
@@ -7324,7 +7469,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/d3947b8e0c7f68fab75ea8e94e7d2f04.json",
         "pagePath": "jobs/remote/ubuntu-sales-engineer-entry-level-canonical-d3947b8e/"
@@ -7373,49 +7518,103 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
         "descriptionPath": "data/jobs/remote/659fd9c131291970a3d95d41e7cc4dfb.json",
         "pagePath": "jobs/remote/junior-ads-specialist-canonical/"
       }
     },
     {
-      "id": "himalayas:building-information-management-glw-gmbh:https://himalayas.app/companies/building-information-management-glw-gmbh/jobs/werkstudent-in-im-bereich-bim-gesamtkoordination",
-      "slug": "werkstudent-in-im-bereich-bim-gesamtkoordination-building-information-management-glw-gmbh",
+      "id": "himalayas:job-duck:https://himalayas.app/companies/job-duck/jobs/v105-bilingual-legal-practice-assistant-ii",
+      "slug": "v105-bilingual-legal-practice-assistant-ii-job-duck",
       "closedAt": null,
       "job": {
-        "id": "himalayas:building-information-management-glw-gmbh:https://himalayas.app/companies/building-information-management-glw-gmbh/jobs/werkstudent-in-im-bereich-bim-gesamtkoordination",
+        "id": "himalayas:job-duck:https://himalayas.app/companies/job-duck/jobs/v105-bilingual-legal-practice-assistant-ii",
         "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/building-information-management-glw-gmbh/jobs/werkstudent-in-im-bereich-bim-gesamtkoordination",
-        "title": "Werkstudent*in im Bereich BIM-Gesamtkoordination",
-        "company": "Building Information Management GLW GmbH",
-        "logo": "https://cdn-images.himalayas.app/5c4a64b0msm1bbt018ezck1tqxay",
-        "summary": "Ihre Aufgaben • Unterstützung in der BIM-Gesamtkoordination: Mitarbeit bei der Koordination von BIM-Prozessen auf Projektebene.",
-        "employmentType": "Internship",
+        "sourceId": "https://himalayas.app/companies/job-duck/jobs/v105-bilingual-legal-practice-assistant-ii",
+        "title": "V105 - Bilingual Legal Practice Assistant II",
+        "company": "Job Duck",
+        "logo": "https://cdn-images.himalayas.app/kqecgew2kkkn68dp7pqwacv3wgr1",
+        "summary": "For ambitious, culturally diverse, curious minds seeking booming careers, Job Duck unlocks and nurtures your potential.",
+        "employmentType": "Full-time",
         "level": "Entry-level",
-        "salary": null,
+        "salary": {
+          "min": 1150,
+          "max": 1220,
+          "currency": "USD",
+          "period": "monthly"
+        },
         "eligibility": {
-          "label": "Worldwide",
-          "worldwide": true,
-          "countries": "",
+          "label": "8 countries",
+          "worldwide": false,
+          "countries": "AR CL CO SV HN MX PE US",
           "openRegions": [],
           "regions": [
-            "africa",
-            "southAmerica",
-            "asia",
-            "middleEast"
+            "southAmerica"
           ],
           "confidence": "verified"
         },
-        "publishedAt": "2026-12-18T19:42:59.000Z",
-        "expiresAt": "2027-02-16T19:42:59.000Z",
-        "applicationUrl": "https://himalayas.app/companies/building-information-management-glw-gmbh/jobs/werkstudent-in-im-bereich-bim-gesamtkoordination?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/building-information-management-glw-gmbh/jobs/werkstudent-in-im-bereich-bim-gesamtkoordination",
+        "publishedAt": "2026-12-19T15:49:39.000Z",
+        "expiresAt": "2027-02-17T15:49:38.000Z",
+        "applicationUrl": "https://himalayas.app/companies/job-duck/jobs/v105-bilingual-legal-practice-assistant-ii?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/job-duck/jobs/v105-bilingual-legal-practice-assistant-ii",
         "studentFit": {
-          "score": 83,
+          "score": 73,
           "reasons": [
             "Student or entry-level language",
-            "Internship"
+            "1 year or less"
+          ],
+          "maxYears": 1,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
+        "beginner": true,
+        "descriptionPath": "data/jobs/remote/d1887ee4eaf9c055aaee6f388c96c622.json",
+        "pagePath": "jobs/remote/v105-bilingual-legal-practice-assistant-ii-job-duck/"
+      }
+    },
+    {
+      "id": "himalayas:job-duck:https://himalayas.app/companies/job-duck/jobs/v105-legal-administrative-assistant",
+      "slug": "v105-legal-administrative-assistant-job-duck",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:job-duck:https://himalayas.app/companies/job-duck/jobs/v105-legal-administrative-assistant",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/job-duck/jobs/v105-legal-administrative-assistant",
+        "title": "V105 - Legal Administrative Assistant",
+        "company": "Job Duck",
+        "logo": "https://cdn-images.himalayas.app/kqecgew2kkkn68dp7pqwacv3wgr1",
+        "summary": "For ambitious, culturally diverse, curious minds seeking booming careers, Job Duck unlocks and nurtures your potential.",
+        "employmentType": "Full-time",
+        "level": "Entry-level",
+        "salary": {
+          "min": 1150,
+          "max": 1220,
+          "currency": "USD",
+          "period": "monthly"
+        },
+        "eligibility": {
+          "label": "9 countries",
+          "worldwide": false,
+          "countries": "AR BR CL CO SV HN MX PE US",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-19T15:47:30.000Z",
+        "expiresAt": "2027-02-17T15:47:29.000Z",
+        "applicationUrl": "https://himalayas.app/companies/job-duck/jobs/v105-legal-administrative-assistant?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/job-duck/jobs/v105-legal-administrative-assistant",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
           ],
           "maxYears": null,
           "evidence": true
@@ -7424,41 +7623,92 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
         "beginner": true,
-        "descriptionPath": "data/jobs/remote/20661bced04b3221a044e82518d76cea.json",
-        "pagePath": "jobs/remote/werkstudent-in-im-bereich-bim-gesamtkoordination-building-information-management-glw-gmbh/"
+        "descriptionPath": "data/jobs/remote/8361483bb6b20fd62acdeb1af24431fa.json",
+        "pagePath": "jobs/remote/v105-legal-administrative-assistant-job-duck/"
       }
     },
     {
-      "id": "himalayas:supportninja:https://himalayas.app/companies/supportninja/jobs/real-time-analyst",
-      "slug": "real-time-analyst-supportninja",
+      "id": "himalayas:business-financial-group:https://himalayas.app/companies/business-financial-group/jobs/accounts-assistant",
+      "slug": "accounts-assistant-business-financial-group",
       "closedAt": null,
       "job": {
-        "id": "himalayas:supportninja:https://himalayas.app/companies/supportninja/jobs/real-time-analyst",
+        "id": "himalayas:business-financial-group:https://himalayas.app/companies/business-financial-group/jobs/accounts-assistant",
         "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/supportninja/jobs/real-time-analyst",
-        "title": "Real Time Analyst",
-        "company": "SupportNinja",
-        "logo": "https://cdn-images.himalayas.app/t9lke0vts8797j7sobbvywf04kds",
-        "summary": "Work Setup: Remote - Philippines *preferably from QC/Manila for 1-2x meetings every 2 months Shift Schedule: TBA (10:00PM - 7:00AM) but flexibility required re: RDs, but most likely Sat Sun Equipment…",
+        "sourceId": "https://himalayas.app/companies/business-financial-group/jobs/accounts-assistant",
+        "title": "Accounts Assistant",
+        "company": "Business Financial Group",
+        "logo": null,
+        "summary": "This is a remote position. Accounts Assistant – Finance & Accounts Location: Remote, India Employment Type: Full-time Department: Finance & Accounts Reports To: Finance Manager About the Company Busi…",
         "employmentType": "Full-time",
         "level": "Entry-level",
         "salary": null,
         "eligibility": {
-          "label": "Philippines",
+          "label": "India",
           "worldwide": false,
-          "countries": "PH",
+          "countries": "IN",
           "openRegions": [],
           "regions": [
             "asia"
           ],
           "confidence": "verified"
         },
-        "publishedAt": "2026-12-19T01:15:14.000Z",
-        "expiresAt": "2027-02-17T01:15:14.000Z",
-        "applicationUrl": "https://himalayas.app/companies/supportninja/jobs/real-time-analyst?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/supportninja/jobs/real-time-analyst",
+        "publishedAt": "2026-12-18T18:31:59.000Z",
+        "expiresAt": "2027-02-16T18:31:58.000Z",
+        "applicationUrl": "https://himalayas.app/companies/business-financial-group/jobs/accounts-assistant?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/business-financial-group/jobs/accounts-assistant",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-19T17:10:13.745Z",
+        "beginner": true,
+        "descriptionPath": "data/jobs/remote/c851e5ab3b7cce8d50acf1c5453d25e1.json",
+        "pagePath": "jobs/remote/accounts-assistant-business-financial-group/"
+      }
+    },
+    {
+      "id": "jobicy:146028",
+      "slug": "entry-level-communications-specialist-canonical",
+      "closedAt": "2026-12-19T17:16:41.834Z",
+      "job": {
+        "id": "jobicy:146028",
+        "source": "Jobicy",
+        "sourceId": "146028",
+        "title": "Entry-level communications specialist",
+        "company": "Canonical",
+        "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/b4d068a9-221-1.png",
+        "summary": "The role of a Entry-level communications specialist at CanonicalWe’re on the look out for a brilliant B2B Social Media Marketing Manager to join our team and take our communications to the next level…",
+        "employmentType": "Full-time",
+        "level": "Entry-Level, Junior",
+        "salary": null,
+        "eligibility": {
+          "label": "EMEA",
+          "worldwide": false,
+          "countries": "",
+          "openRegions": [
+            "africa",
+            "middleEast"
+          ],
+          "regions": [
+            "africa",
+            "middleEast"
+          ],
+          "confidence": "review"
+        },
+        "publishedAt": "2026-12-17T02:41:28+00:00",
+        "expiresAt": null,
+        "applicationUrl": "https://jobicy.com/jobs/146028-entry-level-communications-specialist",
+        "sourceUrl": "https://jobicy.com/jobs/146028-entry-level-communications-specialist",
         "studentFit": {
           "score": 65,
           "reasons": [
@@ -7473,24 +7723,24 @@
         },
         "lastSeenAt": "2026-12-19T05:23:39.102Z",
         "beginner": true,
-        "descriptionPath": "data/jobs/remote/99b27419129c5222c7b54d3759e53fc7.json",
-        "pagePath": "jobs/remote/real-time-analyst-supportninja/"
+        "descriptionPath": "data/jobs/remote/ae475a556fac498305c4052b3262e607.json",
+        "pagePath": "jobs/remote/entry-level-communications-specialist-canonical/"
       }
     },
     {
-      "id": "himalayas:owow:https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant",
-      "slug": "netsuite-functional-consultant-owow",
-      "closedAt": null,
+      "id": "himalayas:logos:https://himalayas.app/companies/logos/jobs/volunteer-position-logos-circles-organiser",
+      "slug": "volunteer-position-logos-circles-organiser-logos",
+      "closedAt": "2026-12-19T16:59:40.000Z",
       "job": {
-        "id": "himalayas:owow:https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant",
+        "id": "himalayas:logos:https://himalayas.app/companies/logos/jobs/volunteer-position-logos-circles-organiser",
         "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant",
-        "title": "NetSuite Functional Consultant",
-        "company": "OWOW",
-        "logo": "https://cdn-images.himalayas.app/vkw8wbo1ej3fpd1ana6vtmgvxdt0",
-        "summary": "About the role We are looking for a NetSuite functional consultant to configure and improve the finance setup for our partners' clients.",
-        "employmentType": "Contract",
-        "level": "Mid-level, Entry-level",
+        "sourceId": "https://himalayas.app/companies/logos/jobs/volunteer-position-logos-circles-organiser",
+        "title": "Volunteer position: Logos Circles Organiser",
+        "company": "Logos",
+        "logo": "https://cdn-images.himalayas.app/ywypsqrt9yqn4tzx6ks8yr6wihdo",
+        "summary": "Logos is a movement supporting the development of the decentralised web.",
+        "employmentType": "Volunteer",
+        "level": "Entry-level",
         "salary": null,
         "eligibility": {
           "label": "Worldwide",
@@ -7505,10 +7755,10 @@
           ],
           "confidence": "verified"
         },
-        "publishedAt": "2026-12-18T21:41:03.000Z",
-        "expiresAt": "2027-01-17T15:04:50.000Z",
-        "applicationUrl": "https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant",
+        "publishedAt": "2026-11-19T18:18:26.000Z",
+        "expiresAt": "2026-12-19T16:59:40.000Z",
+        "applicationUrl": "https://himalayas.app/companies/logos/jobs/volunteer-position-logos-circles-organiser?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/logos/jobs/volunteer-position-logos-circles-organiser",
         "studentFit": {
           "score": 65,
           "reasons": [
@@ -7523,62 +7773,14 @@
         },
         "lastSeenAt": "2026-12-19T05:23:39.102Z",
         "beginner": true,
-        "descriptionPath": "data/jobs/remote/2db08dcb9a1bc42d4f158f2fefcbe4b9.json",
-        "pagePath": "jobs/remote/netsuite-functional-consultant-owow/"
-      }
-    },
-    {
-      "id": "himalayas:canonical:https://himalayas.app/companies/canonical/jobs/sales-development-representative-german-speaker",
-      "slug": "sales-development-representative-german-speaker-canonical",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:canonical:https://himalayas.app/companies/canonical/jobs/sales-development-representative-german-speaker",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/canonical/jobs/sales-development-representative-german-speaker",
-        "title": "Sales Development Representative (German Speaker)",
-        "company": "Canonical",
-        "logo": "https://cdn-images.himalayas.app/re8q1jo71m4lmph4ozuxybpu8nei",
-        "summary": "Canonical ist ein globales softwareunternehmen, das Ubuntu und Open-Source-Unternehmenslösungen für Cloud, Entwicklung, IoT und KI veröffentlicht.",
-        "employmentType": "Full-time",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "108 countries",
-          "worldwide": false,
-          "countries": "AL DZ AD AO AT BY BE BJ BA BW IO BG BF BI CM CF TD KM CG CD HR CY CZ CI DK DJ EG GQ ER EE SZ ET FO FI FR GA GM DE GH GI GR GG GN GW HU IS IE IM IT JE KE XK LV LS LR LY LI LT LU MG MW ML MT MR MU YT MD MC ME MA MZ NA NL NE NG MK NO PL PT RO RW RE SM ST SN RS SC SL SK SI SO ZA SS ES SD SJ SE CH TZ TG TN UG UA GB EH ZM ZW AX",
-          "openRegions": [],
-          "regions": [
-            "africa",
-            "middleEast"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-18T21:20:29.000Z",
-        "expiresAt": "2027-02-16T21:20:29.000Z",
-        "applicationUrl": "https://himalayas.app/companies/canonical/jobs/sales-development-representative-german-speaker?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/canonical/jobs/sales-development-representative-german-speaker",
-        "studentFit": {
-          "score": 65,
-          "reasons": [
-            "Student or entry-level language"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
-        "beginner": true,
-        "descriptionPath": "data/jobs/remote/693dedb19b2bcb9a11baf79d49a33605.json",
-        "pagePath": "jobs/remote/sales-development-representative-german-speaker-canonical/"
+        "descriptionPath": "data/jobs/remote/bd4e60d39613099250eecb5e4b9a3cdc.json",
+        "pagePath": "jobs/remote/volunteer-position-logos-circles-organiser-logos/"
       }
     },
     {
       "id": "himalayas:aircompany:https://himalayas.app/companies/aircompany/jobs/desenvolvedor-salesforce-junior-vaga-afirmativa-para-pessoas-com-deficiencia",
       "slug": "desenvolvedor-salesforce-junior-vaga-afirmativa-para-pessoas-com-deficiencia-air",
-      "closedAt": null,
+      "closedAt": "2026-12-19T17:16:41.834Z",
       "job": {
         "id": "himalayas:aircompany:https://himalayas.app/companies/aircompany/jobs/desenvolvedor-salesforce-junior-vaga-afirmativa-para-pessoas-com-deficiencia",
         "source": "Himalayas",
@@ -7620,56 +7822,6 @@
         "beginner": true,
         "descriptionPath": "data/jobs/remote/48c5bd575b416e56942141b8be45c1c8.json",
         "pagePath": "jobs/remote/desenvolvedor-salesforce-junior-vaga-afirmativa-para-pessoas-com-deficiencia-air/"
-      }
-    },
-    {
-      "id": "himalayas:rise-data-labs:https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer",
-      "slug": "entry-level-remote-job-generative-ai-content-reviewer-rise-data-labs",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:rise-data-labs:https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer",
-        "title": "Entry-Level Remote Job - Generative AI Content Reviewer",
-        "company": "Rise Data Labs",
-        "logo": "https://cdn-images.himalayas.app/bfdl8w5loza3897b0bic27w6w49q",
-        "summary": "About this opportunity. About Rise Data Labs Rise Data Labs builds high-fidelity data services to power AI systems.",
-        "employmentType": "Contract",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Worldwide",
-          "worldwide": true,
-          "countries": "",
-          "openRegions": [],
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia",
-            "middleEast"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-18T19:31:53.000Z",
-        "expiresAt": "2027-02-27T23:27:48.000Z",
-        "applicationUrl": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer",
-        "studentFit": {
-          "score": 65,
-          "reasons": [
-            "Student or entry-level language"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-19T05:23:39.102Z",
-        "beginner": true,
-        "descriptionPath": "data/jobs/remote/d269fe2e47fe5a220a78e8e318cd18c4.json",
-        "pagePath": "jobs/remote/entry-level-remote-job-generative-ai-content-reviewer-rise-data-labs/"
       }
     },
     {

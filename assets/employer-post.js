@@ -1,9 +1,10 @@
 import {CONTACT_EMAIL,formProblems} from './employer-checks.mjs';
-import {sendForm} from './forms.mjs';
+import {sendForm,attachHumanCheck,fixableMessage} from './forms.mjs';
 (() => {
   const form=document.querySelector('#employer-form'),warnings=document.querySelector('#form-warnings'),status=document.querySelector('#submission-status'),summary=document.querySelector('#submission-summary');
   const today=new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Kampala'});
   form.elements.deadline.min=today;
+  const check=attachHumanCheck(form);
   document.querySelectorAll('[data-contact-link]').forEach(a=>{a.href='mailto:'+CONTACT_EMAIL;if(a.dataset.contactLink==='text')a.textContent=CONTACT_EMAIL});
   form.addEventListener('input',()=>{document.querySelector('#summary-panel').hidden=true;status.textContent='';warnings.hidden=true;});
   function showProblems(problems){warnings.replaceChildren();for(const p of problems){const li=document.createElement('li');li.className=p.reject?'problem':'caution';li.textContent=(p.reject?'Cannot be listed: ':'Note: ')+p.message;warnings.append(li)}warnings.hidden=!problems.length}
@@ -24,10 +25,9 @@ import {sendForm} from './forms.mjs';
       'Please keep my recruiter contact details private.'
     ].join('\n');
     const button=form.querySelector('button[type=submit]');button.disabled=true;status.textContent='Sending…';
-    const labels={employer:'Employer',website:'Employer website',title:'Job title',location:'Location',workplace:'Work arrangement',employmentType:'Employment type',sector:'Sector',experience:'Experience',deadline:'Closing date',salary:'Salary',sourceUrl:'Official advert',applicationUrl:'Application link',description:'Role and requirements'};
-    const fields={};for(const [key,label] of Object.entries(labels))fields[label]=data[key]||'Not provided';fields['Recruiter work email (private)']=data.contact;fields['Authorised']='Yes, applicants will not be charged fees';
-    const result=await sendForm({subject:'Uganda vacancy review: '+data.title+' — '+data.employer,replyTo:data.contact,honeypot:data.botcheck,fields});
-    button.disabled=false;
+    const result=await sendForm({kind:'vacancy',data:{...data,authorised:true},honeypot:data.botcheck,token:await check.getToken()});
+    check.reset();button.disabled=false;
+    {const why=fixableMessage(result);if(why){status.textContent=why;return;}}
     if(result.ok){form.reset();document.querySelector('#summary-panel').hidden=true;status.textContent='Thank you. Your vacancy has been sent for review. We will contact you on the work email you gave once it has been checked. Sending it does not guarantee that it will be listed.';return;}
     summary.value=body;document.querySelector('#summary-panel').hidden=false;
     document.querySelector('#email-draft').href='mailto:'+CONTACT_EMAIL+'?subject='+encodeURIComponent('Uganda vacancy review: '+data.title+' — '+data.employer)+'&body='+encodeURIComponent(body);

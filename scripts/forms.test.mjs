@@ -1,52 +1,39 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { sendForm, formsReady, FORM_ENDPOINT } from '../assets/forms.mjs';
+import { sendForm, fixableMessage, FORM_ENDPOINT } from '../assets/forms.mjs';
 
-const KEY = '3c7ee2c1-1111-4222-8333-444455556666';
-const okFetch = (log) => async (url, init) => { log.push({ url, body: JSON.parse(init.body) }); return { ok: true, json: async () => ({ success: true }) }; };
+const reply = (status, body) => async (url, init) => ({ ok: status < 400, status, json: async () => body, _url: url, _init: init });
 
-test('formsReady only accepts a real-looking access key', () => {
-  assert.equal(formsReady(''), false);
-  assert.equal(formsReady('not-a-key'), false);
-  assert.equal(formsReady(KEY), true);
-});
-
-test('sendForm posts the fields and the visitor email as reply address', async () => {
+test('sendForm posts kind, data and the human-check token to our own endpoint', async () => {
   const log = [];
-  const result = await sendForm({ subject: 'Hello', fields: { Name: 'Amina', Message: 'Hi' }, replyTo: 'amina@example.com', key: KEY, fetchImpl: okFetch(log) });
+  const result = await sendForm({ kind: 'contact', data: { name: 'Amina' }, token: 'tok', fetchImpl: async (url, init) => { log.push({ url, body: JSON.parse(init.body) }); return { ok: true, status: 200, json: async () => ({ ok: true }) }; } });
   assert.deepEqual(result, { ok: true });
   assert.equal(log[0].url, FORM_ENDPOINT);
-  assert.equal(log[0].body.access_key, KEY);
-  assert.equal(log[0].body.subject, 'Hello');
-  assert.equal(log[0].body.email, 'amina@example.com');
-  assert.equal(log[0].body.Name, 'Amina');
+  assert.deepEqual(log[0].body, { kind: 'contact', data: { name: 'Amina' }, token: 'tok' });
 });
 
 test('a filled honeypot looks like success but sends nothing', async () => {
-  const log = [];
-  const result = await sendForm({ subject: 'x', fields: {}, honeypot: 'spam', key: KEY, fetchImpl: okFetch(log) });
+  let called = 0;
+  const result = await sendForm({ kind: 'contact', data: {}, honeypot: 'spam', token: 't', fetchImpl: async () => { called++; } });
   assert.equal(result.ok, true);
-  assert.equal(log.length, 0);
+  assert.equal(called, 0);
 });
 
-test('without an access key nothing is sent and the caller is told', async () => {
-  const log = [];
-  const result = await sendForm({ subject: 'x', fields: {}, key: '', fetchImpl: okFetch(log) });
-  assert.deepEqual(result, { ok: false, reason: 'not-configured' });
-  assert.equal(log.length, 0);
+test('no human-check token means nothing is sent', async () => {
+  let called = 0;
+  const result = await sendForm({ kind: 'contact', data: {}, token: '', fetchImpl: async () => { called++; } });
+  assert.equal(result.ok, false);
+  assert.equal(result.reason, 'human-check');
+  assert.equal(called, 0);
 });
 
-test('network and service failures are reported, not thrown', async () => {
-  const down = await sendForm({ subject: 'x', fields: {}, key: KEY, fetchImpl: async () => { throw new Error('offline'); } });
-  assert.deepEqual(down, { ok: false, reason: 'network' });
-  const refused = await sendForm({ subject: 'x', fields: {}, key: KEY, fetchImpl: async () => ({ ok: false, json: async () => ({ success: false, message: 'Invalid key' }) }) });
-  assert.equal(refused.ok, false);
-  assert.equal(refused.reason, 'rejected');
-  assert.equal(refused.message, 'Invalid key');
-});
-
-test('very long fields are cut before sending', async () => {
-  const log = [];
-  await sendForm({ subject: 'x', fields: { Message: 'a'.repeat(9000) }, key: KEY, fetchImpl: okFetch(log) });
-  assert.equal(log[0].body.Message.length, 5000);
+test('server problems and network failures are reported', async () => {
+  const bad = await sendForm({ kind: 'contact', data: {}, token: 't', fetchImpl: reply(422, { ok: false, error: 'Please fill in every required field.' }) });
+  assert.deepEqual([bad.ok, bad.reason, bad.status], [false, 'rejected', 422]);
+  assert.equal(fixableMessage(bad), 'Please fill in every required field.');
+  const down = await sendForm({ kind: 'contact', data: {}, token: 't', fetchImpl: reply(500, { ok: false, error: 'Something went wrong.' }) });
+  assert.equal(fixableMessage(down), '', 'a server fault is not something the visitor can fix');
+  const offline = await sendForm({ kind: 'contact', data: {}, token: 't', fetchImpl: async () => { throw new Error('offline'); } });
+  assert.equal(offline.reason, 'network');
+  assert.equal(fixableMessage(offline), '');
 });

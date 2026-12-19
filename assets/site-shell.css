@@ -80,3 +80,5 @@ body .hero h1,body .detail h2,body .article h2,body .toolbar h2,body .section-he
 @media(max-width:700px){.credit-card{max-width:340px;padding:20px 16px 22px}.credit-logos{gap:10px}}
 .hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 #contact-status,#report-status,#newsletter-note{font-size:15px;line-height:1.7}
+
+.turnstile-slot{margin:10px 0}.turnstile-slot:empty{margin:0}

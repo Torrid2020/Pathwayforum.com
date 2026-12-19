@@ -5,11 +5,12 @@
           <div class="hp-field" aria-hidden="true"><label>Leave this empty<input name="botcheck" tabindex="-1" autocomplete="off"></label></div><button class="btn primary" type="submit">Subscribe</button>
           <p class="form-note" id="newsletter-note" role="status"></p>
         </form><p class="fine">We only use your email for these alerts. <a href="privacy.html">Privacy policy.</a></p><noscript><p>Email sign-up needs JavaScript. Please use the WhatsApp link above for updates.</p></noscript></div></section><section class="section creator"><div><p class="eyebrow">Who is behind this</p><h2>Created by Rise &amp; Reasons and Uncle Tebo in conjunction with Youths Aligned Support (YAS)</h2><p>Pathway Forum is an independent resource for online students, started by a BYU-Pathway graduate so others can succeed.</p><a href="about.html">Read the story →</a></div></section></main><footer class="pf-footer"><div><strong>Pathway Forum by Rise &amp; Reasons</strong><p>Independent resource. Not affiliated with BYU-Pathway Worldwide, Brigham Young University, BYU–Idaho or Ensign College.</p></div><nav aria-label="Footer navigation"><a href="guides.html">Guides</a><a href="scholarships.html">Scholarships</a><a href="jobs.html">Remote jobs</a><a href="uganda-jobs.html">Jobs in Uganda</a><a href="trust.html">How we check information</a><a href="report-job.html">Report a job</a><a href="privacy.html">Privacy</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="https://www.youtube.com/@torridcourts">Rise &amp; Reasons on YouTube</a><a href="https://chat.whatsapp.com/LSOORCNih13GDiMtwgfoce">WhatsApp community</a></nav></footer><script src="assets/site-shell.js"></script><script src="data/scholarships.js"></script><script type="module" src="assets/home.js"></script><script type="module">
-    import { sendForm } from "./assets/forms.mjs";
+    import { sendForm, attachHumanCheck, fixableMessage } from "./assets/forms.mjs";
     // To move sign-ups to Brevo later, paste the action URL of a Brevo email-only form here.
     const BREVO_FORM_URL = "";
     const newsletterForm = document.querySelector("#newsletter-form");
     const newsletterNote = document.querySelector("#newsletter-note");
+    const newsletterCheck = attachHumanCheck(newsletterForm);
     if (BREVO_FORM_URL) newsletterForm.action = BREVO_FORM_URL;
     newsletterForm.addEventListener("submit", async (event) => {
       if (BREVO_FORM_URL) return;
@@ -18,9 +19,9 @@
       const data = Object.fromEntries(new FormData(newsletterForm));
       const button = newsletterForm.querySelector("button");
       button.disabled = true; newsletterNote.textContent = "Signing you up…";
-      const result = await sendForm({ subject: "Newsletter sign-up", replyTo: data.EMAIL, honeypot: data.botcheck, fields: { Email: data.EMAIL, Source: "Home page email alerts" } });
-      button.disabled = false;
+      const result = await sendForm({ kind: "newsletter", data: { email: data.EMAIL }, honeypot: data.botcheck, token: await newsletterCheck.getToken() });
+      newsletterCheck.reset(); button.disabled = false;
       if (result.ok) { newsletterForm.reset(); newsletterNote.textContent = "Thank you. You are on the list for deadline reminders and job updates."; }
-      else newsletterNote.textContent = "Sorry, sign-up did not go through. Please try again, or join the WhatsApp group above.";
+      else newsletterNote.textContent = fixableMessage(result) || "Sorry, sign-up did not go through. Please try again, or join the WhatsApp group above.";
     });
   </script></body></html>

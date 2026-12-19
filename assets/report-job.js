@@ -1,4 +1,5 @@
 import {CONTACT_EMAIL} from './employer-checks.mjs';
+import {sendForm} from './forms.mjs';
 (() => {
   const form = document.querySelector('#report-form'), status = document.querySelector('#report-status'), panel = document.querySelector('#report-panel'), text = document.querySelector('#report-text');
   document.querySelectorAll('[data-contact-link]').forEach(a => { a.href = 'mailto:' + CONTACT_EMAIL; if (a.dataset.contactLink === 'text') a.textContent = CONTACT_EMAIL; });
@@ -9,13 +10,17 @@ import {CONTACT_EMAIL} from './employer-checks.mjs';
   const page = query.get('p');
   if (page && !/^[a-z]+:|^\/\//i.test(page)) form.elements.link.value = new URL(page, new URL('./', location.href)).href;
   form.addEventListener('input', () => { panel.hidden = true; status.textContent = ''; });
-  form.addEventListener('submit', event => {
+  form.addEventListener('submit', async event => {
     event.preventDefault(); if (!form.reportValidity()) return;
     const d = Object.fromEntries(new FormData(form));
     const body = ['PATHWAY FORUM — JOB REPORT', '', 'Job: ' + d.title, 'Employer: ' + (d.employer || 'Not provided'), 'Link: ' + (d.link || 'Not provided'), 'Concern: ' + d.reason, '', d.details || 'No further details.'].join('\n');
+    const button = form.querySelector('button[type=submit]'); button.disabled = true; status.textContent = 'Sending…';
+    const result = await sendForm({ subject: 'Report job: ' + d.title, honeypot: d.botcheck, fields: { 'Job title': d.title, Employer: d.employer || 'Not provided', Link: d.link || 'Not provided', Concern: d.reason, Details: d.details || 'No further details.' } });
+    button.disabled = false;
+    if (result.ok) { form.reset(); panel.hidden = true; status.textContent = 'Thank you. Your report has been sent. We take the listing down while we check it.'; return; }
     text.value = body; panel.hidden = false;
     document.querySelector('#report-email').href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('Report job: ' + d.title) + '&body=' + encodeURIComponent(body);
-    status.textContent = 'Your report is ready. Open the email draft below and send it. Nothing has been sent or stored by this website.';
+    status.textContent = 'We could not send it from this page. Please use the email draft below, or copy the report into an email to ' + CONTACT_EMAIL + '. Nothing has been stored by this website.';
   });
   document.querySelector('#report-copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(text.value); status.textContent = 'Report copied. Paste it into an email to ' + CONTACT_EMAIL + ' and send it.'; } catch { text.focus(); text.select(); status.textContent = 'Select and copy the report, then email it to ' + CONTACT_EMAIL + '.'; } });
 })();

@@ -51,6 +51,8 @@ export function attachHumanCheck(form, siteKey = TURNSTILE_SITE_KEY) {
   }).catch(() => settle(''));
   form.addEventListener('focusin', start, { once: true });
   form.addEventListener('pointerdown', start, { once: true });
+  // Start as soon as the form scrolls into view, so the check is usually finished before anyone presses send.
+  if (globalThis.IntersectionObserver) { const seen = new IntersectionObserver(entries => { if (entries.some(e => e.isIntersecting)) { seen.disconnect(); start(); } }, { rootMargin: '300px' }); seen.observe(form); }
   return {
     getToken() {
       start();

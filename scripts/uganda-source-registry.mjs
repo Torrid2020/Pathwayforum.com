@@ -217,6 +217,7 @@ const batchDecember20 = [
  ['citibank','Citibank Uganda','Banking','https://jobs.citi.com/','directory'],
  ['bank-of-africa','Bank of Africa Uganda','Banking','https://boauganda.com/careers','directory'],
  ['orient-bank','Orient Bank','Banking','https://www.orient-bank.com/careers/','directory'],
+ ['uedcl','Uganda Electricity Distribution Company (UEDCL)','Energy','https://uedclrecruitment.uedcl.co.ug/','hr-recruit','uedclrecruitment.uedcl.co.ug'],
  ['letshego','Letshego Uganda','Microfinance','https://letshego.seamlesshiring.com/h/advanced#/jobs','seamlesshr','letshego'],
  ['ugafode','UGAFODE Microfinance','Microfinance','https://ugafode.co.ug/careers','directory'],
  ['platinum-credit','Platinum Credit Uganda','Microfinance','https://www.platinumcredit.co.ug/careers','directory'],

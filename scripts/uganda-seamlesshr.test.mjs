@@ -20,3 +20,18 @@ test('SeamlessHR reader keeps only public active roles and links to the employer
 test('SeamlessHR reader rejects an unexpected response',async()=>{
  await assert.rejects(()=>seamlessHr(source,async()=>({data:{}})),/missing vacancy list/);
 });
+import {hrRecruit} from './uganda-extra-sources.mjs';
+test('HR-Recruit reader lists published external roles with the public share link',async()=>{
+ const src={id:'uedcl',name:'UEDCL',employer:'UEDCL',sector:'Energy',adapter:'portal.example.ug',method:'hr-recruit'};
+ const feed={results:[
+  {id:'a',title:'Help Desk Officer',location:{name:'Kampala'},status:'published',visibility:'external',employment_type:'full_time',modality:'onsite',mission_and_objectives:'Support users.',experience_requirements:'Minimum of four (4) years of experience in IT support',deadline:soon+'T23:59:00+03:00',published_at:'2026-12-09T18:17:40+03:00',share_url:'https://portal.example.ug/public/jobs/tok/'},
+  {id:'b',title:'Internal only',location:{name:'Kampala'},status:'published',visibility:'internal'},
+  {id:'c',title:'Draft',location:{name:'Kampala'},status:'draft',visibility:'external'}]};
+ const records=await hrRecruit(src,{request:async url=>{assert.equal(url,'https://portal.example.ug/api/public/jobs/?page=1&page_size=50&ordering=-published_at');return{json:async()=>feed}}});
+ assert.deepEqual(records.map(r=>r.id),['a']);
+ const [job]=records.map(r=>normal(src,r)).filter(Boolean);
+ assert.equal(job.title,'Help Desk Officer');
+ assert.equal(job.applicationUrl,'https://portal.example.ug/public/jobs/tok/');
+ assert.equal(job.employmentType,'Full time');
+ await assert.rejects(()=>hrRecruit(src,{request:async()=>({json:async()=>({})})}),/missing vacancy list/);
+});

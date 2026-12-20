@@ -36,7 +36,8 @@ test('post and index pages carry the byline, canonical address and links', () =>
   const p = parsePost(sample, 'ai-resume.txt');
   const page = renderPost(p);
   assert.match(page, /rel="canonical" href="https:\/\/pathwayforum\.com\/blog\/ai-resume"/);
-  assert.match(page, /By <strong>Uncle Tebo<\/strong> · December 21, 2026/);
+  assert.match(page, /By <strong>Uncle Tebo<\/strong> \(AI character\) · December 21, 2026/);
+  assert.match(page, /AI character created for Pathway Forum/);
   assert.match(page, /Watch the video/);
   const index = renderIndex([p]);
   assert.match(index, /href="blog\/ai-resume\.html"/);

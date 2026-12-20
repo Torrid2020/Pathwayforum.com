@@ -1,0 +1,18 @@
+title: Write the post title here
+date: 2026-12-21
+summary: One or two sentences about the post. This shows on the blog list and in Google.
+author: Uncle Tebo
+video: https://www.youtube.com/watch?v=PUT-VIDEO-ID-HERE
+
+Start with a normal paragraph. Separate each paragraph with one blank line.
+
+## A heading starts a new section
+
+Write the next paragraph here.
+
+- Lines that start with a dash become a bullet list
+- Keep each bullet short
+
+## Another section
+
+Finish with what the reader should do next.

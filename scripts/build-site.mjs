@@ -5,7 +5,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {addGoogleTag} from './google-analytics.mjs';
 
-const PUBLIC_DIRS = ['assets', 'data', 'guides', 'jobs'];
+const PUBLIC_DIRS = ['assets', 'blog', 'data', 'guides', 'jobs'];
 const PUBLIC_FILES = ['sitemap.xml', 'robots.txt', '_headers'];
 
 export async function buildSite({root = fileURLToPath(new URL('../', import.meta.url)), out = path.join(root, 'dist')} = {}) {

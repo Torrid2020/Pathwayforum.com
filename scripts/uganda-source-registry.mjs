@@ -232,7 +232,9 @@ const batchDecember20 = [
  ['sweden-embassy','Embassy of Sweden Kampala','Embassy & Diplomatic','https://www.swedenabroad.se/en/embassies/uganda-kampala/about-us/vacancies/','directory'],
  ['kisu','Kampala International School Uganda','Schools','https://www.kisu.com/careers/','directory'],
  ['muni','Muni University','Education','https://muni.ac.ug/careers','directory'],
- ['ndejje','Ndejje University','Education','https://ndejjeuniversity.ac.ug/careers/','directory']
+ ['ndejje','Ndejje University','Education','https://ndejjeuniversity.ac.ug/careers/','directory'],
+['thinkwell','ThinkWell','Health','https://apply.workable.com/thinkwell/','workable','thinkwell'],
+['goal','GOAL','NGO & Humanitarian','https://job-boards.greenhouse.io/goal','greenhouse','goal']
 ];
 const singleIds = new Set(['nssf-uganda',...additions.map(r=>r[0]),...more.filter(r=>r[4]==='rss-advert').map(r=>r[0])]);
 // Listing page plus one request per advert; the value picks out the advert links.

@@ -235,7 +235,18 @@ const batchDecember20 = [
  ['muni','Muni University','Education','https://muni.ac.ug/careers','directory'],
  ['ndejje','Ndejje University','Education','https://ndejjeuniversity.ac.ug/careers/','directory'],
 ['thinkwell','ThinkWell','Health','https://apply.workable.com/thinkwell/','workable','thinkwell'],
-['goal','GOAL','NGO & Humanitarian','https://job-boards.greenhouse.io/goal','greenhouse','goal']
+['goal','GOAL','NGO & Humanitarian','https://job-boards.greenhouse.io/goal','greenhouse','goal'],
+['psc','Public Service Commission (Government jobs)','Public institution','https://vacancies.psc.go.ug/Advert/Adverts','directory'],
+['nita-u','National Information Technology Authority (NITA-U)','Public institution','https://hr.nita.go.ug/','directory'],
+['ubos','Uganda Bureau of Statistics','Public institution','https://www.ubos.org/career/','directory'],
+['naro','National Agricultural Research Organisation (NARO)','Public institution','https://naro.go.ug/about-us/careers/','directory'],
+['uvri','Uganda Virus Research Institute','Health','https://uvri.go.ug/careers','directory'],
+['uiri','Uganda Industrial Research Institute','Public institution','https://uiri.go.ug/opportunities/careers','directory'],
+['uhrc','Uganda Human Rights Commission','Public institution','https://uhrc.ug/page/careers','directory'],
+['kyambogo','Kyambogo University','Education','https://kyu.ac.ug/jobs/','directory'],
+['ubc','Uganda Broadcasting Corporation','Public institution','https://ubc.go.ug/careers/','directory'],
+['utb','Uganda Tourism Board','Public institution','https://utb.go.ug/jobs/','directory'],
+['posta-uganda','Posta Uganda','Public institution','https://ugapost.co.ug/careers-jobs-at-posta-uganda/','directory']
 ];
 const singleIds = new Set(['nssf-uganda',...additions.map(r=>r[0]),...more.filter(r=>r[4]==='rss-advert').map(r=>r[0])]);
 // Listing page plus one request per advert; the value picks out the advert links.

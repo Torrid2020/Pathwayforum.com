@@ -82,3 +82,5 @@ body .hero h1,body .detail h2,body .article h2,body .toolbar h2,body .section-he
 #contact-status,#report-status,#newsletter-note{font-size:15px;line-height:1.7}
 
 .turnstile-slot{margin:10px 0}.turnstile-slot:empty{margin:0}
+
+.about-credit{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}.about-credit h2{margin-top:10px}.about-credit p{font-size:17px;line-height:1.7}@media(max-width:767px){.about-credit{grid-template-columns:1fr;gap:26px}}

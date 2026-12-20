@@ -188,6 +188,52 @@ const entryLevel = [
  ['amref','Amref Health Africa','Health','https://amref.org/vacancies/','smartrecruiters','AmrefHealthAfrica4'],
  ['makchs','Makerere University College of Health Sciences','Education','https://chs.mak.ac.ug/careers','advert-pages']
 ];
+// Added 20 December 2026: NGOs, private sector, banks, microfinance, embassies and schools.
+const batchDecember20 = [
+ ['opportunity-bank','Opportunity Bank Uganda','Banking','https://opportunitybank.co.ug/career/','directory'],
+ ['crs','Catholic Relief Services','NGO & Humanitarian','https://www.crs.org/about-us/careers','oracle','eipn.fa.us2.oraclecloud.com/CX_1'],
+ ['unfpa','UNFPA','NGO & Humanitarian','https://www.unfpa.org/jobs','oracle','estm.fa.em2.oraclecloud.com/CX_2003'],
+ ['undp','UNDP','NGO & Humanitarian','https://www.undp.org/careers','oracle','estm.fa.em2.oraclecloud.com/CX_1'],
+ ['world-relief','World Relief','NGO & Humanitarian','https://worldrelief.org/careers/','lever','wr'],
+ ['unesco','UNESCO','NGO & Humanitarian','https://careers.unesco.org/','directory'],
+ ['heifer','Heifer International','NGO & Humanitarian','https://www.heifer.org/about-us/careers','directory'],
+ ['egpaf','Elizabeth Glaser Pediatric AIDS Foundation','NGO & Humanitarian','https://pedaids.org/get-involved/careers/','directory'],
+ ['psi','Population Services International','NGO & Humanitarian','https://www.psi.org/careers/','directory'],
+ ['malaria-consortium','Malaria Consortium','NGO & Humanitarian','https://www.malariaconsortium.org/careers','directory'],
+ ['pathfinder','Pathfinder International','NGO & Humanitarian','https://www.pathfinder.org/careers/','directory'],
+ ['jhpiego','Jhpiego','NGO & Humanitarian','https://jhpiego.org/careers/','directory'],
+ ['mildmay','Mildmay Uganda','Health','https://mildmay.or.ug/careers/','directory'],
+ ['mti','Medical Teams International','NGO & Humanitarian','https://www.medicalteams.org/career/','directory'],
+ ['avsi','AVSI Foundation','NGO & Humanitarian','https://jobs.avsi.org/en','directory'],
+ ['right-to-play','Right To Play','NGO & Humanitarian','https://righttoplay.com/en/landing/careers-rtp/','directory'],
+ ['unwomen','UN Women','NGO & Humanitarian','https://www.unwomen.org/en/about-us/employment','directory'],
+ ['fao','Food and Agriculture Organization','NGO & Humanitarian','https://jobs.fao.org/','directory'],
+ ['who','World Health Organization','NGO & Humanitarian','https://www.who.int/careers','directory'],
+ ['aga-khan','Aga Khan Development Network','Health','https://the.akdn/en/get-involved/careers','directory'],
+ ['ccba','Coca-Cola Beverages Africa Uganda','Manufacturing','https://www.ccbagroup.com/careers/','directory'],
+ ['mukwano','Mukwano Group','Manufacturing','https://www.mukwano.com/careers','directory'],
+ ['bidco','Bidco Africa','Manufacturing','https://www.bidcoafrica.com/careers/','directory'],
+ ['standard-chartered','Standard Chartered Uganda','Banking','https://www.sc.com/en/global-careers/experienced-hire/','directory'],
+ ['citibank','Citibank Uganda','Banking','https://jobs.citi.com/','directory'],
+ ['bank-of-africa','Bank of Africa Uganda','Banking','https://boauganda.com/careers','directory'],
+ ['orient-bank','Orient Bank','Banking','https://www.orient-bank.com/careers/','directory'],
+ ['letshego','Letshego Uganda','Microfinance','https://www.letshego.com/careers/','directory'],
+ ['ugafode','UGAFODE Microfinance','Microfinance','https://ugafode.co.ug/careers','directory'],
+ ['platinum-credit','Platinum Credit Uganda','Microfinance','https://www.platinumcredit.co.ug/careers','directory'],
+ ['liquid','Liquid Intelligent Technologies Uganda','Telecom','https://liquid.tech/careers/','directory'],
+ ['serena','Serena Hotels Uganda','Hospitality & Tourism','https://www.serenahotels.com/careers','directory'],
+ ['deloitte','Deloitte Uganda','Professional services','https://www.deloitte.com/ug/en/careers.html','directory'],
+ ['uk-high-commission','British High Commission Kampala','Embassy & Diplomatic','https://www.gov.uk/world/organisations/british-high-commission-kampala/about/recruitment','directory'],
+ ['eu-delegation','European Union Delegation to Uganda','Embassy & Diplomatic','https://www.eeas.europa.eu/delegations/uganda_en','directory'],
+ ['belgium-embassy','Embassy of Belgium Kampala','Embassy & Diplomatic','https://uganda.diplomatie.belgium.be/en/embassy-kampala/vacancies-and-internships','directory'],
+ ['south-africa-embassy','South African High Commission Kampala','Embassy & Diplomatic','https://dirco.gov.za/uganda/jobs/','directory'],
+ ['us-embassy','US Embassy Kampala','Embassy & Diplomatic','https://ug.usembassy.gov/embassy/jobs/','directory'],
+ ['ireland-embassy','Embassy of Ireland Kampala','Embassy & Diplomatic','https://www.ireland.ie/en/uganda/kampala/about/job-opportunities/','directory'],
+ ['sweden-embassy','Embassy of Sweden Kampala','Embassy & Diplomatic','https://www.swedenabroad.se/en/embassies/uganda-kampala/about-us/vacancies/','directory'],
+ ['kisu','Kampala International School Uganda','Schools','https://www.kisu.com/careers/','directory'],
+ ['muni','Muni University','Education','https://muni.ac.ug/careers','directory'],
+ ['ndejje','Ndejje University','Education','https://ndejjeuniversity.ac.ug/careers/','directory']
+];
 const singleIds = new Set(['nssf-uganda',...additions.map(r=>r[0]),...more.filter(r=>r[4]==='rss-advert').map(r=>r[0])]);
 // Listing page plus one request per advert; the value picks out the advert links.
 const advertPages = {
@@ -222,5 +268,5 @@ const sourceSettings = {
  // Its Workday job system refuses the updater (HTTP 429), so the public pages are read.
  eacop: {method:'watch'}
 };
-export const employerSources = [...rows,...additions,...more,...entryLevel].map(([id,employer,sector,url,method,adapter])=>({id,name:employer+' Careers',employer,sector,url,method,adapter:adapter||null,trust:'official',...(singleIds.has(id)?{singleFetch:true}:{})})).map(source=>advertPages[source.id]?{...source,method:'advert-pages',adapter:advertPages[source.id],singleFetch:false}:source)
+export const employerSources = [...rows,...additions,...more,...entryLevel,...batchDecember20].map(([id,employer,sector,url,method,adapter])=>({id,name:employer+' Careers',employer,sector,url,method,adapter:adapter||null,trust:'official',...(singleIds.has(id)?{singleFetch:true}:{})})).map(source=>advertPages[source.id]?{...source,method:'advert-pages',adapter:advertPages[source.id],singleFetch:false}:source)
   .map(source=>sourceSettings[source.id]?{...source,singleFetch:false,...sourceSettings[source.id]}:source);

@@ -101,7 +101,8 @@
   "lastSupplied": "2026-12-11"
  },
  "fhi360": {
-  "lastSupplied": "2026-12-20"
+  "lastSupplied": "2026-12-20",
+  "failingSince": "2026-12-20T12:22:16.529Z"
  },
  "uetcl": {
   "lastSupplied": "2026-12-20"
@@ -131,6 +132,9 @@
   "lastSupplied": "2026-12-20"
  },
  "crs": {
+  "lastSupplied": "2026-12-20"
+ },
+ "uedcl": {
   "lastSupplied": "2026-12-20"
  },
  "thinkwell": {

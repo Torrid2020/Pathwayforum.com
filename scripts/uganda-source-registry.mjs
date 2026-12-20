@@ -236,6 +236,7 @@ const batchDecember20 = [
  ['ndejje','Ndejje University','Education','https://ndejjeuniversity.ac.ug/careers/','directory'],
 ['thinkwell','ThinkWell','Health','https://apply.workable.com/thinkwell/','workable','thinkwell'],
 ['goal','GOAL','NGO & Humanitarian','https://job-boards.greenhouse.io/goal','greenhouse','goal'],
+['cellulant','Cellulant','Finance','https://cellulant.bamboohr.com/careers','bamboohr','cellulant'],
 ['psc','Public Service Commission (Government jobs)','Public institution','https://vacancies.psc.go.ug/Advert/Adverts','directory'],
 ['nita-u','National Information Technology Authority (NITA-U)','Public institution','https://hr.nita.go.ug/','directory'],
 ['ubos','Uganda Bureau of Statistics','Public institution','https://www.ubos.org/career/','directory'],

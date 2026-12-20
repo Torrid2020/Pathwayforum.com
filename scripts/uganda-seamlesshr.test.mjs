@@ -48,3 +48,20 @@ test('Avature list is parsed and only Uganda adverts are opened',async()=>{
  assert.equal(recs[0].applicationUrl,'https://jobs.example.com/careers/ApplicationMethods?jobId=101');
  assert.throws(()=>parseAvatureList('<div class="article article--result"> changed </div>'),/layout not recognised/);
 });
+import {bambooHr} from './uganda-extra-sources.mjs';
+test('BambooHR reader keeps only open Uganda-located roles and reads their pages',async()=>{
+ const src={id:'cellulant',name:'Cellulant',employer:'Cellulant',sector:'Finance',adapter:'acme',method:'bamboohr'};
+ const list={result:[
+  {id:'1',jobOpeningName:'Sales Director',location:{city:'Kampala',state:'Kampala'},atsLocation:{}},
+  {id:'2',jobOpeningName:'Product Manager - Uganda',location:{city:'Nairobi',state:'Nairobi'},atsLocation:{}},
+  {id:'3',jobOpeningName:'Closed role',location:{city:'Kampala',state:'Kampala'},atsLocation:{}}]};
+ const detail={'1':{jobOpeningStatus:'Open',jobOpeningName:'Sales Director',description:'<p>Lead sales.</p>',datePosted:'2026-12-01',employmentStatusLabel:'Full-Time',locationType:'2',location:{city:'Kampala',addressCountry:'Uganda'},jobOpeningShareUrl:'https://acme.bamboohr.com/careers/1'},'3':{jobOpeningStatus:'Draft',jobOpeningName:'Closed role',location:{city:'Kampala',addressCountry:'Uganda'}}};
+ const asked=[];
+ const recs=await bambooHr(src,async u=>{asked.push(u);if(u.endsWith('/careers/list'))return list;const id=u.match(/careers\/(\d+)\/detail/)[1];return{result:{jobOpening:detail[id]}}});
+ assert.deepEqual(asked,['https://acme.bamboohr.com/careers/list','https://acme.bamboohr.com/careers/1/detail','https://acme.bamboohr.com/careers/3/detail']);
+ assert.deepEqual(recs.map(r=>r.id),['1']);
+ const [job]=recs.map(r=>normal(src,r)).filter(Boolean);
+ assert.equal(job.title,'Sales Director');assert.equal(job.workplace,'Hybrid');
+ assert.equal(job.applicationUrl,'https://acme.bamboohr.com/careers/1');
+ await assert.rejects(()=>bambooHr(src,async()=>({})),/missing vacancy list/);
+});

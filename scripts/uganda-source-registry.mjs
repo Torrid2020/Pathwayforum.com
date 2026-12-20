@@ -214,7 +214,7 @@ const batchDecember20 = [
  ['mukwano','Mukwano Group','Manufacturing','https://www.mukwano.com/careers','directory'],
  ['bidco','Bidco Africa','Manufacturing','https://www.bidcoafrica.com/careers/','directory'],
  ['standard-chartered','Standard Chartered Uganda','Banking','https://www.sc.com/en/global-careers/experienced-hire/','directory'],
- ['citibank','Citibank Uganda','Banking','https://jobs.citi.com/','workday','citi.wd5.myworkdayjobs.com/2'],
+ ['citibank','Citibank Uganda','Banking','https://jobs.citi.com/','directory'],
  ['bank-of-africa','Bank of Africa Uganda','Banking','https://boauganda.com/careers','directory'],
  ['orient-bank','Orient Bank','Banking','https://www.orient-bank.com/careers/','directory'],
  ['letshego','Letshego Uganda','Microfinance','https://www.letshego.com/careers/','directory'],

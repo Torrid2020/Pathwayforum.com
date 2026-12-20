@@ -749,11 +749,11 @@
  },
  "fhi360|responsepreparednessandoutbreakcoordinator": {
   "first": "2026-12-13T13:48:07.460Z",
-  "last": "2026-12-13"
+  "last": "2026-12-20"
  },
  "fhi360|technicaladvisorglobalhealthsecurityoutbreakpreparednessandresponse": {
   "first": "2026-12-13T13:48:07.460Z",
-  "last": "2026-12-13"
+  "last": "2026-12-20"
  },
  "worldvision|resourcedevelopmentspecialistwash": {
   "first": "2026-12-13T13:48:07.460Z",
@@ -953,6 +953,14 @@
  },
  "thinkwell|teamleadnationallevelverification": {
   "first": "2026-12-20T11:09:30.279Z",
+  "last": "2026-12-20"
+ },
+ "worldvision|programassistantcoaching": {
+  "first": "2026-12-20T11:51:36.892Z",
+  "last": "2026-12-20"
+ },
+ "worldvision|programassistantlivelihoods": {
+  "first": "2026-12-20T11:51:36.892Z",
   "last": "2026-12-20"
  }
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:33:53.515Z",
+  "updatedAt": "2026-12-20T10:32:09.043Z",
   "policy": "Official career directory. Connected means a recruitment adapter responded; it does not imply a current suitable vacancy. Manual review sources are not automatically imported without structured data.",
   "sources": [
     {
@@ -17,7 +17,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "TypeError: fetch failed",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "nssf-uganda",
@@ -35,7 +35,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "2 adverts opened; 0 still open.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "mtn-uganda",
@@ -52,7 +52,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "airtel-uganda",
@@ -69,7 +69,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Career page reached; no structured vacancies available. Review the official page manually.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "uganda-airlines",
@@ -86,7 +86,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "ura",
@@ -103,7 +103,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Career page reached; no structured vacancies available. Review the official page manually.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "ucaa",
@@ -121,7 +121,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "9 adverts opened; 0 still open.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "totalenergies",
@@ -138,7 +138,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Career page reached; no structured vacancies available. Review the official page manually.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "makerere",
@@ -155,7 +155,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "stanbic",
@@ -172,7 +172,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 2 vacancy records read; 2 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "absa",
@@ -189,7 +189,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "HTTP 429",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "finca",
@@ -206,7 +206,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "2 adverts listed; 2 still open.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "brac-bank",
@@ -223,7 +223,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 2 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "equity",
@@ -240,7 +240,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Career page reached; no structured vacancies available. Review the official page manually.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "centenary",
@@ -259,7 +259,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "fetch failed",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "world-vision",
@@ -276,7 +276,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "Error: 429 from https://worldvision.wd1.myworkdayjobs.com/wday/cxs/worldvision/WorldVisionInternational/jobs",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "givedirectly",
@@ -293,7 +293,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 2 vacancy records read; 2 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "one-acre-fund",
@@ -310,7 +310,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 7 vacancy records read; 7 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "living-goods",
@@ -327,7 +327,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 2 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "brac-international",
@@ -344,7 +344,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 10 vacancy records read; 4 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "irc",
@@ -361,7 +361,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Career page reached; no structured vacancies available. Review the official page manually.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "mercy-corps",
@@ -378,7 +378,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 6 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "save-children",
@@ -395,7 +395,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "HTTP 403",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "drc",
@@ -412,7 +412,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "HTTP 403",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "nrc",
@@ -429,7 +429,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 2 vacancy records read; 2 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "plan",
@@ -446,7 +446,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 2 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "unicef",
@@ -466,7 +466,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "3 adverts opened; 3 still open.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "wfp",
@@ -483,7 +483,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "unhcr",
@@ -500,7 +500,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "HTTP 429",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "diageo",
@@ -517,7 +517,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "HTTP 429",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "path",
@@ -534,7 +534,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "HTTP 429",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "educate",
@@ -551,7 +551,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 5 vacancy records read; 5 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "jumia",
@@ -568,7 +568,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 1 vacancy records read; 1 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "m-kopa",
@@ -585,7 +585,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 52 vacancy records read; 6 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "wateraid",
@@ -602,7 +602,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 4 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "chai",
@@ -614,12 +614,12 @@
       "adapter": null,
       "trust": "official",
       "recordsRead": 0,
-      "publishedCount": 3,
+      "publishedCount": 0,
       "reviewCount": 0,
       "contentFetches": null,
       "status": "unavailable",
       "message": "HTTP 504",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "sunking",
@@ -631,13 +631,13 @@
       "adapter": "https://sunking.pinpointhq.com/postings.json",
       "trust": "official",
       "singleFetch": true,
-      "recordsRead": 191,
+      "recordsRead": 192,
       "publishedCount": 3,
       "reviewCount": 0,
       "contentFetches": 1,
       "status": "connected",
-      "message": "Automatic collector checked the recruitment source. 191 vacancy records read; 3 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "message": "Automatic collector checked the recruitment source. 192 vacancy records read; 3 passed publication filters.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "laterite",
@@ -655,7 +655,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 6 vacancy records read; 1 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "vivo-energy",
@@ -673,7 +673,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 26 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "tugende",
@@ -691,7 +691,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "kakira",
@@ -709,7 +709,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 5 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "eadb",
@@ -727,7 +727,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 1 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "hsc",
@@ -745,7 +745,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "One entry per advert; summary/complete copies are grouped. Only adverts with an unexpired date on the official list are published.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "esc",
@@ -763,7 +763,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Careers page and news feed checked; 0 open advert(s) found.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "jsc",
@@ -781,7 +781,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Careers page and news feed checked; 0 open advert(s) found.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "iom",
@@ -799,7 +799,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "fhi360",
@@ -817,7 +817,7 @@
       "contentFetches": 0,
       "status": "manual-review",
       "message": "robots.txt returned HTTP 429; vacancy endpoint was not fetched.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "baylor-uganda",
@@ -835,7 +835,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Official recruitment page explicitly reports no open positions.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "kcca",
@@ -853,7 +853,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Only adverts with a readable, future closing date are published; old adverts are excluded.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "udb",
@@ -871,7 +871,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Official recruitment page explicitly reports no open positions.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "uetcl",
@@ -883,13 +883,13 @@
       "adapter": "^/20\\d\\d/\\d\\d/\\d\\d/[^/]+",
       "trust": "official",
       "singleFetch": false,
-      "recordsRead": 0,
+      "recordsRead": 7,
       "publishedCount": 1,
       "reviewCount": 0,
       "contentFetches": null,
-      "status": "unavailable",
-      "message": "fetch failed",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "status": "connected",
+      "message": "7 adverts opened; 1 still open.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "ucc",
@@ -907,7 +907,7 @@
       "contentFetches": 1,
       "status": "connected",
       "message": "Official recruitment page explicitly reports no open positions.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "raising-the-village",
@@ -924,7 +924,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 1 vacancy records read; 1 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "uwa",
@@ -942,7 +942,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "1 adverts opened; 0 still open.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "ursb",
@@ -954,13 +954,13 @@
       "adapter": "^/jobs/[^/]+",
       "trust": "official",
       "singleFetch": false,
-      "recordsRead": 2,
+      "recordsRead": 0,
       "publishedCount": 2,
       "reviewCount": 0,
       "contentFetches": null,
-      "status": "connected",
-      "message": "2 adverts opened; 2 still open.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "status": "unavailable",
+      "message": "fetch failed",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "ira",
@@ -978,7 +978,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Careers page and news feed checked; 0 open advert(s) found.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "era",
@@ -996,7 +996,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Careers page and news feed checked; 0 open advert(s) found.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "eacop",
@@ -1014,7 +1014,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Careers page and news feed checked; 0 open advert(s) found.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "pearl-bank",
@@ -1025,13 +1025,13 @@
       "method": "pearl",
       "trust": "official",
       "singleFetch": false,
-      "recordsRead": 0,
+      "recordsRead": 3,
       "publishedCount": 0,
       "reviewCount": 0,
       "contentFetches": null,
-      "status": "unavailable",
-      "message": "fetch failed",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "status": "connected",
+      "message": "3 adverts listed; 0 still open.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "must",
@@ -1049,7 +1049,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Careers page and news feed checked; 0 open advert(s) found.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "gulu-university",
@@ -1067,7 +1067,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "1 adverts opened; 0 still open.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "idi",
@@ -1085,7 +1085,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "4 adverts opened; 2 still open.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "taso",
@@ -1103,7 +1103,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Official careers page reports no open positions.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "marie-stopes",
@@ -1121,7 +1121,7 @@
       "contentFetches": null,
       "status": "unavailable",
       "message": "fetch failed",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "red-cross",
@@ -1139,7 +1139,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "1 adverts opened; 1 still open.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "nwsc",
@@ -1156,7 +1156,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Listed for you to browse; vacancies are not imported automatically.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "ucu",
@@ -1174,7 +1174,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Official vacancy feed read; 1 open.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "busitema",
@@ -1192,7 +1192,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "15 adverts opened; 0 still open.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "rhsp",
@@ -1209,7 +1209,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Listed for you to browse; vacancies are not imported automatically.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "rhu",
@@ -1226,7 +1226,7 @@
       "contentFetches": null,
       "status": "manual-review",
       "message": "Listed for you to browse; vacancies are not imported automatically.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "jcrc",
@@ -1237,13 +1237,13 @@
       "method": "jcrc",
       "adapter": null,
       "trust": "official",
-      "recordsRead": 30,
+      "recordsRead": 0,
       "publishedCount": 0,
       "reviewCount": 0,
       "contentFetches": null,
-      "status": "connected",
-      "message": "30 adverts listed; 0 still open.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "status": "unavailable",
+      "message": "JCRC vacancy table not recognised (HTTP 200, 11948 characters, page title: One moment, please...)",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "village-enterprise",
@@ -1260,7 +1260,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "5 positions listed; 2 in Uganda.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "finance-trust",
@@ -1278,7 +1278,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "10 adverts opened; 0 still open.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "amref",
@@ -1295,7 +1295,7 @@
       "contentFetches": null,
       "status": "connected",
       "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     },
     {
       "id": "makchs",
@@ -1313,7 +1313,738 @@
       "contentFetches": null,
       "status": "connected",
       "message": "5 adverts opened; 0 still open.",
-      "checkedAt": "2026-12-20T05:33:53.515Z"
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "opportunity-bank",
+      "name": "Opportunity Bank Uganda Careers",
+      "employer": "Opportunity Bank Uganda",
+      "sector": "Banking",
+      "url": "https://opportunitybank.co.ug/career/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "crs",
+      "name": "Catholic Relief Services Careers",
+      "employer": "Catholic Relief Services",
+      "sector": "NGO & Humanitarian",
+      "url": "https://www.crs.org/about-us/careers",
+      "method": "oracle",
+      "adapter": "eipn.fa.us2.oraclecloud.com/CX_1",
+      "trust": "official",
+      "recordsRead": 1,
+      "publishedCount": 1,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "connected",
+      "message": "Automatic collector checked the recruitment source. 1 vacancy records read; 1 passed publication filters.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "unfpa",
+      "name": "UNFPA Careers",
+      "employer": "UNFPA",
+      "sector": "NGO & Humanitarian",
+      "url": "https://www.unfpa.org/jobs",
+      "method": "oracle",
+      "adapter": "estm.fa.em2.oraclecloud.com/CX_2003",
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "connected",
+      "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "undp",
+      "name": "UNDP Careers",
+      "employer": "UNDP",
+      "sector": "NGO & Humanitarian",
+      "url": "https://www.undp.org/careers",
+      "method": "oracle",
+      "adapter": "estm.fa.em2.oraclecloud.com/CX_1",
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "connected",
+      "message": "Automatic collector checked the recruitment source. 0 vacancy records read; 0 passed publication filters.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "world-relief",
+      "name": "World Relief Careers",
+      "employer": "World Relief",
+      "sector": "NGO & Humanitarian",
+      "url": "https://worldrelief.org/careers/",
+      "method": "lever",
+      "adapter": "wr",
+      "trust": "official",
+      "recordsRead": 46,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "connected",
+      "message": "Automatic collector checked the recruitment source. 46 vacancy records read; 0 passed publication filters.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "unesco",
+      "name": "UNESCO Careers",
+      "employer": "UNESCO",
+      "sector": "NGO & Humanitarian",
+      "url": "https://careers.unesco.org/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "heifer",
+      "name": "Heifer International Careers",
+      "employer": "Heifer International",
+      "sector": "NGO & Humanitarian",
+      "url": "https://www.heifer.org/about-us/careers",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "egpaf",
+      "name": "Elizabeth Glaser Pediatric AIDS Foundation Careers",
+      "employer": "Elizabeth Glaser Pediatric AIDS Foundation",
+      "sector": "NGO & Humanitarian",
+      "url": "https://pedaids.org/get-involved/careers/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "psi",
+      "name": "Population Services International Careers",
+      "employer": "Population Services International",
+      "sector": "NGO & Humanitarian",
+      "url": "https://www.psi.org/careers/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "malaria-consortium",
+      "name": "Malaria Consortium Careers",
+      "employer": "Malaria Consortium",
+      "sector": "NGO & Humanitarian",
+      "url": "https://www.malariaconsortium.org/careers",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "pathfinder",
+      "name": "Pathfinder International Careers",
+      "employer": "Pathfinder International",
+      "sector": "NGO & Humanitarian",
+      "url": "https://www.pathfinder.org/careers/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "jhpiego",
+      "name": "Jhpiego Careers",
+      "employer": "Jhpiego",
+      "sector": "NGO & Humanitarian",
+      "url": "https://jhpiego.org/careers/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "mildmay",
+      "name": "Mildmay Uganda Careers",
+      "employer": "Mildmay Uganda",
+      "sector": "Health",
+      "url": "https://mildmay.or.ug/careers/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "mti",
+      "name": "Medical Teams International Careers",
+      "employer": "Medical Teams International",
+      "sector": "NGO & Humanitarian",
+      "url": "https://www.medicalteams.org/career/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "avsi",
+      "name": "AVSI Foundation Careers",
+      "employer": "AVSI Foundation",
+      "sector": "NGO & Humanitarian",
+      "url": "https://jobs.avsi.org/en",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "right-to-play",
+      "name": "Right To Play Careers",
+      "employer": "Right To Play",
+      "sector": "NGO & Humanitarian",
+      "url": "https://righttoplay.com/en/landing/careers-rtp/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "unwomen",
+      "name": "UN Women Careers",
+      "employer": "UN Women",
+      "sector": "NGO & Humanitarian",
+      "url": "https://www.unwomen.org/en/about-us/employment",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "fao",
+      "name": "Food and Agriculture Organization Careers",
+      "employer": "Food and Agriculture Organization",
+      "sector": "NGO & Humanitarian",
+      "url": "https://jobs.fao.org/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "who",
+      "name": "World Health Organization Careers",
+      "employer": "World Health Organization",
+      "sector": "NGO & Humanitarian",
+      "url": "https://www.who.int/careers",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "aga-khan",
+      "name": "Aga Khan Development Network Careers",
+      "employer": "Aga Khan Development Network",
+      "sector": "Health",
+      "url": "https://the.akdn/en/get-involved/careers",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "ccba",
+      "name": "Coca-Cola Beverages Africa Uganda Careers",
+      "employer": "Coca-Cola Beverages Africa Uganda",
+      "sector": "Manufacturing",
+      "url": "https://www.ccbagroup.com/careers/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "mukwano",
+      "name": "Mukwano Group Careers",
+      "employer": "Mukwano Group",
+      "sector": "Manufacturing",
+      "url": "https://www.mukwano.com/careers",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "bidco",
+      "name": "Bidco Africa Careers",
+      "employer": "Bidco Africa",
+      "sector": "Manufacturing",
+      "url": "https://www.bidcoafrica.com/careers/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "standard-chartered",
+      "name": "Standard Chartered Uganda Careers",
+      "employer": "Standard Chartered Uganda",
+      "sector": "Banking",
+      "url": "https://www.sc.com/en/global-careers/experienced-hire/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "citibank",
+      "name": "Citibank Uganda Careers",
+      "employer": "Citibank Uganda",
+      "sector": "Banking",
+      "url": "https://jobs.citi.com/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "bank-of-africa",
+      "name": "Bank of Africa Uganda Careers",
+      "employer": "Bank of Africa Uganda",
+      "sector": "Banking",
+      "url": "https://boauganda.com/careers",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "orient-bank",
+      "name": "Orient Bank Careers",
+      "employer": "Orient Bank",
+      "sector": "Banking",
+      "url": "https://www.orient-bank.com/careers/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "letshego",
+      "name": "Letshego Uganda Careers",
+      "employer": "Letshego Uganda",
+      "sector": "Microfinance",
+      "url": "https://www.letshego.com/careers/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "ugafode",
+      "name": "UGAFODE Microfinance Careers",
+      "employer": "UGAFODE Microfinance",
+      "sector": "Microfinance",
+      "url": "https://ugafode.co.ug/careers",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "platinum-credit",
+      "name": "Platinum Credit Uganda Careers",
+      "employer": "Platinum Credit Uganda",
+      "sector": "Microfinance",
+      "url": "https://www.platinumcredit.co.ug/careers",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "liquid",
+      "name": "Liquid Intelligent Technologies Uganda Careers",
+      "employer": "Liquid Intelligent Technologies Uganda",
+      "sector": "Telecom",
+      "url": "https://liquid.tech/careers/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "serena",
+      "name": "Serena Hotels Uganda Careers",
+      "employer": "Serena Hotels Uganda",
+      "sector": "Hospitality & Tourism",
+      "url": "https://www.serenahotels.com/careers",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "deloitte",
+      "name": "Deloitte Uganda Careers",
+      "employer": "Deloitte Uganda",
+      "sector": "Professional services",
+      "url": "https://www.deloitte.com/ug/en/careers.html",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "uk-high-commission",
+      "name": "British High Commission Kampala Careers",
+      "employer": "British High Commission Kampala",
+      "sector": "Embassy & Diplomatic",
+      "url": "https://www.gov.uk/world/organisations/british-high-commission-kampala/about/recruitment",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "eu-delegation",
+      "name": "European Union Delegation to Uganda Careers",
+      "employer": "European Union Delegation to Uganda",
+      "sector": "Embassy & Diplomatic",
+      "url": "https://www.eeas.europa.eu/delegations/uganda_en",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "belgium-embassy",
+      "name": "Embassy of Belgium Kampala Careers",
+      "employer": "Embassy of Belgium Kampala",
+      "sector": "Embassy & Diplomatic",
+      "url": "https://uganda.diplomatie.belgium.be/en/embassy-kampala/vacancies-and-internships",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "south-africa-embassy",
+      "name": "South African High Commission Kampala Careers",
+      "employer": "South African High Commission Kampala",
+      "sector": "Embassy & Diplomatic",
+      "url": "https://dirco.gov.za/uganda/jobs/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "us-embassy",
+      "name": "US Embassy Kampala Careers",
+      "employer": "US Embassy Kampala",
+      "sector": "Embassy & Diplomatic",
+      "url": "https://ug.usembassy.gov/embassy/jobs/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "ireland-embassy",
+      "name": "Embassy of Ireland Kampala Careers",
+      "employer": "Embassy of Ireland Kampala",
+      "sector": "Embassy & Diplomatic",
+      "url": "https://www.ireland.ie/en/uganda/kampala/about/job-opportunities/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "sweden-embassy",
+      "name": "Embassy of Sweden Kampala Careers",
+      "employer": "Embassy of Sweden Kampala",
+      "sector": "Embassy & Diplomatic",
+      "url": "https://www.swedenabroad.se/en/embassies/uganda-kampala/about-us/vacancies/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "kisu",
+      "name": "Kampala International School Uganda Careers",
+      "employer": "Kampala International School Uganda",
+      "sector": "Schools",
+      "url": "https://www.kisu.com/careers/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "muni",
+      "name": "Muni University Careers",
+      "employer": "Muni University",
+      "sector": "Education",
+      "url": "https://muni.ac.ug/careers",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
+    },
+    {
+      "id": "ndejje",
+      "name": "Ndejje University Careers",
+      "employer": "Ndejje University",
+      "sector": "Education",
+      "url": "https://ndejjeuniversity.ac.ug/careers/",
+      "method": "directory",
+      "adapter": null,
+      "trust": "official",
+      "recordsRead": 0,
+      "publishedCount": 0,
+      "reviewCount": 0,
+      "contentFetches": null,
+      "status": "manual-review",
+      "message": "Listed for you to browse; vacancies are not imported automatically.",
+      "checkedAt": "2026-12-20T10:32:09.043Z"
     }
   ],
   "aggregators": [

@@ -93,7 +93,7 @@ ${main}
 `;
 }
 
-const byline = p => `<p class="meta" style="display:flex;align-items:center;gap:12px"><img src="../assets/uncle-tebo.jpg" width="48" height="48" alt="${esc(p.author)}" style="border-radius:50%;object-fit:cover"><span>By <strong>${esc(p.author)}</strong>${p.author === 'Uncle Tebo' ? ' (AI character)' : ''} · ${prettyDate(p.date)}</span></p>`;
+const byline = p => `<p class="meta" style="display:flex;align-items:center;gap:12px"><img src="../assets/uncle-tebo.jpg" width="48" height="48" alt="${esc(p.author)}" style="border-radius:50%;object-fit:cover"><span>By <strong>${esc(p.author)}</strong> · ${prettyDate(p.date)}</span></p>`;
 
 export function renderPost(p) {
   const main = `  <main class="article">
@@ -105,7 +105,7 @@ export function renderPost(p) {
     ${p.video ? `<p><a class="button" href="${esc(p.video)}" rel="noopener">Watch the video →</a></p>\n    ` : ''}${renderBody(p.body)}
 
     <div class="callout">
-      <p>${p.author === 'Uncle Tebo' ? 'Uncle Tebo is an AI character created for Pathway Forum and the Rise &amp; Reasons videos. He is not a real person, and the advice here is general guidance. ' : ''}Pathway Forum is an independent resource and cannot guarantee any job or interview.</p>
+      <p>This post is general guidance based on ${esc(p.author)}'s Rise &amp; Reasons videos. Pathway Forum is an independent resource and cannot guarantee any job or interview.</p>
     </div>
 
     <div class="next">
@@ -127,7 +127,7 @@ export function renderIndex(posts) {
     <div class="page-intro">
       <p class="eyebrow">Blog</p>
       <h1>AI, resumes and jobs, from Uncle Tebo.</h1>
-      <p>Practical posts for students and graduates who want better CVs and better job applications. Uncle Tebo is an AI character created for Pathway Forum, not a real person.</p>
+      <p>Practical posts for students and graduates who want better CVs and better job applications.</p>
     </div>
     <section style="max-width:820px;margin:0 auto;padding:36px max(6vw,20px)">
 ${cards || '      <p>The first posts are coming soon.</p>'}

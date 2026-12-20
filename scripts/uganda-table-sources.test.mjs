@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {parseJcrc,fetchFinca,fetchFlair} from './uganda-table-sources.mjs';
+import {parseJcrc,fetchFinca,fetchFlair,parseOpportunityBank} from './uganda-table-sources.mjs';
 import {inferLevel} from '../assets/uganda-levels.mjs';
 
 const now=Date.parse('2026-12-17T08:00:00Z');
@@ -46,4 +46,13 @@ test('only Uganda positions are opened on a Flair board',async()=>{
 
 test('tellers, enumerators and plural officer posts count as entry level',()=>{
  for(const title of ['Teller','Part-time Enumerator','Accounts Relationship Officers (Credit Officers)'])assert.equal(inferLevel({title}),'Entry level',title);
+});
+
+test('Opportunity Bank advert is read from its careers page and dropped after closing',()=>{
+ const page='<h2>We Are Looking For:</h2><h3>Bancassurance Officer</h3><p>18th December, 2026</p><p>JOB ADVERT</p><p>Position: Bancassurance Officer</p><h4>Job purpose</h4><p>Sell insurance products at assigned branches.</p><h4>Key Result Areas</h4><ul><li>Deliver sales targets</li></ul><h4>Qualifications &amp; Experience</h4><ul><li>Bachelor degree and 3 years of experience</li></ul><h4>Personal skills and abilities</h4><p>Report writing</p><p>send applications to: recruitment@opportunitybank.co.ug not later than 5:00 Pm on Monday 28th December, 2026.</p><footer>Get the App</footer>';
+ const open=parseOpportunityBank(page,'https://opportunitybank.co.ug/career/',{now:Date.parse('2026-12-20T08:00:00Z')});
+ assert.equal(open.length,1);assert.equal(open[0].title,'Bancassurance Officer');assert.equal(open[0].deadline,'2026-12-28T20:59:59.000Z');
+ assert.match(open[0].description,/recruitment@opportunitybank\.co\.ug/);
+ assert.equal(parseOpportunityBank(page,'https://opportunitybank.co.ug/career/',{now:Date.parse('2026-12-30T08:00:00Z')}).length,0);
+ assert.throws(()=>parseOpportunityBank('<p>Careers</p>','https://opportunitybank.co.ug/career/'),/layout not recognised/);
 });

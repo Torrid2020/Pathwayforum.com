@@ -190,7 +190,7 @@ const entryLevel = [
 ];
 // Added 20 December 2026: NGOs, private sector, banks, microfinance, embassies and schools.
 const batchDecember20 = [
- ['opportunity-bank','Opportunity Bank Uganda','Banking','https://opportunitybank.co.ug/career/','directory'],
+ ['opportunity-bank','Opportunity Bank Uganda','Banking','https://opportunitybank.co.ug/career/','opportunity-bank'],
  ['crs','Catholic Relief Services','NGO & Humanitarian','https://www.crs.org/about-us/careers','oracle','eipn.fa.us2.oraclecloud.com/CX_1'],
  ['unfpa','UNFPA','NGO & Humanitarian','https://www.unfpa.org/jobs','oracle','estm.fa.em2.oraclecloud.com/CX_2003'],
  ['undp','UNDP','NGO & Humanitarian','https://www.undp.org/careers','oracle','estm.fa.em2.oraclecloud.com/CX_1'],
@@ -214,7 +214,7 @@ const batchDecember20 = [
  ['mukwano','Mukwano Group','Manufacturing','https://www.mukwano.com/careers','directory'],
  ['bidco','Bidco Africa','Manufacturing','https://www.bidcoafrica.com/careers/','directory'],
  ['standard-chartered','Standard Chartered Uganda','Banking','https://www.sc.com/en/global-careers/experienced-hire/','directory'],
- ['citibank','Citibank Uganda','Banking','https://jobs.citi.com/','directory'],
+ ['citibank','Citibank Uganda','Banking','https://jobs.citi.com/','workday','citi.wd5.myworkdayjobs.com/2'],
  ['bank-of-africa','Bank of Africa Uganda','Banking','https://boauganda.com/careers','directory'],
  ['orient-bank','Orient Bank','Banking','https://www.orient-bank.com/careers/','directory'],
  ['letshego','Letshego Uganda','Microfinance','https://www.letshego.com/careers/','directory'],

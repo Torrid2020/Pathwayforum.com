@@ -83,4 +83,5 @@ body .hero h1,body .detail h2,body .article h2,body .toolbar h2,body .section-he
 
 .turnstile-slot{margin:10px 0}.turnstile-slot:empty{margin:0}
 
-.about-credit{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}.about-credit h2{margin-top:10px}.about-credit p{font-size:17px;line-height:1.7}@media(max-width:767px){.about-credit{grid-template-columns:1fr;gap:26px}}
+.about-credit{max-width:820px}.about-credit h2{margin-top:10px}.about-credit p{font-size:17px;line-height:1.7}
+.credit-square{max-width:360px}.credit-square .credit-logos{grid-template-columns:repeat(2,1fr);gap:20px 16px;align-items:center}.credit-square .credit-logos img{max-width:120px}.credit-square .credit-photo{object-position:center 20%}

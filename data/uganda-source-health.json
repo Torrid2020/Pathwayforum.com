@@ -13,14 +13,13 @@
   "lastSupplied": "2026-12-09"
  },
  "stanbic": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "absa": {
-  "lastSupplied": "2026-11-03",
-  "failingSince": "2026-12-17T05:18:15.370Z"
+  "lastSupplied": "2026-11-03"
  },
  "finca": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "brac-bank": {
   "lastSupplied": "2026-12-04"
@@ -30,59 +29,60 @@
   "failingSince": "2026-12-16T21:21:06.269Z"
  },
  "givedirectly": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "one-acre-fund": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "brac-international": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "drc": {
   "lastSupplied": "2026-12-09",
   "failingSince": "2026-12-08T23:44:01.067Z"
  },
  "nrc": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "plan": {
   "lastSupplied": "2026-12-11"
  },
  "unicef": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "wfp": {
   "lastSupplied": "2026-12-11"
  },
  "unhcr": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "diageo": {
-  "lastSupplied": "2026-10-30"
+  "lastSupplied": "2026-10-30",
+  "failingSince": "2026-12-20T00:00:41.450Z"
  },
  "path": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "educate": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "jumia": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "m-kopa": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "wateraid": {
   "lastSupplied": "2026-11-25"
  },
  "chai": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "sunking": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "laterite": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "vivo-energy": {
   "lastSupplied": "2026-11-25"
@@ -104,30 +104,30 @@
   "failingSince": "2026-12-14T05:51:45.309Z"
  },
  "uetcl": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "raising-the-village": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "ursb": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "idi": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "red-cross": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "ucu": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "jcrc": {
   "lastSupplied": "2026-12-18"
  },
  "village-enterprise": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  },
  "reliefweb": {
-  "lastSupplied": "2026-12-19"
+  "lastSupplied": "2026-12-20"
  }
 }

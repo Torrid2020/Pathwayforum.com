@@ -118,3 +118,32 @@ export function parseOpportunityBank(html,base,{now=Date.now()}={}){
  return Object.assign(records,{recordsRead:1,note:'Careers page read; '+records.length+' advert still open.'});
 }
 export const fetchOpportunityBank=(source,{request,now=Date.now()})=>readTable(source,request,html=>parseOpportunityBank(html,source.url,{now}));
+
+// Avature job search (TotalEnergies): the results list gives title, date, country, contract and employer;
+// each job's own page gives the city and the full advert.
+const ddmmyyyy=t=>{const m=String(t||'').match(/(\d{1,2})-(\d{1,2})-(\d{4})/);return m?m[3]+'-'+m[2].padStart(2,'0')+'-'+m[1].padStart(2,'0')+'T00:00:00.000Z':null};
+const labelled=(html,label)=>{const m=plain(html).match(new RegExp('\\b'+label+'\\s+(.+?)\\s+(?:Country|City|Area|Workplace location|Employer company|Domain|Type of contract|Experience|Context|Activities|Profile|Required)\\b','i'));return m?m[1].trim():''};
+export function parseAvatureList(html){
+ const articles=[...clean(html).matchAll(/<div class="article article--result"[\s\S]*?(?=<div class="article article--result"|<\/main>|$)/gi)].map(m=>m[0]);
+ const jobs=articles.map(a=>{
+  const link=a.match(/<a class="link" href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/i);
+  if(!link)return null;
+  const item=cls=>plain((a.match(new RegExp('list-item-'+cls+'">([\\s\\S]*?)<\\/li>','i'))||[])[1]||'');
+  const apply=a.match(/href="([^"]*ApplicationMethods[^"]*)"/i)?.[1];
+  return {url:he.decode(link[1]),title:plain(link[2]),posted:ddmmyyyy(item('jobCreationDate')),country:item('jobCountry'),contract:item('employmentType'),employer:item('jobEmployerCompany'),apply:apply&&he.decode(apply)};
+ }).filter(Boolean);
+ if(!jobs.length&&/article--result/.test(html))throw Error('Avature layout not recognised');
+ return jobs;
+}
+export async function fetchAvature(source,{request,limit=15}){
+ const list=parseAvatureList(await (await request(source.adapter)).text());
+ const records=[];
+ for(const j of list.filter(x=>/uganda/i.test(x.country)).slice(0,limit)){
+  let detail='';
+  try{detail=await (await request(j.url)).text()}catch{}
+  const city=labelled(detail,'City'),area=labelled(detail,'Workplace location');
+  const body=plain(detail);const start=body.search(/Context\s*&\s*Environment|Activities|Main Objective/i);
+  records.push({id:(j.url.match(/\/(\d+)\/?$/)||[])[1]||j.url,title:j.title,location:[city,'Uganda'].filter(Boolean).join(', '),description:start>=0?body.slice(start,start+6000):'',publishedAt:j.posted,employmentType:j.contract,experience:labelled(detail,'Experience')||undefined,sourceUrl:j.url,applicationUrl:j.apply||j.url,employerCompany:j.employer,workplaceDetail:area});
+ }
+ return Object.assign(records,{recordsRead:list.length,note:'Search results read; '+records.length+' Uganda adverts opened.'});
+}

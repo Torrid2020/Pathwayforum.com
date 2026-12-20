@@ -35,3 +35,16 @@ test('HR-Recruit reader lists published external roles with the public share lin
  assert.equal(job.employmentType,'Full time');
  await assert.rejects(()=>hrRecruit(src,{request:async()=>({json:async()=>({})})}),/missing vacancy list/);
 });
+import {parseAvatureList,fetchAvature} from './uganda-table-sources.mjs';
+const avList=`<div class="article article--result" id="article--1"><h3><a class="link" href="https://jobs.example.com/careers/JobDetail/Loan-Clerk/101">Loan Clerk</a></h3><ul><li class="list-item list-item-jobCreationDate">17-12-2026</li><li class="list-item list-item-jobCountry">Uganda</li><li class="list-item list-item-employmentType">Fixed term position</li><li class="list-item list-item-jobEmployerCompany">Example Uganda Ltd</li></ul><a href="https://jobs.example.com/careers/ApplicationMethods?jobId=101">Apply</a></div><div class="article article--result" id="article--2"><h3><a class="link" href="https://jobs.example.com/careers/JobDetail/Other/102">Other Country Job</a></h3><ul><li class="list-item list-item-jobCreationDate">01-12-2026</li><li class="list-item list-item-jobCountry">Kenya</li></ul></div>`;
+const avDetail='<body>Job Description Loan Clerk Country Uganda City JINJA Area Uganda Workplace location JINJA RD Employer company Example Uganda Ltd Domain Ops Type of contract Fixed term position Experience Minimum 3 years Context &amp; Environment Busy depot. Activities Count stock.</body>';
+test('Avature list is parsed and only Uganda adverts are opened',async()=>{
+ const rows=parseAvatureList(avList);
+ assert.equal(rows.length,2);assert.equal(rows[0].posted,'2026-12-17T00:00:00.000Z');
+ const opened=[];
+ const recs=await fetchAvature({adapter:'https://x.example/list'},{request:async u=>{opened.push(u);return{text:async()=>u==='https://x.example/list'?avList:avDetail}}});
+ assert.deepEqual(opened,['https://x.example/list','https://jobs.example.com/careers/JobDetail/Loan-Clerk/101']);
+ assert.equal(recs.length,1);assert.equal(recs[0].location,'JINJA, Uganda');assert.equal(recs[0].experience,'Minimum 3 years');
+ assert.equal(recs[0].applicationUrl,'https://jobs.example.com/careers/ApplicationMethods?jobId=101');
+ assert.throws(()=>parseAvatureList('<div class="article article--result"> changed </div>'),/layout not recognised/);
+});

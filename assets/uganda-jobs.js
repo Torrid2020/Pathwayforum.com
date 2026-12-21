@@ -1,6 +1,6 @@
 import {createApplySuggestions} from './job-suggestions.mjs';
 import {createDescriptionView} from './job-description-view.mjs';
-import {trustMarkup} from './job-trust.mjs';
+import {trustMarkup,addedTime} from './job-trust.mjs';
 import {cardShareButton,bindCardShares} from './job-share.mjs';
 import {normalizeDeadline} from './uganda-data.mjs';
 import {inferLevel,compareUgandaJobs,compareClosing,isNewJob} from './uganda-levels.mjs';
@@ -69,7 +69,7 @@ function render() {
       <div class="meta"><span class="tag">${esc(job.level)}</span><span class="tag">${esc(job.location)}</span><span class="tag">${esc(job.employmentType)}</span><span class="tag">${esc(job.category)}</span></div>
       ${trustMarkup(job)}
       ${cardShareButton(job)}
-      <div class="foot"><span>${esc(job.workplace)}${job.firstSeenAt?' · Added '+age(job.firstSeenAt):''}</span><a class="view" href="${esc(job.pagePath||'?job='+encodeURIComponent(job.id))}">View details →</a></div>
+      <div class="foot"><span>${esc(job.workplace)}${job.firstSeenAt&&addedTime(job.firstSeenAt)?' · Added '+esc(addedTime(job.firstSeenAt)):''}</span><a class="view" href="${esc(job.pagePath||'?job='+encodeURIComponent(job.id))}">View details →</a></div>
     </article>`).join("") : '<div class="empty"><h3>No matching jobs right now.</h3><p>Clear a filter or check again after the next automatic update.</p></div>';
   if(!jobs.length){$("#count").parentElement.hidden=true;$("#grid").innerHTML='<div class="empty"><p>New jobs are checked daily. Join our WhatsApp group to hear first.</p><a class="button" href="https://chat.whatsapp.com/LSOORCNih13GDiMtwgfoce">Join WhatsApp</a></div>';}
   document.querySelectorAll("[data-save]").forEach((button) => button.addEventListener("click", () => {

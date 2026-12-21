@@ -171,6 +171,9 @@ async function main(){
     .sort((a,b)=>b.beginner-a.beginner||b.studentFit.score-a.studentFit.score||String(b.publishedAt||"").localeCompare(String(a.publishedAt||"")));
   const removals=await loadRemovals();
   jobs=trimRemoteJobs(jobs.filter(job=>!isRemoved(job,removals))).slice(0,MAX_JOBS);
+  // Remember when each job first appeared here. Jobs seen before this was recorded keep their last-seen time.
+  const firstSeen=new Map((previous?.jobs||[]).map(old=>[old.id,old.firstSeenAt||old.lastSeenAt]));
+  jobs=jobs.map(job=>({...job,firstSeenAt:firstSeen.get(job.id)||job.firstSeenAt||new Date(now).toISOString()}));
   if(!jobs.length&&!Object.values(sourceStatus).some(status=>status==="ok"))throw new Error("All sources failed; existing feed left untouched.");
   if(!process.argv.includes("--dry-run"))jobs=await pagesFor(jobs);
   const count=test=>jobs.filter(test).length;

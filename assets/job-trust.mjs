@@ -1,5 +1,9 @@
 import {normalizeDeadline} from './uganda-data.mjs';
 const esc = value => String(value ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+export function addedTime(value) {
+ const date=new Date(value);
+ return value && Number.isFinite(date.getTime()) ? new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit',hour12:true,timeZone:'Africa/Kampala'}).format(date)+' (Kampala time)' : '';
+}
 export function checkedDate(value) {
  const date=new Date(value);
  return value && Number.isFinite(date.getTime()) ? new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(date) : 'Not recorded';

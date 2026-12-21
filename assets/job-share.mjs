@@ -5,7 +5,7 @@ import {checkedDate} from './job-trust.mjs';
 
 // Change this one value when the site moves to pathwayforum.com.
 export const SITE = 'https://pathwayforum.com/';
-export const OG_IMAGE = SITE + 'assets/og-image.png';
+export const OG_IMAGE = SITE + 'assets/og-card.png';
 
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const enc = encodeURIComponent;

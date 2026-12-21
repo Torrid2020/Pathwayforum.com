@@ -82,7 +82,7 @@ function page({prefix, title, description, canonical, robots, type, main}) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="${prefix}assets/site-shell.css">
-<meta property="og:title" content="${esc(title)} — Pathway Forum"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${SITE}/assets/og-image.png"><meta property="og:type" content="${type}"><meta name="twitter:card" content="summary_large_image"></head>
+<meta property="og:title" content="${esc(title)} — Pathway Forum"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${SITE}/assets/og-card.png"><meta property="og:type" content="${type}"><meta name="twitter:card" content="summary_large_image"></head>
 <body>
   ${NAV(prefix)}
 

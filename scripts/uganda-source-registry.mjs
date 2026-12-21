@@ -243,6 +243,7 @@ const batchDecember20 = [
 ['reach-a-hand-uganda','Reach A Hand Uganda','NGO & Humanitarian','https://reachahandug.org/career-and-opportunities','directory'],
 ['kcb-bank-uganda','KCB Bank Uganda','Banking','https://ug.kcbgroup.com/careers','directory'],
 ['actionaid-uganda','ActionAid International Uganda','NGO & Humanitarian','https://uganda.actionaid.org/jobs','directory'],
+['mogo-uganda','Mogo Uganda','Finance','https://www.mogo.co.ug/careers','mogo-cards'],
 ['psc','Public Service Commission (Government jobs)','Public institution','https://vacancies.psc.go.ug/Advert/Adverts','directory'],
 ['nita-u','National Information Technology Authority (NITA-U)','Public institution','https://hr.nita.go.ug/','directory'],
 ['ubos','Uganda Bureau of Statistics','Public institution','https://www.ubos.org/career/','directory'],

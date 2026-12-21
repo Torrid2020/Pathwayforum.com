@@ -81,3 +81,16 @@ test('Odoo jobs reader (UCC) reads each job page and leaves the unclear deadline
   assert.match(records[0].description,/Bachelor/);
   await assert.rejects(()=>odooJobs({adapter:'https://erp.example.org/jobs'},{request:async()=>({text:async()=>'<html>something else</html>'})}),/not recognised/);
 });
+
+test('Mogo reader takes vacancy cards from the careers page',async()=>{
+  const {mogoCards}=await import('./uganda-extra-sources.mjs');
+  const card=(id,t,d)=>`<a href="https://talent.sage.hr/jobs/${id}" class="contents"><div><h4 class="x">${t}</h4><div class="line-clamp-10">${d}  </div></div></a>`;
+  const html='<h2>Open vacancies</h2>'+card('aaa-111','Senior Legal Officer - Kampala','Handle litigation.')+card('bbb-222','Sales Team Leader - Fortportal, Ibanda and Tororo','Lead sales agents.');
+  const records=await mogoCards({url:'https://www.mogo.example/careers'},{request:async()=>({text:async()=>html})});
+  assert.equal(records.length,2);
+  assert.equal(records[0].title,'Senior Legal Officer');
+  assert.equal(records[0].location,'Kampala, Uganda');
+  assert.equal(records[1].location,'Fortportal, Ibanda and Tororo, Uganda');
+  assert.equal(records[1].applicationUrl,'https://talent.sage.hr/jobs/bbb-222');
+  await assert.rejects(()=>mogoCards({url:'x'},{request:async()=>({text:async()=>'<html>nothing</html>'})}),/not recognised/);
+});

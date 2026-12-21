@@ -240,6 +240,8 @@ const batchDecember20 = [
 ['habitat-for-humanity','Habitat for Humanity International','NGO & Humanitarian','https://www.habitat.org/about/careers','workday','habitat.wd12.myworkdayjobs.com/External'],
 ['lds-church','The Church of Jesus Christ of Latter-day Saints','NGO & Humanitarian','https://careers.churchofjesuschrist.org/en/sites/ChurchEmployment','oracle','epej.fa.us2.oraclecloud.com/CX_2001'],
 ['ecobank-uganda','Ecobank Uganda','Banking','https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004','oracle','fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/CX_1004/all'],
+['reach-a-hand-uganda','Reach A Hand Uganda','NGO & Humanitarian','https://reachahandug.org/career-and-opportunities','directory'],
+['kcb-bank-uganda','KCB Bank Uganda','Banking','https://ug.kcbgroup.com/careers','directory'],
 ['psc','Public Service Commission (Government jobs)','Public institution','https://vacancies.psc.go.ug/Advert/Adverts','directory'],
 ['nita-u','National Information Technology Authority (NITA-U)','Public institution','https://hr.nita.go.ug/','directory'],
 ['ubos','Uganda Bureau of Statistics','Public institution','https://www.ubos.org/career/','directory'],

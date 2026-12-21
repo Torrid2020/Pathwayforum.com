@@ -155,7 +155,7 @@ const additions = [
   "Uganda Communications Commission",
   "Telecom",
   "https://www.ucc.co.ug/jobs/",
-  "official-list",
+  "odoo-jobs",
   "https://erp.ucc.co.ug/jobs"
  ]
 ];
@@ -242,6 +242,7 @@ const batchDecember20 = [
 ['ecobank-uganda','Ecobank Uganda','Banking','https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004','oracle','fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/CX_1004/all'],
 ['reach-a-hand-uganda','Reach A Hand Uganda','NGO & Humanitarian','https://reachahandug.org/career-and-opportunities','directory'],
 ['kcb-bank-uganda','KCB Bank Uganda','Banking','https://ug.kcbgroup.com/careers','directory'],
+['actionaid-uganda','ActionAid International Uganda','NGO & Humanitarian','https://uganda.actionaid.org/jobs','directory'],
 ['psc','Public Service Commission (Government jobs)','Public institution','https://vacancies.psc.go.ug/Advert/Adverts','directory'],
 ['nita-u','National Information Technology Authority (NITA-U)','Public institution','https://hr.nita.go.ug/','directory'],
 ['ubos','Uganda Bureau of Statistics','Public institution','https://www.ubos.org/career/','directory'],

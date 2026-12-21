@@ -65,3 +65,19 @@ test('BambooHR reader keeps only open Uganda-located roles and reads their pages
  assert.equal(job.applicationUrl,'https://acme.bamboohr.com/careers/1');
  await assert.rejects(()=>bambooHr(src,async()=>({})),/missing vacancy list/);
 });
+
+test('Odoo jobs reader (UCC) reads each job page and leaves the unclear deadline unset',async()=>{
+  const {odooJobs}=await import('./uganda-extra-sources.mjs');
+  const pages={
+    'https://erp.example.org/jobs':'<h2>Our Job Offers</h2><a href="/jobs/officer-procurement-89">Officer</a><a href="/jobs/officer-procurement-89">Officer</a>',
+    'https://erp.example.org/jobs/officer-procurement-89':'<meta itemprop="datePosted" content="2026-12-21"/><meta itemprop="title" content="Officer Procurement"/><div id="wrap">JOB DESCRIPTION Job Purpose To assist the unit. Bachelor\'s degree required. Deadline 01/04/2027</div>'
+  };
+  const records=await odooJobs({adapter:'https://erp.example.org/jobs'},{request:async u=>({text:async()=>pages[u]})});
+  assert.equal(records.length,1);
+  assert.equal(records[0].title,'Officer Procurement');
+  assert.equal(records[0].publishedAt,'2026-12-21');
+  assert.equal(records[0].deadline,null);
+  assert.equal(records[0].applicationUrl,'https://erp.example.org/jobs/apply/officer-procurement-89');
+  assert.match(records[0].description,/Bachelor/);
+  await assert.rejects(()=>odooJobs({adapter:'https://erp.example.org/jobs'},{request:async()=>({text:async()=>'<html>something else</html>'})}),/not recognised/);
+});

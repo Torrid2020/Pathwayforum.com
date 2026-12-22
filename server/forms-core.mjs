@@ -17,7 +17,7 @@ export class FormError extends Error { constructor(status, message) { super(mess
 // Each kind lists its fields: [key, label, max length, required]. Returns clean data or throws FormError(422).
 const KINDS = {
   contact: { fields: [['name', 'Name', 100, true], ['email', 'Email', 150, true], ['topic', 'Topic', 80, true], ['message', 'Message', 2000, true]] },
-  newsletter: { fields: [['email', 'Email', 150, true]] },
+  newsletter: { fields: [['firstName', 'First name', 50, false], ['email', 'Email', 150, true]] },
   report: { fields: [['title', 'Job title', 140, true], ['employer', 'Employer', 120, false], ['link', 'Link', 500, false], ['reason', 'Concern', 120, true], ['details', 'Details', 1200, false]] },
   vacancy: { fields: [['employer', 'Employer', 100, true], ['website', 'Employer website', 400, true], ['contact', 'Recruiter work email (private)', 150, true], ['title', 'Job title', 120, true], ['location', 'Location', 100, true], ['workplace', 'Work arrangement', 40, false], ['employmentType', 'Employment type', 40, false], ['sector', 'Sector', 60, false], ['experience', 'Experience', 40, false], ['deadline', 'Closing date', 12, true], ['salary', 'Salary', 120, false], ['sourceUrl', 'Official advert', 500, true], ['applicationUrl', 'Application link', 500, true], ['description', 'Role and requirements', 1800, true]] },
 };
@@ -35,6 +35,9 @@ export function validate(kind, raw) {
     if (data.message.length < 10) throw new FormError(422, 'Please write a little more in your message.');
     if (!TOPICS.includes(data.topic)) data.topic = 'Something else';
   }
+  // A first name is optional. Anything that looks like a link or an address is dropped, so the box
+  // cannot be used to slip a link into the welcome email.
+  if (kind === 'newsletter' && /[@<>:\/\\]|www\.|https?/i.test(data.firstName)) data.firstName = '';
   if (kind === 'vacancy') {
     for (const key of ['website', 'sourceUrl', 'applicationUrl']) {
       let url; try { url = new URL(data[key]); } catch {}
@@ -52,18 +55,18 @@ const lines = (kind, data) => KINDS[kind].fields.map(([key, label]) => label + '
 
 export function compose(kind, data) {
   const visitor = data.email || data.contact || '';
-  const firstName = (data.name || '').split(/\s+/)[0] || 'there';
+  const firstName = (data.name || data.firstName || '').split(/\s+/)[0] || 'there';
   const signoff = '\n\nThe Pathway Forum team\nPathway Forum by Rise & Reasons\nhttps://pathwayforum.com\n';
   const notify = {
     contact: { subject: 'Website message: ' + data.topic, body: lines(kind, data) },
     report: { subject: 'Report job: ' + data.title, body: lines(kind, data) },
     vacancy: { subject: 'Uganda vacancy review: ' + data.title + ' — ' + data.employer, body: 'EMPLOYER VACANCY FOR REVIEW (submitted by the form, not yet verified)\n\n' + lines(kind, data) + '\n\nAuthorised: Yes, applicants will not be charged fees' },
-    newsletter: { subject: 'Newsletter sign-up', body: 'New subscriber: ' + data.email },
+    newsletter: { subject: 'Newsletter sign-up', body: 'New subscriber: ' + data.email + (data.firstName ? '\nFirst name: ' + data.firstName : '') },
   }[kind];
   const reply = {
     contact: { subject: 'We received your message', body: 'Hi ' + firstName + ',\n\nThank you for contacting Pathway Forum. We have received your message and usually reply within a few days.\n\nYour message:\n' + data.message + '\n\nIf you did not write to us, you can ignore this email.' + signoff },
     vacancy: { subject: 'We received your vacancy for review', body: 'Hello,\n\nThank you for sending the vacancy "' + data.title + '" to Pathway Forum. It is now waiting for review. We confirm your work email, check your organisation and read the advert before anything is listed, and sending a vacancy does not guarantee that it will be published. We will write to this address once the check is done.\n\nPathway Forum never charges applicants, and we never publish recruiter contact details.\n\nIf you did not send this, you can ignore this email.' + signoff },
-    newsletter: { subject: 'You are on the Pathway Forum list', body: 'Hello,\n\nThank you for joining the Pathway Forum email list. We will send deadline reminders, remote starter jobs and jobs in Uganda.\n\nTo stop receiving emails at any time, reply to this message with the word "unsubscribe" and we will remove you.\n\nIf you did not sign up, you can ignore this email and you will not be added to anything else.' + signoff },
+    newsletter: { subject: 'You are on the Pathway Forum list', body: (data.firstName ? 'Hi ' + firstName + ',' : 'Hello,') + '\n\nThank you for joining the Pathway Forum email list. We will send deadline reminders, remote starter jobs and jobs in Uganda.\n\nTo stop receiving emails at any time, reply to this message with the word "unsubscribe" and we will remove you.\n\nIf you did not sign up, you can ignore this email and you will not be added to anything else.' + signoff },
   }[kind];
   return { notify, reply: reply && visitor ? { ...reply, to: visitor } : null, replyTo: visitor && kind !== 'newsletter' ? visitor : '' };
 }
@@ -117,7 +120,7 @@ export async function handleForm({ request, env, fetchImpl = fetch }) {
     const mail = compose(kind, data);
     if (kind === 'newsletter') {
       const listId = await ensureList(env, fetchImpl);
-      const added = await brevo(env, fetchImpl, '/contacts', { email: data.email, listIds: [listId], updateEnabled: true });
+      const added = await brevo(env, fetchImpl, '/contacts', { email: data.email, listIds: [listId], updateEnabled: true, ...(data.firstName ? { attributes: { FIRSTNAME: data.firstName } } : {}) });
       if (!added.ok && added.status !== 204) throw new FormError(502, 'Sign-up did not go through. Please try again.');
     }
     const inbox = await sendMail(env, fetchImpl, { to: CONTACT_EMAIL, subject: mail.notify.subject, body: mail.notify.body, replyTo: mail.replyTo });

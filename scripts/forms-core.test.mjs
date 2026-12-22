@@ -46,6 +46,22 @@ test('newsletter: adds the person to the list, tells the inbox, thanks the subsc
   assert.match(thanks.textContent, /unsubscribe/i);
 });
 
+test('newsletter: an optional first name is saved to Brevo and used in the welcome email', async () => {
+  const { status, calls } = await run({ kind: 'newsletter', token: 't', data: { firstName: 'Nena', email: 'nena@example.com' } });
+  assert.equal(status, 200);
+  const add = calls.find(c => c.url.endsWith('/contacts'));
+  assert.deepEqual(add.body, { email: 'nena@example.com', listIds: [7], updateEnabled: true, attributes: { FIRSTNAME: 'Nena' } });
+  const [inbox, thanks] = mails(calls);
+  assert.match(inbox.textContent, /First name: Nena/);
+  assert.match(thanks.textContent, /^Hi Nena,/);
+});
+
+test('newsletter: a first name that looks like a link is dropped', () => {
+  assert.equal(validate('newsletter', { firstName: 'visit https://spam.example', email: 'a@b.co' }).firstName, '');
+  assert.equal(validate('newsletter', { firstName: 'www.spam.example', email: 'a@b.co' }).firstName, '');
+  assert.equal(validate('newsletter', { email: 'a@b.co' }).firstName, '');
+});
+
 test('a failed human check stops everything before any email is sent', async () => {
   const { status, calls } = await run(contact, network({ human: false }));
   assert.equal(status, 403);

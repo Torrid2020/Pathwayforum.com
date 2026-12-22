@@ -67,7 +67,7 @@ export function renderBody(body) {
 
 const NAV = prefix => `<header class="pf-header"><a class="pf-brand" href="${prefix}index.html"><span class="pf-mark"><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M7 41V7h14c16 0 16 21 0 21H7m14 0 12 13" fill="none" stroke="#075bea" stroke-width="7"/><path d="M33 41V7h12c16 0 16 21 0 21H33m12 0 12 13" fill="none" stroke="#b34408" stroke-width="7"/></svg></span><span>Pathway Forum<small>by Rise &amp; Reasons</small></span></a><nav class="pf-nav" id="primary-nav" data-pf-nav aria-label="Primary navigation"><a href="${prefix}guides.html">BYU-Pathway</a><a href="${prefix}scholarships.html">Scholarships</a><details class="jobs-menu"><summary>Jobs</summary><div><a href="${prefix}jobs.html">Remote jobs</a><a href="${prefix}uganda-jobs.html">Jobs in Uganda</a></div></details><a href="${prefix}blog.html">Blog</a><a href="https://www.youtube.com/@torridcourts">Videos</a><a href="${prefix}about.html">About</a><a href="${prefix}contact.html">Contact</a></nav><div class="pf-actions"><button class="pf-menu" data-pf-menu aria-controls="primary-nav" aria-expanded="false" type="button">Menu</button></div></header>`;
 const FOOT = prefix => `<footer class="pf-footer"><div><strong>Pathway Forum by Rise &amp; Reasons</strong><p>Independent resource. Not affiliated with BYU-Pathway Worldwide, Brigham Young University, BYU–Idaho or Ensign College.</p></div><nav aria-label="Footer navigation"><a href="${prefix}guides.html">Guides</a><a href="${prefix}blog.html">Blog</a><a href="${prefix}scholarships.html">Scholarships</a><a href="${prefix}jobs.html">Remote jobs</a><a href="${prefix}uganda-jobs.html">Jobs in Uganda</a><a href="${prefix}trust.html">How we check information</a><a href="${prefix}privacy.html">Privacy</a><a href="${prefix}about.html">About</a><a href="${prefix}contact.html">Contact</a><a href="https://www.youtube.com/@torridcourts">Rise &amp; Reasons on YouTube</a><a href="https://chat.whatsapp.com/LSOORCNih13GDiMtwgfoce">WhatsApp community</a></nav></footer>
-<script src="${prefix}assets/site-shell.js"></script>`;
+<script src="${prefix}assets/site-shell.js"></script><script type="module" src="${prefix}assets/newsletter.mjs"></script>`;
 
 function page({prefix, title, description, canonical, robots, type, main}) {
   return `<!doctype html>
@@ -108,6 +108,8 @@ export function renderPost(p) {
       <p>This post is general guidance based on ${esc(p.author)}'s Rise &amp; Reasons videos. Pathway Forum is an independent resource and cannot guarantee any job or interview.</p>
     </div>
 
+    <div data-newsletter></div>
+
     <div class="next">
       <p>Looking for work right now?</p>
       <a href="../uganda-jobs.html">See current jobs in Uganda →</a>
@@ -132,6 +134,7 @@ export function renderIndex(posts) {
     <section style="max-width:820px;margin:0 auto;padding:36px max(6vw,20px)">
 ${cards || '      <p>The first posts are coming soon.</p>'}
     </section>
+    <section class="section soft"><div data-newsletter></div></section>
   </main>`;
   return page({prefix: '', title: 'Blog: AI, resumes and jobs', description: 'Practical posts on AI resumes, job applications and finding work, written by Uncle Tebo for students and graduates.', canonical: `${SITE}/blog`, robots: posts.length ? '' : 'noindex, follow', type: 'website', main});
 }

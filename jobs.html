@@ -71,7 +71,7 @@
     <aside class="side"><div class="panel"><p class="eyebrow" style="color:var(--gold)">AT A GLANCE</p><dl><dt>Work type</dt><dd id="side-type">—</dd><dt>Location</dt><dd id="side-location">—</dd><dt>Salary</dt><dd id="side-salary">—</dd><dt>Source</dt><dd id="side-source">—</dd></dl></div><div class="panel source-card"><p class="eyebrow">SOURCE TRANSPARENCY</p><h3>We show where every listing came from.</h3><p>Pathway Forum adds eligibility, student-fit and safety context. Applications remain on the original source.</p><a id="source-link" href="#" target="_blank" rel="noopener">View source →</a></div></aside>
   </div>
 </section>
-</main>
+<section class="section soft"><div data-newsletter></div></section></main>
 <footer class="pf-footer"><div><strong>Pathway Forum by Rise &amp; Reasons</strong><p>Independent resource. Not affiliated with BYU-Pathway Worldwide, Brigham Young University, BYU–Idaho or Ensign College.</p></div><nav aria-label="Footer navigation"><a href="guides.html">Guides</a><a href="scholarships.html">Scholarships</a><a href="jobs.html">Remote jobs</a><a href="uganda-jobs.html">Jobs in Uganda</a><a href="trust.html">How we check information</a><a href="report-job.html">Report a job</a><a href="privacy.html">Privacy</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="https://www.youtube.com/@torridcourts">Rise &amp; Reasons on YouTube</a><a href="https://chat.whatsapp.com/LSOORCNih13GDiMtwgfoce">WhatsApp community</a></nav></footer>
 
 <script src="assets/site-shell.js"></script>
@@ -98,5 +98,5 @@ $("#back").addEventListener("click",()=>{descriptionView.close();$(".hero").hidd
 $("#country").innerHTML=Object.entries(REGIONS).map(([region,codes])=>`<optgroup label="${REGION_NAMES[region]}">`+codes.map(code=>[countryName(code),code]).sort((a,b)=>a[0].localeCompare(b[0])).map(([name,code])=>`<option value="${code}"${code==="UG"?" selected":""}>${esc(name)}</option>`).join("")+"</optgroup>").join("");
 fetch("data/remote-jobs.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Feed unavailable");return r.json()}).then(data=>{allJobs=data.jobs||[];const legacyId=new URLSearchParams(location.search).get("job"),legacy=allJobs.find(j=>j.id===legacyId);if(legacy?.pagePath){location.replace(legacy.pagePath);return;}if(legacy)setTimeout(()=>openJob(legacy.id));$("#updated").textContent="Updated "+ago(data.generatedAt);saveState();render()}).catch(()=>{$("#job-grid").innerHTML='<div class="empty"><h3>The jobs feed is temporarily unavailable.</h3><p>Please try again shortly. We do not show unverified fallback listings.</p></div>';$("#updated").textContent="Update unavailable"});
 </script>
-</body>
+<script type="module" src="assets/newsletter.mjs"></script></body>
 </html>

@@ -3,6 +3,7 @@ import {createApplySuggestions} from './job-suggestions.mjs';
 import {normalizeDeadline} from './uganda-data.mjs';
 import {checkedDate} from './job-trust.mjs';
 import {bindShareRow,shareText} from './job-share.mjs';
+import {mountNewsletter} from './newsletter.mjs';
 const data=JSON.parse(document.querySelector('#job-page-data').textContent),job=data.job,root=new URL('../../../',location.href);
 const descriptionBox=document.querySelector('#page-description');
 // Indexed pages ship the full description in the HTML; only fetch it when it is not there.
@@ -15,3 +16,5 @@ countdown();setInterval(countdown,60000);
 if(first&&sticky&&'IntersectionObserver'in window)new IntersectionObserver(entries=>{const entry=entries[0];sticky.hidden=closed||entry.isIntersecting||entry.boundingClientRect.bottom>=0},{threshold:0}).observe(first);
 const pageUrl=document.querySelector('link[rel=canonical]').href;
 bindShareRow({url:pageUrl,title:document.title,text:shareText(job,pageUrl)});
+// Email newsletter sign-up beside the WhatsApp invite.
+const community=document.querySelector('.job-community');if(community){const box=document.createElement('div');box.className='newsletter';box.innerHTML='<h3>Prefer email?</h3><div data-newsletter="form-only"></div>';community.append(box);mountNewsletter(box.querySelector('[data-newsletter]'))}

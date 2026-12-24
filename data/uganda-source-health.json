@@ -26,8 +26,7 @@
   "lastSupplied": "2026-12-24"
  },
  "brac-bank": {
-  "lastSupplied": "2026-12-04",
-  "failingSince": "2026-12-24T01:48:31.933Z"
+  "lastSupplied": "2026-12-04"
  },
  "world-vision": {
   "lastSupplied": "2026-12-23",
@@ -50,8 +49,7 @@
   "lastSupplied": "2026-12-24"
  },
  "plan": {
-  "lastSupplied": "2026-12-11",
-  "failingSince": "2026-12-24T01:48:31.933Z"
+  "lastSupplied": "2026-12-11"
  },
  "unicef": {
   "lastSupplied": "2026-12-24"

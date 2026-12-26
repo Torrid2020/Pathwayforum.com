@@ -58,7 +58,8 @@
   "lastSupplied": "2026-12-11"
  },
  "unhcr": {
-  "lastSupplied": "2026-12-20"
+  "lastSupplied": "2026-12-20",
+  "failingSince": "2026-12-26T10:35:04.172Z"
  },
  "diageo": {
   "lastSupplied": "2026-10-30",
@@ -106,10 +107,12 @@
   "lastSupplied": "2026-12-11"
  },
  "fhi360": {
-  "lastSupplied": "2026-12-22"
+  "lastSupplied": "2026-12-22",
+  "failingSince": "2026-12-26T10:35:04.172Z"
  },
  "uetcl": {
-  "lastSupplied": "2026-12-22"
+  "lastSupplied": "2026-12-22",
+  "failingSince": "2026-12-26T10:35:04.172Z"
  },
  "ucc": {
   "lastSupplied": "2026-12-26"

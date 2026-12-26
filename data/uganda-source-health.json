@@ -1,7 +1,6 @@
 {
  "dfcu": {
-  "lastSupplied": "2026-11-19",
-  "failingSince": "2026-11-21T02:45:28.333Z"
+  "lastSupplied": "2026-12-26"
  },
  "nssf-uganda": {
   "lastSupplied": "2026-11-03"
@@ -17,10 +16,6 @@
  },
  "stanbic": {
   "lastSupplied": "2026-12-26"
- },
- "absa": {
-  "lastSupplied": "2026-11-03",
-  "failingSince": "2026-12-20T05:36:07.640Z"
  },
  "finca": {
   "lastSupplied": "2026-12-26"
@@ -40,10 +35,6 @@
  },
  "brac-international": {
   "lastSupplied": "2026-12-26"
- },
- "drc": {
-  "lastSupplied": "2026-12-09",
-  "failingSince": "2026-12-08T23:44:01.067Z"
  },
  "nrc": {
   "lastSupplied": "2026-12-26"
@@ -111,8 +102,7 @@
   "failingSince": "2026-12-26T10:35:04.172Z"
  },
  "uetcl": {
-  "lastSupplied": "2026-12-22",
-  "failingSince": "2026-12-26T10:35:04.172Z"
+  "lastSupplied": "2026-12-22"
  },
  "ucc": {
   "lastSupplied": "2026-12-26"
@@ -149,6 +139,9 @@
  },
  "uedcl": {
   "lastSupplied": "2026-12-24"
+ },
+ "savanna": {
+  "lastSupplied": "2026-12-26"
  },
  "deloitte": {
   "lastSupplied": "2026-12-26"

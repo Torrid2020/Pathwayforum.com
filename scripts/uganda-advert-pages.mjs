@@ -182,3 +182,21 @@ export async function fetchWatched(source,{request,feed,now=Date.now(),pause=100
   :'Careers page'+(news.status==='fulfilled'?' and news feed':'')+' checked; '+records.length+' open advert(s) found.';
  return Object.assign(records,{recordsRead:(page.value?.links||0)+(news.value?.length||0),note});
 }
+
+// WordPress sites using the "WP Job Openings" plugin list their adverts in the
+// plugin's public REST feed. Each advert follows the same rules as advert pages:
+// a future closing date written in the advert, or none and posted in the last 30 days.
+export async function fetchWpJobOpenings(source,{request,now=Date.now()}){
+ const response=await request(source.adapter),data=await response.json();
+ if(!Array.isArray(data))throw Error('Job openings feed changed: no list of adverts');
+ const records=[];
+ for(const item of data){
+  const url=String(item.link||''),title=plain(item.title?.rendered);
+  if(!/^https:\/\//.test(url)||!title)continue;
+  const posted=/^20\d\d-\d\d-\d\d/.test(item.date_gmt||item.date||'')?String(item.date_gmt||item.date).slice(0,10):'';
+  const page='<h1>'+he.encode(title)+'</h1>'+(posted?'<meta property="article:published_time" content="'+posted+'">':'')+String(item.content?.rendered||'');
+  const record=parseAdvert(page,{url,label:title},{now});
+  if(record)records.push(record);
+ }
+ return Object.assign(records,{recordsRead:data.length,note:data.length+' adverts read; '+records.length+' still open or posted in the last 30 days.'});
+}

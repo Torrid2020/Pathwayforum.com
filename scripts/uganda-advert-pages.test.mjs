@@ -94,3 +94,25 @@ test('dfcu careers posts are read, with the Deadline line as the closing date', 
  assert.equal(job.deadline,'2026-12-28T20:59:59.000Z');
  assert.equal(parseAdvert(page,links[0],{now:Date.parse('2026-12-29T12:00:00Z')}),null);
 });
+
+test('Savanna Fibre adverts come from its job openings feed, recent or still open only', async () => {
+ const {fetchWpJobOpenings}=await import('./uganda-advert-pages.mjs');
+ const {employerSources}=await import('./uganda-source-registry.mjs');
+ const savanna=employerSources.find(s=>s.id==='savanna');
+ assert.equal(savanna.method,'wp-job-openings');
+ const feed=[
+  {date_gmt:'2026-12-16T10:30:00',link:'https://savannafibre.com/jobs/governance-and-regulatory-affairs-officer/',title:{rendered:'Governance and Regulatory Affairs Officer'},content:{rendered:'<p>Job Location: Kampala</p>'}},
+  {date_gmt:'2026-09-11T14:57:00',link:'https://savannafibre.com/jobs/internal-auditor/',title:{rendered:'Internal Auditor'},content:{rendered:'<p>Deadline: 25th September 2026</p>'}},
+  {date_gmt:'2026-07-20T07:04:00',link:'https://savannafibre.com/jobs/head-of-engineering-1/',title:{rendered:'Head of Engineering (1)'},content:{rendered:'<p>No date given.</p>'}},
+  {date_gmt:'2026-11-01T08:00:00',link:'https://savannafibre.com/jobs/noc-manager/',title:{rendered:'NOC Manager'},content:{rendered:'<p>Deadline: 10th January 2027</p>'}}
+ ];
+ const urls=[];
+ const jobs=await fetchWpJobOpenings(savanna,{request:async url=>{urls.push(url);return {json:async()=>feed}},now:Date.parse('2026-12-26T12:00:00Z')});
+ assert.deepEqual(urls,[savanna.adapter]);
+ assert.deepEqual(jobs.map(j=>j.title),['Governance and Regulatory Affairs Officer','NOC Manager']);
+ assert.equal(jobs[0].publishedAt,'2026-12-16T00:00:00.000Z');
+ assert.equal(jobs[0].location,'Kampala, Uganda');
+ assert.equal(jobs[1].deadline,'2027-01-10T20:59:59.000Z');
+ assert.equal(jobs.recordsRead,4);
+ await assert.rejects(fetchWpJobOpenings(savanna,{request:async()=>({json:async()=>({code:'rest_no_route'})})}),/feed changed/);
+});

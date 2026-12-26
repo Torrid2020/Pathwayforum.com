@@ -223,6 +223,8 @@ const batchDecember20 = [
  ['ugafode','UGAFODE Microfinance','Microfinance','https://ugafode.co.ug/careers','directory'],
  ['platinum-credit','Platinum Credit Uganda','Microfinance','https://www.platinumcredit.co.ug/careers','directory'],
  ['liquid','Liquid Intelligent Technologies Uganda','Telecom','https://liquid.tech/careers/','directory'],
+ // Savanna Fibre (Savanna Uganda), added Dec 26, 2026 at James's request. Its adverts carry no dates on the page, so the posting date from its feed decides.
+ ['savanna','Savanna Fibre (Savanna Uganda)','Telecom','https://savannafibre.com/jobs','wp-job-openings','https://savannafibre.com/wp-json/wp/v2/awsm_job_openings?per_page=50&_fields=id,date,date_gmt,link,title,content'],
  ['serena','Serena Hotels Uganda','Hospitality & Tourism','https://www.serenahotels.com/careers','directory'],
  ['deloitte','Deloitte Uganda','Professional services','https://careers.smartrecruiters.com/Deloitte6/east-africa','smartrecruiters','Deloitte6'],
  ['uk-high-commission','British High Commission Kampala','Embassy & Diplomatic','https://www.gov.uk/world/organisations/british-high-commission-kampala/about/recruitment','directory'],

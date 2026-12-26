@@ -13,6 +13,7 @@ import fs from "node:fs/promises";
 import {employerSources} from './uganda-source-registry.mjs';
 import {collectExtraSources,collectReliefWeb} from './uganda-extra-sources.mjs';
 import {listingProblem} from './employer-verification.mjs';
+import {politeFetch} from "./polite-fetch.mjs";
 
 const OUTPUT = new URL("../data/uganda-jobs.json", import.meta.url);
 const SEEN = new URL('../data/uganda-first-seen.json', import.meta.url);
@@ -71,7 +72,7 @@ function deadline(value) {
 }
 
 async function getJson(url, options = {}) {
-  const response = await fetch(url, {...options, signal: AbortSignal.timeout(30000)});
+  const response = await politeFetch(url, {...options, signal: AbortSignal.timeout(30000)});
   if (!response.ok) throw new Error(response.status + " from " + url);
   return response.json();
 }
@@ -133,37 +134,6 @@ function officialJob({id, source, title, employer, location, employmentType, exp
   };
 }
 
-async function fetchDfcu() {
-  const home = "https://careers.dfcugroup.com/";
-  const html = await getHtml(home);
-  const articles = [...html.matchAll(/<article>([\s\S]*?)<\/article>/gi)].map(match => match[1]);
-  const jobs = [];
-  for (const article of articles) {
-    const titleMatch = article.match(/<h2 class="title">[\s\S]*?<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/i);
-    if (!titleMatch) continue;
-    const posted = article.match(/Posted:\s*([^<]+)/i)?.[1]?.trim() || null;
-    const closes = article.match(/Deadline:\s*([^<]+)/i)?.[1]?.trim() || null;
-    const detailUrl = titleMatch[1];
-    const detailHtml = await getHtml(detailUrl);
-    const description = detailHtml.match(/<meta property="og:description" content="([^"]*)"/i)?.[1] || "";
-    const detailCloses = detailHtml.match(/<strong>Deadline:<\/strong>\s*<strong>([\s\S]*?)<\/strong>/i)?.[1] || null;
-    jobs.push(officialJob({
-      id: "dfcu:" + new URL(detailUrl).pathname.replace(/\W+/g, "-"),
-      source: "dfcu Bank Careers",
-      title: titleMatch[2],
-      employer: "dfcu Bank",
-      location: /all regions/i.test(titleMatch[2] + " " + description) ? "All regions, Uganda" : (description.match(/Duty Station:\s*([^.<]+)/i)?.[1] || "Uganda"),
-      employmentType: "See official listing",
-      publishedAt: endOfUgandaDay(posted),
-      closesAt: endOfUgandaHumanDay(detailCloses) || endOfUgandaDay(closes),
-      summary: description,
-      sourceUrl: detailUrl,
-      applicationUrl: home
-    }));
-  }
-  return jobs;
-}
-
 async function fetchWorldVision() {
   const search = await getJson(SEARCH_URL, {
     method: "POST",
@@ -171,10 +141,10 @@ async function fetchWorldVision() {
     body: JSON.stringify({appliedFacets: {}, limit: 20, offset: 0, searchText: "Uganda"})
   });
   const postings = (search.jobPostings || []).filter(job => isUgandaLocation(job.locationsText));
-  return Promise.all(postings.map(async job => {
-    const detail = await getJson(API_BASE + job.externalPath, {headers: {"User-Agent": JOB_USER_AGENT}});
-    return detail.jobPostingInfo;
-  }));
+  // One detail request at a time: Workday answers 429 to bursts.
+  const details = [];
+  for (const job of postings) details.push((await getJson(API_BASE + job.externalPath, {headers: {"User-Agent": JOB_USER_AGENT}})).jobPostingInfo);
+  return details;
 }
 
 function normalizeWorldVision(info) {
@@ -213,8 +183,9 @@ function normalizeWorldVision(info) {
 
 async function main() {
   const sources = [
-    {name: "World Vision Careers", run: async () => (await fetchWorldVision()).map(normalizeWorldVision)},
-    {name: "dfcu Bank Careers", run: fetchDfcu}
+    {name: "World Vision Careers", run: async () => (await fetchWorldVision()).map(normalizeWorldVision)}
+    // dfcu now advertises on www.dfcugroup.com/careers/ (read as advert pages);
+    // its old careers.dfcugroup.com portal stopped answering on Nov 21, 2026.
   ];
   const [results,extra,relief] = await Promise.all([
     Promise.allSettled(sources.map(source => source.run())),

@@ -79,3 +79,18 @@ test('a watched page needs a closing date and survives a broken feed',async()=>{
   const none=await fetchWatched({url:'https://example.org/careers/'},{request:async()=>({text:async()=>'<p>No post/vacancy available</p>'}),feed:async()=>[],now,pause:0});
   assert.equal(none.note,'Official careers page reports no open positions.');
 });
+
+test('dfcu careers posts are read, with the Deadline line as the closing date', async () => {
+ const {advertLinks,parseAdvert}=await import('./uganda-advert-pages.mjs');
+ const {employerSources}=await import('./uganda-source-registry.mjs');
+ const dfcu=employerSources.find(s=>s.id==='dfcu');
+ assert.equal(dfcu.method,'advert-pages');
+ const listing='<a href="https://www.dfcugroup.com/careers/">Careers</a><a href="https://www.dfcugroup.com/careers/crb-compliance-officer-1-position/">CRB COMPLIANCE OFFICER (1 POSITION)</a><a href="/careers/page/2/">Next</a><a href="https://www.dfcugroup.com/about-us/">About</a>';
+ const links=advertLinks(listing,dfcu.url,dfcu.adapter);
+ assert.deepEqual(links.map(l=>l.url),['https://www.dfcugroup.com/careers/crb-compliance-officer-1-position/']);
+ const page='<h1>CRB COMPLIANCE OFFICER (1 POSITION)</h1><p>Job purpose ...</p><p><strong>Deadline:</strong> <strong>Monday 28th December 2026</strong></p>';
+ const job=parseAdvert(page,links[0],{now:Date.parse('2026-12-26T12:00:00Z')});
+ assert.equal(job.title,'Crb Compliance Officer (1 Position)');
+ assert.equal(job.deadline,'2026-12-28T20:59:59.000Z');
+ assert.equal(parseAdvert(page,links[0],{now:Date.parse('2026-12-29T12:00:00Z')}),null);
+});

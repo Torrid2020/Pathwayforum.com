@@ -32,3 +32,11 @@ test('tidies rosters and long country lists without touching real ones',()=>{
   assert.equal(shortLocation('Minna, Nigeria or Jinja, Uganda or Kinshasa, Democratic Republic of Congo'),'Jinja, Uganda, or other countries');
   assert.equal(shortLocation('Plot 7 Kira Road, Kamwokya, Kampala, Uganda'),'Plot 7 Kira Road, Kamwokya, Kampala, Uganda');
 });
+
+test('sources listed only for browsing are not reported as broken', async () => {
+ const {updateHealth}=await import('./uganda-health.mjs');
+ const now=new Date('2026-12-26T00:00:00Z');
+ const {problems,state}=updateHealth([{id:'absa',name:'Absa',method:'directory',status:'manual-review',publishedCount:0}],{absa:{lastSupplied:'2026-11-03',failingSince:'2026-12-20T00:00:00Z'}},now);
+ assert.deepEqual(problems,[]);
+ assert.equal(state.absa,undefined);
+});

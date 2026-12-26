@@ -14,6 +14,8 @@ const marker='<!-- pathway-uganda-source-health';
 export function updateHealth(sources,state,now=new Date()){
  const next={},problems=[],today=now.toISOString().slice(0,10);
  for(const source of sources){
+  // Sources listed only for browsing are not read, so they cannot stop working.
+  if(source.method==='directory')continue;
   const old=state[source.id]||{},entry={};
   const lastSupplied=source.publishedCount>0?today:old.lastSupplied;
   // Only employers that have supplied jobs recently are watched.

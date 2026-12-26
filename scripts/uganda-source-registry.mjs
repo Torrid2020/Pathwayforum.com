@@ -1,6 +1,6 @@
 // Official career pages; being in this directory does not imply endorsement or a current vacancy.
 const rows = [
- ['dfcu','dfcu Bank','Banking','https://www.dfcugroup.com/careers/','existing'],
+ ['dfcu','dfcu Bank','Banking','https://www.dfcugroup.com/careers/','advert-pages'],
  ['nssf-uganda','NSSF Uganda','Public institution','https://www.nssfug.org/opportunities/careers/','nssf-list'],
  ['mtn-uganda','MTN Uganda','Telecom','https://www.mtn.co.ug/careers/','oracle','ehle.fa.em2.oraclecloud.com/CX_1'],
  ['airtel-uganda','Airtel Uganda','Telecom','https://www.airtel.co.ug/ug/about/careers','structured'],
@@ -23,7 +23,8 @@ const rows = [
  ['irc','International Rescue Committee','NGO & Humanitarian','https://www.rescue.org/careers','structured'],
  ['mercy-corps','Mercy Corps','NGO & Humanitarian','https://jobs.jobvite.com/prosperglobal/jobs','jobvite'],
  ['save-children','Save the Children International','NGO & Humanitarian','https://www.savethechildren.net/careers/','structured'],
- ['drc','Danish Refugee Council','NGO & Humanitarian','https://drc.ngo/jobs/','drc'],
+ // drc.ngo has refused automated readers (HTTP 403) since Dec 8, 2026, so it is listed for browsing.
+ ['drc','Danish Refugee Council','NGO & Humanitarian','https://drc.ngo/jobs/','directory'],
  ['nrc','Norwegian Refugee Council','NGO & Humanitarian','https://www.nrc.no/careers','oracle','ekum.fa.em2.oraclecloud.com/CX_2019'],
  ['plan','Plan International','NGO & Humanitarian','https://jobs.plan-international.org/search/?q=Uganda','successfactors'],
  ['unicef','UNICEF','NGO & Humanitarian','https://jobs.unicef.org/en-us/Search/?location=uganda','pageup'],
@@ -271,6 +272,8 @@ const batchDecember20 = [
 const singleIds = new Set(['nssf-uganda',...additions.map(r=>r[0]),...more.filter(r=>r[4]==='rss-advert').map(r=>r[0])]);
 // Listing page plus one request per advert; the value picks out the advert links.
 const advertPages = {
+ // dfcu's adverts are posts under /careers/, each with a "Deadline:" line.
+ dfcu: '^/careers/(?!page/|category/|feed/)[^/]+/?$',
  idi: '^/opportunities/home/selected_job/\\d+',
  'red-cross': '^/opportunity/[^/]+',
  ursb: '^/jobs/[^/]+',

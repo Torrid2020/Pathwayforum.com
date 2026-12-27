@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T06:01:54.416Z",
+  "updatedAt": "2026-12-27T18:13:15.646Z",
   "entries": [
     {
       "id": "himalayas:hypeon-ai:https://himalayas.app/companies/hypeon-ai/jobs/founding-gtm-europe",
@@ -53,7 +53,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T15:19:03.193Z",
         "descriptionPath": "data/jobs/remote/17026f6b1b225305b4cda27af326b513.json",
@@ -111,7 +111,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d8ae4a9e7c34acd540a0761c6294f782.json",
@@ -164,7 +164,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/2247125a53bbb596f9ad7d6a52a9420f.json",
@@ -217,7 +217,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/e03c5529b2c650f4da7988b89b32980f.json",
@@ -270,11 +270,65 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/9a962cd4903ab02ecaf3466e7ddfbf0f.json",
         "pagePath": "jobs/remote/polish-english-opi-vri-interpretation-kalam/"
+      }
+    },
+    {
+      "id": "himalayas:weekday-com:https://himalayas.app/companies/weekday-com/jobs/talent-operations-associate-intern",
+      "slug": "talent-operations-associate-intern-weekday",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:weekday-com:https://himalayas.app/companies/weekday-com/jobs/talent-operations-associate-intern",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/weekday-com/jobs/talent-operations-associate-intern",
+        "title": "Talent Operations Associate (Intern)",
+        "company": "Weekday",
+        "logo": null,
+        "summary": "This is an internal role at Weekday, not a position with one of our clients.",
+        "employmentType": "Internship",
+        "level": "Entry-level",
+        "salary": {
+          "min": 10000,
+          "max": 25000,
+          "currency": "INR",
+          "period": "monthly"
+        },
+        "eligibility": {
+          "label": "India",
+          "worldwide": false,
+          "countries": "IN",
+          "openRegions": [],
+          "regions": [
+            "asia"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-26T21:45:09.000Z",
+        "expiresAt": "2027-02-24T21:45:08.000Z",
+        "applicationUrl": "https://himalayas.app/companies/weekday-com/jobs/talent-operations-associate-intern?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/weekday-com/jobs/talent-operations-associate-intern",
+        "studentFit": {
+          "score": 83,
+          "reasons": [
+            "Student or entry-level language",
+            "Internship"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-27T05:55:49.420Z",
+        "descriptionPath": "data/jobs/remote/7aee53dc457a4a906d64794e178a6385.json",
+        "pagePath": "jobs/remote/talent-operations-associate-intern-weekday/"
       }
     },
     {
@@ -322,7 +376,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/9585d281b3b842cd7d360563322bf59b.json",
@@ -374,7 +428,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/66b6980ddabe798d0b9f7450a5218f8a.json",
@@ -426,7 +480,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/7547e62a42916df7e6edd84efcecdca0.json",
@@ -478,7 +532,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/755c0cab2357dc7d9b3c1c5859952788.json",
@@ -530,7 +584,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/c651659d141c805b2ed66a8ec1966df8.json",
@@ -585,7 +639,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-23T06:11:29.176Z",
         "descriptionPath": "data/jobs/remote/5395e5daebf6ba44e057800b22ac8a35.json",
@@ -639,7 +693,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-23T06:11:29.176Z",
         "descriptionPath": "data/jobs/remote/ebf5c7e298039d08e34ef75dcd96ec12.json",
@@ -691,7 +745,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-23T06:11:29.176Z",
         "descriptionPath": "data/jobs/remote/05c877c9b3a349422163f1656caadedd.json",
@@ -740,7 +794,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-23T06:11:29.176Z",
         "descriptionPath": "data/jobs/remote/f6d5746f50e80f95b502272d834e454e.json",
@@ -796,7 +850,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T19:25:04.159Z",
         "descriptionPath": "data/jobs/remote/3d9e5344ed6c6fc20d0e794791743469.json",
@@ -848,7 +902,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/b776624493e61fa01000807d63d72af4.json",
@@ -900,7 +954,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/94552a13e63f41d1e83bac4afefaa25d.json",
@@ -952,7 +1006,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/4600b81f6fc3761ef937b49e1eada284.json",
@@ -1004,7 +1058,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/8de5f34d92f046b8cd2569c355114507.json",
@@ -1056,7 +1110,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/20e53cc74285e1063efae8c5bd0ea5f3.json",
@@ -1113,7 +1167,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/6afc2b490ebdd93b62487bd1804718a3.json",
@@ -1170,7 +1224,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/345674cb7c1f01f6a9a694f88cb28ce8.json",
@@ -1222,7 +1276,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/20661bced04b3221a044e82518d76cea.json",
@@ -1274,7 +1328,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/0b81dde4cc782d74f3acd776f26a0d3d.json",
@@ -1325,7 +1379,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ba0362750aff912d22b807b4af506f1a.json",
@@ -1376,7 +1430,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/1a584a19e3492e4d65738cbc4f1e37d1.json",
@@ -1428,7 +1482,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/3e889c63d89094cf15809b8e2c5441d2.json",
@@ -1479,7 +1533,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ae848002a79e7b5c29c4b461b2b00914.json",
@@ -1530,7 +1584,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ba7d41ba9b157ca587d8dfa0909882a9.json",
@@ -1582,7 +1636,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/268d1f5b9974ccb6fcffaef744d99cf2.json",
@@ -1634,7 +1688,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/dbb9899eb63ebc5b902418f5b05aa474.json",
@@ -1685,7 +1739,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/da4274e6b2d32e733a0d8fb49f214886.json",
@@ -1736,11 +1790,164 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/538a71b267b7d6b495aac04f4b8a7a8b.json",
         "pagePath": "jobs/remote/research-intern-gensyn/"
+      }
+    },
+    {
+      "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian",
+      "slug": "ai-safety-evaluator-italian-deccan-ai",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian",
+        "title": "AI Safety Evaluator – Italian",
+        "company": "Deccan AI",
+        "logo": "https://cdn-images.himalayas.app/eo4yc0w92wlellnvqais2lp98lml",
+        "summary": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Italian speakers currentl…",
+        "employmentType": "Part-time",
+        "level": "Mid-level, Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Worldwide",
+          "worldwide": true,
+          "countries": "",
+          "openRegions": [],
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-26T20:40:45.000Z",
+        "expiresAt": "2027-01-25T09:26:30.000Z",
+        "applicationUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian",
+        "studentFit": {
+          "score": 77,
+          "reasons": [
+            "Student or entry-level language",
+            "Part-time"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-27T05:55:49.420Z",
+        "descriptionPath": "data/jobs/remote/dea101a62e6246562d24d8e0e01b1497.json",
+        "pagePath": "jobs/remote/ai-safety-evaluator-italian-deccan-ai/"
+      }
+    },
+    {
+      "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french",
+      "slug": "ai-safety-evaluator-french-deccan-ai",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french",
+        "title": "AI Safety Evaluator – French",
+        "company": "Deccan AI",
+        "logo": "https://cdn-images.himalayas.app/eo4yc0w92wlellnvqais2lp98lml",
+        "summary": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native French speakers currently…",
+        "employmentType": "Part-time",
+        "level": "Mid-level, Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Worldwide",
+          "worldwide": true,
+          "countries": "",
+          "openRegions": [],
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-26T20:40:44.000Z",
+        "expiresAt": "2027-01-25T06:26:44.000Z",
+        "applicationUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french",
+        "studentFit": {
+          "score": 77,
+          "reasons": [
+            "Student or entry-level language",
+            "Part-time"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-27T05:55:49.420Z",
+        "descriptionPath": "data/jobs/remote/5c597f23b9e3a639289f10f2ac3c7e71.json",
+        "pagePath": "jobs/remote/ai-safety-evaluator-french-deccan-ai/"
+      }
+    },
+    {
+      "id": "himalayas:grupo-ceta:https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
+      "slug": "analista-de-rrhh-jr-guardia-grupo-ceta",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:grupo-ceta:https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
+        "title": "Analista de RRHH Jr (guardia)",
+        "company": "Grupo Ceta",
+        "logo": "https://cdn-images.himalayas.app/0k37yqsisnwnmw1bg9db8jvflx1n",
+        "summary": "🔍En Grupo Ceta estamos en búsqueda de un Analista de RRHH Jr para unirse a nuestro equipo!",
+        "employmentType": "Part-time",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Argentina",
+          "worldwide": false,
+          "countries": "AR",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-26T20:19:12.000Z",
+        "expiresAt": "2027-02-24T20:19:12.000Z",
+        "applicationUrl": "https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
+        "studentFit": {
+          "score": 77,
+          "reasons": [
+            "Student or entry-level language",
+            "Part-time"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-27T05:55:49.420Z",
+        "descriptionPath": "data/jobs/remote/d816564daad303dae2b7c5152166eaef.json",
+        "pagePath": "jobs/remote/analista-de-rrhh-jr-guardia-grupo-ceta/"
       }
     },
     {
@@ -1785,7 +1992,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T06:06:36.181Z",
         "descriptionPath": "data/jobs/remote/3f0189cc6994144ab7fb717aa63380c9.json",
@@ -1834,7 +2041,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/3946e8980f39d0dafa7f5a5f95fd9784.json",
@@ -1886,7 +2093,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/c996e5031612e83c3025576812ba5a52.json",
@@ -1938,7 +2145,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/e9b70544b3fe4c97e8fc93994d749cfa.json",
@@ -1990,7 +2197,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/e9e72226d810cfafd6829794b9ce2b33.json",
@@ -2042,7 +2249,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/99ecfc59d15b2313f2fd0c945200f935.json",
@@ -2099,7 +2306,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/dd1c0097a47758ff4785724569f2cbf9.json",
@@ -2156,7 +2363,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ca8736325b4001c2c37fe47b1d1a1ae1.json",
@@ -2213,7 +2420,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/78195bb12a0707fc9aac65c40d5a07af.json",
@@ -2270,7 +2477,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d5eea158061786dc5617907ebde551a9.json",
@@ -2322,7 +2529,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/3d3787411337d7420e68551d3ce294b1.json",
@@ -2374,7 +2581,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/7c17b0a29b5cb0ed6482b23884ccde27.json",
@@ -2426,7 +2633,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/93cfc8bb05a4a4da4dc303568e4e8181.json",
@@ -2477,7 +2684,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/556ec395298b65f531f8ed521c564e56.json",
@@ -2529,7 +2736,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/85e840346d5d40410dfcf9a74bf8cf97.json",
@@ -2580,7 +2787,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a7c860b837a90eab0ca4a9018dbdff56.json",
@@ -2632,7 +2839,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/0921d546b8f3c5fbbde38d81ff04cdeb.json",
@@ -2684,7 +2891,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/3b82c3b79c9b7b76ce96608c0577fc40.json",
@@ -2736,11 +2943,109 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/4b105b994b9ca68da6aa75c60ac1547e.json",
         "pagePath": "jobs/remote/cpt-11767-photoshop-graphic-design-photo-production-virtual-assistant-20four7va/"
+      }
+    },
+    {
+      "id": "himalayas:ista-personnel-solutions:https://himalayas.app/companies/ista-personnel-solutions/jobs/rbt-sourcing-specialist-us-aba-therapy-est-hours-remote",
+      "slug": "rbt-sourcing-specialist-us-aba-therapy-est-hours-remote-ista-personnel-solutions",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:ista-personnel-solutions:https://himalayas.app/companies/ista-personnel-solutions/jobs/rbt-sourcing-specialist-us-aba-therapy-est-hours-remote",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/ista-personnel-solutions/jobs/rbt-sourcing-specialist-us-aba-therapy-est-hours-remote",
+        "title": "RBT Sourcing Specialist | US ABA Therapy | EST Hours | Remote",
+        "company": "ISTA Personnel Solutions",
+        "logo": "https://cdn-images.himalayas.app/o0jqqw30sb4ks9t4aek6mrlaitt9",
+        "summary": "ISTA Personnel Solutions South Africa is a dynamic and fast-growing BPO company, specialising in providing top-tier operational support to U.",
+        "employmentType": "Full-time",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "South Africa",
+          "worldwide": false,
+          "countries": "ZA",
+          "openRegions": [],
+          "regions": [
+            "africa"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-27T00:05:01.000Z",
+        "expiresAt": "2027-02-25T00:05:00.000Z",
+        "applicationUrl": "https://himalayas.app/companies/ista-personnel-solutions/jobs/rbt-sourcing-specialist-us-aba-therapy-est-hours-remote?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/ista-personnel-solutions/jobs/rbt-sourcing-specialist-us-aba-therapy-est-hours-remote",
+        "studentFit": {
+          "score": 73,
+          "reasons": [
+            "Student or entry-level language",
+            "1 year or less"
+          ],
+          "maxYears": 1,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-27T05:55:49.420Z",
+        "descriptionPath": "data/jobs/remote/7b9b0bd947e8dedc042b96c146f72af4.json",
+        "pagePath": "jobs/remote/rbt-sourcing-specialist-us-aba-therapy-est-hours-remote-ista-personnel-solutions/"
+      }
+    },
+    {
+      "id": "himalayas:it-scout:https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
+      "slug": "reclutador-jr-bilingue-it-scout",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:it-scout:https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
+        "title": "Reclutador Jr. (Bilingue)",
+        "company": "IT SCOUT",
+        "logo": "https://cdn-images.himalayas.app/syp2n8mt0e0z9ikbcosxlo38u6jd",
+        "summary": "We’re a recruiting agency match working with leading IT & Digital companies, including an international client in the iGaming sector — and we’re currently looking for a Recruiter based in Brazil to j…",
+        "employmentType": "Full-time",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Brazil",
+          "worldwide": false,
+          "countries": "BR",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-26T21:14:08.000Z",
+        "expiresAt": "2027-02-24T21:14:07.000Z",
+        "applicationUrl": "https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
+        "studentFit": {
+          "score": 73,
+          "reasons": [
+            "Student or entry-level language",
+            "1 year or less"
+          ],
+          "maxYears": 1,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-27T05:55:49.420Z",
+        "descriptionPath": "data/jobs/remote/055e39a646d2ac7b7ea6dde01170f028.json",
+        "pagePath": "jobs/remote/reclutador-jr-bilingue-it-scout/"
       }
     },
     {
@@ -2785,7 +3090,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T18:46:44.543Z",
         "descriptionPath": "data/jobs/remote/c7e8faeace55fef82e2e2e1e0265c77b.json",
@@ -2834,7 +3139,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T06:18:12.707Z",
         "descriptionPath": "data/jobs/remote/d458c466141ffd131381e499f7b53e22.json",
@@ -2890,7 +3195,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T06:18:12.707Z",
         "descriptionPath": "data/jobs/remote/0f8e447125860ad2ed9998ac8e81afba.json",
@@ -2941,7 +3246,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T19:25:04.159Z",
         "descriptionPath": "data/jobs/remote/5fd738b643d89e52d588c96a6c8c07c6.json",
@@ -2997,7 +3302,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/0aeed95a0a2971dec23bfd8389347dcd.json",
@@ -3053,7 +3358,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/6fc22178cc1717fa80e157a53a8701db.json",
@@ -3104,7 +3409,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/805ea0d3735c31560342158ce5e97e29.json",
@@ -3156,7 +3461,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/459134f8c0828ca7d425a83fe64ad944.json",
@@ -3213,7 +3518,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/61a0e33c00715846fb24790c30ea584b.json",
@@ -3270,7 +3575,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/e923aa046dd8a28ed3ff055b80733307.json",
@@ -3327,7 +3632,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/0a51607611b2a17ef0011a9f4ba683d2.json",
@@ -3384,7 +3689,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/3bb76de9f3f8b3eb96885cc39da1d16b.json",
@@ -3441,7 +3746,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/66e37c822de69853d22617ffb8b0471c.json",
@@ -3493,7 +3798,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/0861e05f5056782d5f2069b1cc7ea166.json",
@@ -3544,7 +3849,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d3f68968abd61b0ade6466af65426768.json",
@@ -3596,7 +3901,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/8db8d7ba29c8ff39f41491a3655994d0.json",
@@ -3647,11 +3952,64 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/4aa15f574cb240184f3f13084e3d08d3.json",
         "pagePath": "jobs/remote/inside-sales-representative-abracon/"
+      }
+    },
+    {
+      "id": "himalayas:mindrift:https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-6562409652",
+      "slug": "record-pov-videos-with-your-phone-mindrift-2133994e",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:mindrift:https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-6562409652",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-6562409652",
+        "title": "Record POV Videos with Your Phone",
+        "company": "Mindrift",
+        "logo": "https://cdn-images.himalayas.app/xq3hn9b4xx58golfhgf8twc4izd7",
+        "summary": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
+        "employmentType": "Contract",
+        "level": "Entry-level",
+        "salary": {
+          "min": 5,
+          "max": 5,
+          "currency": "USD",
+          "period": "hourly"
+        },
+        "eligibility": {
+          "label": "South Africa",
+          "worldwide": false,
+          "countries": "ZA",
+          "openRegions": [],
+          "regions": [
+            "africa"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-27T03:03:26.000Z",
+        "expiresAt": "2027-02-25T03:03:25.000Z",
+        "applicationUrl": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-6562409652?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-6562409652",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-27T05:55:49.420Z",
+        "descriptionPath": "data/jobs/remote/2133994ec56592d59577da019bf467b1.json",
+        "pagePath": "jobs/remote/record-pov-videos-with-your-phone-mindrift-2133994e/"
       }
     },
     {
@@ -3695,7 +4053,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T17:43:54.468Z",
         "descriptionPath": "data/jobs/remote/739ed8d65faa52569d916bf20e30934b.json",
@@ -3745,117 +4103,11 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T17:43:54.468Z",
         "descriptionPath": "data/jobs/remote/e87e8b6a3264622bb2320f2d18fc30cd.json",
         "pagePath": "jobs/remote/software-engineer-python-cloud-graduate-level-canonical-e87e8b6a/"
-      }
-    },
-    {
-      "id": "himalayas:emtelco-s-a:https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa",
-      "slug": "buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa-emtelco-s-a",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:emtelco-s-a:https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa",
-        "title": "Buscamos Estudiantes en Áreas de Sistemas, Software para trabajar desde casa // ",
-        "company": "EMTELCO S.A.",
-        "logo": "https://cdn-images.himalayas.app/ao5q53ak40a1wk4zoroxotceo8bx",
-        "summary": "¿Te gusta cerrar ventas, superar objetivos y brindar una atención que convence?",
-        "employmentType": "Temporary",
-        "level": "Entry-level",
-        "salary": {
-          "min": 1750095,
-          "max": 2101052,
-          "currency": "COP",
-          "period": "monthly"
-        },
-        "eligibility": {
-          "label": "Colombia",
-          "worldwide": false,
-          "countries": "CO",
-          "openRegions": [],
-          "regions": [
-            "southAmerica"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-26T12:22:59.000Z",
-        "expiresAt": "2027-02-24T12:22:58.000Z",
-        "applicationUrl": "https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa",
-        "studentFit": {
-          "score": 65,
-          "reasons": [
-            "Student or entry-level language"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-26T17:43:54.468Z",
-        "descriptionPath": "data/jobs/remote/e55ccf182cbcfe2b897343f2c93d7250.json",
-        "pagePath": "jobs/remote/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa-emtelco-s-a/"
-      }
-    },
-    {
-      "id": "himalayas:emtelco-s-a:https://himalayas.app/companies/emtelco-s-a/jobs/vendedor-call-center-teletrabajo",
-      "slug": "vendedor-call-center-teletrabajo-emtelco-s-a",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:emtelco-s-a:https://himalayas.app/companies/emtelco-s-a/jobs/vendedor-call-center-teletrabajo",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/emtelco-s-a/jobs/vendedor-call-center-teletrabajo",
-        "title": "Vendedor Call Center // Teletrabajo",
-        "company": "EMTELCO S.A.",
-        "logo": "https://cdn-images.himalayas.app/ao5q53ak40a1wk4zoroxotceo8bx",
-        "summary": "¡Únete a la familia azul y crea experiencias inolvidables!",
-        "employmentType": "Temporary",
-        "level": "Entry-level",
-        "salary": {
-          "min": 1518000,
-          "max": 2200000,
-          "currency": "COP",
-          "period": "monthly"
-        },
-        "eligibility": {
-          "label": "Colombia",
-          "worldwide": false,
-          "countries": "CO",
-          "openRegions": [],
-          "regions": [
-            "southAmerica"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-26T12:21:45.000Z",
-        "expiresAt": "2027-02-24T12:21:44.000Z",
-        "applicationUrl": "https://himalayas.app/companies/emtelco-s-a/jobs/vendedor-call-center-teletrabajo?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/emtelco-s-a/jobs/vendedor-call-center-teletrabajo",
-        "studentFit": {
-          "score": 65,
-          "reasons": [
-            "Student or entry-level language"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-26T17:43:54.468Z",
-        "descriptionPath": "data/jobs/remote/d6d8e5bfeb9a8e29acaed80e5da4605c.json",
-        "pagePath": "jobs/remote/vendedor-call-center-teletrabajo-emtelco-s-a/"
       }
     },
     {
@@ -3904,64 +4156,11 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T17:43:54.468Z",
         "descriptionPath": "data/jobs/remote/eb680691d65d92b0ee3299926dfabdf0.json",
         "pagePath": "jobs/remote/graba-videos-pov-desde-casa-freelance-remoto-mindrift/"
-      }
-    },
-    {
-      "id": "himalayas:emtelco-s-a:https://himalayas.app/companies/emtelco-s-a/jobs/trabajo-en-casa-ventas-medellin",
-      "slug": "trabajo-en-casa-ventas-medellin-emtelco-s-a",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:emtelco-s-a:https://himalayas.app/companies/emtelco-s-a/jobs/trabajo-en-casa-ventas-medellin",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/emtelco-s-a/jobs/trabajo-en-casa-ventas-medellin",
-        "title": "Trabajo en Casa // Ventas // Medellín",
-        "company": "EMTELCO S.A.",
-        "logo": "https://cdn-images.himalayas.app/ao5q53ak40a1wk4zoroxotceo8bx",
-        "summary": "¡Únete a la familia azul y crea experiencias inolvidables!",
-        "employmentType": "Temporary",
-        "level": "Entry-level",
-        "salary": {
-          "min": 1518000,
-          "max": 1518000,
-          "currency": "COP",
-          "period": "monthly"
-        },
-        "eligibility": {
-          "label": "Colombia",
-          "worldwide": false,
-          "countries": "CO",
-          "openRegions": [],
-          "regions": [
-            "southAmerica"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-26T11:28:18.000Z",
-        "expiresAt": "2027-02-24T11:28:18.000Z",
-        "applicationUrl": "https://himalayas.app/companies/emtelco-s-a/jobs/trabajo-en-casa-ventas-medellin?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/emtelco-s-a/jobs/trabajo-en-casa-ventas-medellin",
-        "studentFit": {
-          "score": 65,
-          "reasons": [
-            "Student or entry-level language"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-26T17:43:54.468Z",
-        "descriptionPath": "data/jobs/remote/7fe09c39c8b959da5bf33f2ea4ea635a.json",
-        "pagePath": "jobs/remote/trabajo-en-casa-ventas-medellin-emtelco-s-a/"
       }
     },
     {
@@ -4010,7 +4209,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T17:43:54.468Z",
         "descriptionPath": "data/jobs/remote/deb78a065596b420dddf8cba383b4cee.json",
@@ -4058,7 +4257,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T06:06:36.181Z",
         "descriptionPath": "data/jobs/remote/0a85e4eeb4eebeb67ff733c3780465c3.json",
@@ -4109,7 +4308,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T18:46:44.543Z",
         "descriptionPath": "data/jobs/remote/2aa640f4cb16cfffaeb8d7e60bde8b9d.json",
@@ -4157,7 +4356,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T06:06:36.181Z",
         "descriptionPath": "data/jobs/remote/121062fb364c018efc57bc46b636625d.json",
@@ -4210,7 +4409,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/ef3ad5a9e143cccb37d3c116a7b9e05a.json",
@@ -4263,7 +4462,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/c4d0da8db536e04ed9f084cc3306fe43.json",
@@ -4314,7 +4513,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/2db08dcb9a1bc42d4f158f2fefcbe4b9.json",
@@ -4363,7 +4562,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/693dedb19b2bcb9a11baf79d49a33605.json",
@@ -4414,7 +4613,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a5eb2886f95f3602b2c45905d87783af.json",
@@ -4465,7 +4664,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d269fe2e47fe5a220a78e8e318cd18c4.json",
@@ -4516,7 +4715,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/8cecb76484bc82b243e01cff683898ea.json",
@@ -4566,7 +4765,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/75a798c735368827db2e10e374ae1de4.json",
@@ -4616,7 +4815,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/557a6512aa5e81c96adeb86095fa702b.json",
@@ -4672,7 +4871,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/4f8b8b7861caff1f6cd2e5eea5860d31.json",
@@ -4722,7 +4921,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a9a62a69a6b817687a9726bcdbee50b5.json",
@@ -4778,7 +4977,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/5a1e5c6df9322d70beabadbf4210354b.json",
@@ -4834,7 +5033,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a702f5ba3bb2c28a1252a114c6b48785.json",
@@ -4890,7 +5089,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/c999a43216d7cab7d21d30eb61a50bc5.json",
@@ -4946,7 +5145,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/69aa3bdea068dddcb15a5df95a575fd4.json",
@@ -5002,7 +5201,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ca64eb0226122c8abac032ce9ac2766c.json",
@@ -5058,7 +5257,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a077148b71125b5ad608d8f7720dae18.json",
@@ -5114,7 +5313,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/47bd6cd676e08dc3c18c1d83ccabb4b8.json",
@@ -5170,7 +5369,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/524a7a43aaa4feb91f8600a09435df29.json",
@@ -5226,7 +5425,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/e5849ef1eff7b9ad069d752c2c69a1c6.json",
@@ -5282,7 +5481,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ebef690f1a79b0da43774236fdf6d592.json",
@@ -5338,7 +5537,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/5ca9b6a69a1f66b4b15900a33f70bcbc.json",
@@ -5394,7 +5593,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/c788905cd39edba8c81c1889d1e3b741.json",
@@ -5450,7 +5649,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/6c60913146198b67ee76e399ac6e1ecb.json",
@@ -5506,7 +5705,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/048c786623563db9698a6b2c2c732df2.json",
@@ -5557,7 +5756,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/04c48ac8d23cf92bd3f06fd77786cf9f.json",
@@ -5607,7 +5806,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/00b01a357b4e785ce0d38a1fee0a738a.json",
@@ -5655,7 +5854,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/337b49ec6de703cbe6dd89540829c7bf.json",
@@ -5706,7 +5905,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/1c42c00c311f3af0a608862a12e1597a.json",
@@ -5757,7 +5956,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/90d24f487d64f21099c1b8fc3a94f682.json",
@@ -5813,7 +6012,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/b8796823fe2ab611264643e7eca36873.json",
@@ -5864,7 +6063,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d6958a13f620c57ffe24e680f415dea0.json",
@@ -5915,7 +6114,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/1f20a45d50bea188cc63ff72e93c1899.json",
@@ -5966,7 +6165,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/501a13a4cab76eda4b75599431d2a29f.json",
@@ -6017,7 +6216,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/90e8133d779c5b713ec265cdfac1cb3c.json",
@@ -6068,7 +6267,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/2ca0c2d15ff079a1afea9f96c057e450.json",
@@ -6123,7 +6322,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/2d08faebd44993c864a1200ba6fdde13.json",
@@ -6173,7 +6372,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/560d3ec0c49fd23f2214b7d9e8eaefc8.json",
@@ -6229,7 +6428,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/c7f43d00e85f33aacabdab7b6f27501d.json",
@@ -6284,7 +6483,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ad7cdd292dafd32feb8f1407163ddc26.json",
@@ -6334,7 +6533,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/214eb86743749bcaae4a058bc3bbab3b.json",
@@ -6385,7 +6584,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/be1c21ada90a9ffd757ac046e11538bd.json",
@@ -6436,7 +6635,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/212f62acfe488781c8446a340c562308.json",
@@ -6487,7 +6686,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/996e50dad91658ea39d8b9107288333d.json",
@@ -6538,7 +6737,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/8f4c741c0fc2f2faddfca0d52859eb97.json",
@@ -6589,7 +6788,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/e185cc679272053d566e282c1debfb18.json",
@@ -6645,7 +6844,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ab6917d41e66884bf639c5109a2f1626.json",
@@ -6696,7 +6895,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/0e17a62a289f14d395a5a2b53b506846.json",
@@ -6752,7 +6951,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/5b6939637eb53b2490d933980bb9ced0.json",
@@ -6803,7 +7002,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ead05e31640db94d9f7eeec963a0a85e.json",
@@ -6853,7 +7052,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ec19bef623097ef1517bfae38a439c3c.json",
@@ -6908,7 +7107,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/98e4788a46ab88d59eccf1729dbe8201.json",
@@ -6959,7 +7158,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/958325024ef47e7aa2cd8898355cccda.json",
@@ -7009,7 +7208,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/121a89114200755e118520c03321aa19.json",
@@ -7059,7 +7258,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/962ea9bb413f395fc249dd540b758b8c.json",
@@ -7109,7 +7308,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/e7808a44d8c90b915e365791bb0a3527.json",
@@ -7160,7 +7359,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/3baf7c196a654962c015c98301f90bb3.json",
@@ -7211,7 +7410,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a3d83a90c1b7f2ba81d79bfeb15c47cd.json",
@@ -7262,7 +7461,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/b575790900048527fcfcf276542471a6.json",
@@ -7313,7 +7512,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/45950e372d31e1637c18be75cfff91ce.json",
@@ -7363,7 +7562,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/880eaf48230800cd86aaeaec0f613b01.json",
@@ -7413,7 +7612,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a3e9ba8ffd55af620ede080d51e78166.json",
@@ -7464,7 +7663,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d3947b8e0c7f68fab75ea8e94e7d2f04.json",
@@ -7514,7 +7713,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/659fd9c131291970a3d95d41e7cc4dfb.json",
@@ -7522,21 +7721,75 @@
       }
     },
     {
-      "id": "himalayas:weekday-com:https://himalayas.app/companies/weekday-com/jobs/talent-operations-associate-intern",
-      "slug": "talent-operations-associate-intern-weekday",
+      "id": "himalayas:siigo:https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto",
+      "slug": "aprendiz-de-comunicaciones-remoto-siigo",
       "closedAt": null,
       "job": {
-        "id": "himalayas:weekday-com:https://himalayas.app/companies/weekday-com/jobs/talent-operations-associate-intern",
+        "id": "himalayas:siigo:https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto",
         "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/weekday-com/jobs/talent-operations-associate-intern",
-        "title": "Talent Operations Associate (Intern)",
-        "company": "Weekday",
-        "logo": null,
-        "summary": "This is an internal role at Weekday, not a position with one of our clients.",
+        "sourceId": "https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto",
+        "title": "Aprendiz de Comunicaciones / Remoto",
+        "company": "Siigo",
+        "logo": "https://cdn-images.himalayas.app/wsu5sa8mltz7dop4vtgppiacs1x5",
+        "summary": "¡Únete a Siigo y transforma vidas con nosotros! En Siigo nuestro propósito es transformar la vida de nuestro equipo, contadores y empresarios.",
         "employmentType": "Internship",
         "level": "Entry-level",
         "salary": {
-          "min": 10000,
+          "min": 1750905,
+          "max": 1750905,
+          "currency": "COP",
+          "period": "monthly"
+        },
+        "eligibility": {
+          "label": "Colombia",
+          "worldwide": false,
+          "countries": "CO",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-27T14:21:09.000Z",
+        "expiresAt": "2027-02-25T14:21:09.000Z",
+        "applicationUrl": "https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto",
+        "studentFit": {
+          "score": 83,
+          "reasons": [
+            "Student or entry-level language",
+            "Internship"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-27T18:07:01.387Z",
+        "descriptionPath": "data/jobs/remote/50107ecfd2b3e3a74fb8c969f69a02ee.json",
+        "pagePath": "jobs/remote/aprendiz-de-comunicaciones-remoto-siigo/"
+      }
+    },
+    {
+      "id": "himalayas:clear-demand:https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship",
+      "slug": "machine-learning-engineer-internship-clear-demand",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:clear-demand:https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship",
+        "title": "Machine Learning Engineer - Internship",
+        "company": "Clear Demand",
+        "logo": "https://cdn-images.himalayas.app/evhlba0izmvx9qup3ztqwb4a5beb",
+        "summary": "Job Summary: We're looking for a Machine Learning Engineer to join our dynamic team.",
+        "employmentType": "Internship",
+        "level": "Entry-level",
+        "salary": {
+          "min": 25000,
           "max": 25000,
           "currency": "INR",
           "period": "monthly"
@@ -7551,10 +7804,10 @@
           ],
           "confidence": "verified"
         },
-        "publishedAt": "2026-12-26T21:45:09.000Z",
-        "expiresAt": "2027-02-24T21:45:08.000Z",
-        "applicationUrl": "https://himalayas.app/companies/weekday-com/jobs/talent-operations-associate-intern?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/weekday-com/jobs/talent-operations-associate-intern",
+        "publishedAt": "2026-12-27T09:09:37.000Z",
+        "expiresAt": "2027-02-25T09:09:37.000Z",
+        "applicationUrl": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship",
         "studentFit": {
           "score": 83,
           "reasons": [
@@ -7568,151 +7821,47 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
-        "firstSeenAt": "2026-12-27T05:55:49.420Z",
-        "descriptionPath": "data/jobs/remote/7aee53dc457a4a906d64794e178a6385.json",
-        "pagePath": "jobs/remote/talent-operations-associate-intern-weekday/"
+        "firstSeenAt": "2026-12-27T18:07:01.387Z",
+        "descriptionPath": "data/jobs/remote/04773249741c2fb38f59a8dc7a5d5125.json",
+        "pagePath": "jobs/remote/machine-learning-engineer-internship-clear-demand/"
       }
     },
     {
-      "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian",
-      "slug": "ai-safety-evaluator-italian-deccan-ai",
+      "id": "himalayas:par-servicios-integrales:https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
+      "slug": "aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst-par-servicios-integrales",
       "closedAt": null,
       "job": {
-        "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian",
+        "id": "himalayas:par-servicios-integrales:https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
         "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian",
-        "title": "AI Safety Evaluator – Italian",
-        "company": "Deccan AI",
-        "logo": "https://cdn-images.himalayas.app/eo4yc0w92wlellnvqais2lp98lml",
-        "summary": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Italian speakers currentl…",
-        "employmentType": "Part-time",
-        "level": "Mid-level, Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Worldwide",
-          "worldwide": true,
-          "countries": "",
-          "openRegions": [],
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia",
-            "middleEast"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-26T20:40:45.000Z",
-        "expiresAt": "2027-01-25T09:26:30.000Z",
-        "applicationUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian",
-        "studentFit": {
-          "score": 77,
-          "reasons": [
-            "Student or entry-level language",
-            "Part-time"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-27T05:55:49.420Z",
-        "descriptionPath": "data/jobs/remote/dea101a62e6246562d24d8e0e01b1497.json",
-        "pagePath": "jobs/remote/ai-safety-evaluator-italian-deccan-ai/"
-      }
-    },
-    {
-      "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french",
-      "slug": "ai-safety-evaluator-french-deccan-ai",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french",
-        "title": "AI Safety Evaluator – French",
-        "company": "Deccan AI",
-        "logo": "https://cdn-images.himalayas.app/eo4yc0w92wlellnvqais2lp98lml",
-        "summary": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native French speakers currently…",
-        "employmentType": "Part-time",
-        "level": "Mid-level, Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Worldwide",
-          "worldwide": true,
-          "countries": "",
-          "openRegions": [],
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia",
-            "middleEast"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-26T20:40:44.000Z",
-        "expiresAt": "2027-01-25T06:26:44.000Z",
-        "applicationUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french",
-        "studentFit": {
-          "score": 77,
-          "reasons": [
-            "Student or entry-level language",
-            "Part-time"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-27T05:55:49.420Z",
-        "descriptionPath": "data/jobs/remote/5c597f23b9e3a639289f10f2ac3c7e71.json",
-        "pagePath": "jobs/remote/ai-safety-evaluator-french-deccan-ai/"
-      }
-    },
-    {
-      "id": "himalayas:grupo-ceta:https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
-      "slug": "analista-de-rrhh-jr-guardia-grupo-ceta",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:grupo-ceta:https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
-        "title": "Analista de RRHH Jr (guardia)",
-        "company": "Grupo Ceta",
-        "logo": "https://cdn-images.himalayas.app/0k37yqsisnwnmw1bg9db8jvflx1n",
-        "summary": "🔍En Grupo Ceta estamos en búsqueda de un Analista de RRHH Jr para unirse a nuestro equipo!",
-        "employmentType": "Part-time",
+        "sourceId": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
+        "title": "Aprendiz SENA de Seguridad y Salud en el Trabajo (SST)",
+        "company": "PAR Servicios Integrales",
+        "logo": "https://cdn-images.himalayas.app/1rqsypjvdhoz3dh6xdx1f2nm29ib",
+        "summary": "¡Impulsa tu futuro profesional con Par Servicios Integrales!",
+        "employmentType": "Internship",
         "level": "Entry-level",
         "salary": null,
         "eligibility": {
-          "label": "Argentina",
+          "label": "Colombia",
           "worldwide": false,
-          "countries": "AR",
+          "countries": "CO",
           "openRegions": [],
           "regions": [
             "southAmerica"
           ],
           "confidence": "verified"
         },
-        "publishedAt": "2026-12-26T20:19:12.000Z",
-        "expiresAt": "2027-02-24T20:19:12.000Z",
-        "applicationUrl": "https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
+        "publishedAt": "2026-12-27T03:19:01.000Z",
+        "expiresAt": "2027-02-25T03:19:00.000Z",
+        "applicationUrl": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
         "studentFit": {
-          "score": 77,
+          "score": 83,
           "reasons": [
             "Student or entry-level language",
-            "Part-time"
+            "Internship"
           ],
           "maxYears": null,
           "evidence": true
@@ -7721,145 +7870,47 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "lastSeenAt": "2026-12-27T18:07:01.387Z",
         "beginner": true,
-        "firstSeenAt": "2026-12-27T05:55:49.420Z",
-        "descriptionPath": "data/jobs/remote/d816564daad303dae2b7c5152166eaef.json",
-        "pagePath": "jobs/remote/analista-de-rrhh-jr-guardia-grupo-ceta/"
+        "firstSeenAt": "2026-12-27T18:07:01.387Z",
+        "descriptionPath": "data/jobs/remote/bcbd315af75db383371557202edbcb63.json",
+        "pagePath": "jobs/remote/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst-par-servicios-integrales/"
       }
     },
     {
-      "id": "himalayas:ista-personnel-solutions:https://himalayas.app/companies/ista-personnel-solutions/jobs/rbt-sourcing-specialist-us-aba-therapy-est-hours-remote",
-      "slug": "rbt-sourcing-specialist-us-aba-therapy-est-hours-remote-ista-personnel-solutions",
-      "closedAt": null,
+      "id": "himalayas:emtelco-s-a:https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa",
+      "slug": "buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa-emtelco-s-a",
+      "closedAt": "2026-12-27T18:13:15.646Z",
       "job": {
-        "id": "himalayas:ista-personnel-solutions:https://himalayas.app/companies/ista-personnel-solutions/jobs/rbt-sourcing-specialist-us-aba-therapy-est-hours-remote",
+        "id": "himalayas:emtelco-s-a:https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa",
         "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/ista-personnel-solutions/jobs/rbt-sourcing-specialist-us-aba-therapy-est-hours-remote",
-        "title": "RBT Sourcing Specialist | US ABA Therapy | EST Hours | Remote",
-        "company": "ISTA Personnel Solutions",
-        "logo": "https://cdn-images.himalayas.app/o0jqqw30sb4ks9t4aek6mrlaitt9",
-        "summary": "ISTA Personnel Solutions South Africa is a dynamic and fast-growing BPO company, specialising in providing top-tier operational support to U.",
-        "employmentType": "Full-time",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "South Africa",
-          "worldwide": false,
-          "countries": "ZA",
-          "openRegions": [],
-          "regions": [
-            "africa"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-27T00:05:01.000Z",
-        "expiresAt": "2027-02-25T00:05:00.000Z",
-        "applicationUrl": "https://himalayas.app/companies/ista-personnel-solutions/jobs/rbt-sourcing-specialist-us-aba-therapy-est-hours-remote?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/ista-personnel-solutions/jobs/rbt-sourcing-specialist-us-aba-therapy-est-hours-remote",
-        "studentFit": {
-          "score": 73,
-          "reasons": [
-            "Student or entry-level language",
-            "1 year or less"
-          ],
-          "maxYears": 1,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-27T05:55:49.420Z",
-        "descriptionPath": "data/jobs/remote/7b9b0bd947e8dedc042b96c146f72af4.json",
-        "pagePath": "jobs/remote/rbt-sourcing-specialist-us-aba-therapy-est-hours-remote-ista-personnel-solutions/"
-      }
-    },
-    {
-      "id": "himalayas:it-scout:https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
-      "slug": "reclutador-jr-bilingue-it-scout",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:it-scout:https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
-        "title": "Reclutador Jr. (Bilingue)",
-        "company": "IT SCOUT",
-        "logo": "https://cdn-images.himalayas.app/syp2n8mt0e0z9ikbcosxlo38u6jd",
-        "summary": "We’re a recruiting agency match working with leading IT & Digital companies, including an international client in the iGaming sector — and we’re currently looking for a Recruiter based in Brazil to j…",
-        "employmentType": "Full-time",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Brazil",
-          "worldwide": false,
-          "countries": "BR",
-          "openRegions": [],
-          "regions": [
-            "southAmerica"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-26T21:14:08.000Z",
-        "expiresAt": "2027-02-24T21:14:07.000Z",
-        "applicationUrl": "https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
-        "studentFit": {
-          "score": 73,
-          "reasons": [
-            "Student or entry-level language",
-            "1 year or less"
-          ],
-          "maxYears": 1,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-27T05:55:49.420Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-27T05:55:49.420Z",
-        "descriptionPath": "data/jobs/remote/055e39a646d2ac7b7ea6dde01170f028.json",
-        "pagePath": "jobs/remote/reclutador-jr-bilingue-it-scout/"
-      }
-    },
-    {
-      "id": "himalayas:mindrift:https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-6562409652",
-      "slug": "record-pov-videos-with-your-phone-mindrift-2133994e",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:mindrift:https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-6562409652",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-6562409652",
-        "title": "Record POV Videos with Your Phone",
-        "company": "Mindrift",
-        "logo": "https://cdn-images.himalayas.app/xq3hn9b4xx58golfhgf8twc4izd7",
-        "summary": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-        "employmentType": "Contract",
+        "sourceId": "https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa",
+        "title": "Buscamos Estudiantes en Áreas de Sistemas, Software para trabajar desde casa // ",
+        "company": "EMTELCO S.A.",
+        "logo": "https://cdn-images.himalayas.app/ao5q53ak40a1wk4zoroxotceo8bx",
+        "summary": "¿Te gusta cerrar ventas, superar objetivos y brindar una atención que convence?",
+        "employmentType": "Temporary",
         "level": "Entry-level",
         "salary": {
-          "min": 5,
-          "max": 5,
-          "currency": "USD",
-          "period": "hourly"
+          "min": 1750095,
+          "max": 2101052,
+          "currency": "COP",
+          "period": "monthly"
         },
         "eligibility": {
-          "label": "South Africa",
+          "label": "Colombia",
           "worldwide": false,
-          "countries": "ZA",
+          "countries": "CO",
           "openRegions": [],
           "regions": [
-            "africa"
+            "southAmerica"
           ],
           "confidence": "verified"
         },
-        "publishedAt": "2026-12-27T03:03:26.000Z",
-        "expiresAt": "2027-02-25T03:03:25.000Z",
-        "applicationUrl": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-6562409652?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-6562409652",
+        "publishedAt": "2026-12-26T12:22:59.000Z",
+        "expiresAt": "2027-02-24T12:22:58.000Z",
+        "applicationUrl": "https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa",
         "studentFit": {
           "score": 65,
           "reasons": [
@@ -7874,9 +7925,115 @@
         },
         "lastSeenAt": "2026-12-27T05:55:49.420Z",
         "beginner": true,
-        "firstSeenAt": "2026-12-27T05:55:49.420Z",
-        "descriptionPath": "data/jobs/remote/2133994ec56592d59577da019bf467b1.json",
-        "pagePath": "jobs/remote/record-pov-videos-with-your-phone-mindrift-2133994e/"
+        "firstSeenAt": "2026-12-26T17:43:54.468Z",
+        "descriptionPath": "data/jobs/remote/e55ccf182cbcfe2b897343f2c93d7250.json",
+        "pagePath": "jobs/remote/buscamos-estudiantes-en-areas-de-sistemas-software-para-trabajar-desde-casa-emtelco-s-a/"
+      }
+    },
+    {
+      "id": "himalayas:emtelco-s-a:https://himalayas.app/companies/emtelco-s-a/jobs/vendedor-call-center-teletrabajo",
+      "slug": "vendedor-call-center-teletrabajo-emtelco-s-a",
+      "closedAt": "2026-12-27T18:13:15.646Z",
+      "job": {
+        "id": "himalayas:emtelco-s-a:https://himalayas.app/companies/emtelco-s-a/jobs/vendedor-call-center-teletrabajo",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/emtelco-s-a/jobs/vendedor-call-center-teletrabajo",
+        "title": "Vendedor Call Center // Teletrabajo",
+        "company": "EMTELCO S.A.",
+        "logo": "https://cdn-images.himalayas.app/ao5q53ak40a1wk4zoroxotceo8bx",
+        "summary": "¡Únete a la familia azul y crea experiencias inolvidables!",
+        "employmentType": "Temporary",
+        "level": "Entry-level",
+        "salary": {
+          "min": 1518000,
+          "max": 2200000,
+          "currency": "COP",
+          "period": "monthly"
+        },
+        "eligibility": {
+          "label": "Colombia",
+          "worldwide": false,
+          "countries": "CO",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-26T12:21:45.000Z",
+        "expiresAt": "2027-02-24T12:21:44.000Z",
+        "applicationUrl": "https://himalayas.app/companies/emtelco-s-a/jobs/vendedor-call-center-teletrabajo?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/emtelco-s-a/jobs/vendedor-call-center-teletrabajo",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-26T17:43:54.468Z",
+        "descriptionPath": "data/jobs/remote/d6d8e5bfeb9a8e29acaed80e5da4605c.json",
+        "pagePath": "jobs/remote/vendedor-call-center-teletrabajo-emtelco-s-a/"
+      }
+    },
+    {
+      "id": "himalayas:emtelco-s-a:https://himalayas.app/companies/emtelco-s-a/jobs/trabajo-en-casa-ventas-medellin",
+      "slug": "trabajo-en-casa-ventas-medellin-emtelco-s-a",
+      "closedAt": "2026-12-27T18:13:15.646Z",
+      "job": {
+        "id": "himalayas:emtelco-s-a:https://himalayas.app/companies/emtelco-s-a/jobs/trabajo-en-casa-ventas-medellin",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/emtelco-s-a/jobs/trabajo-en-casa-ventas-medellin",
+        "title": "Trabajo en Casa // Ventas // Medellín",
+        "company": "EMTELCO S.A.",
+        "logo": "https://cdn-images.himalayas.app/ao5q53ak40a1wk4zoroxotceo8bx",
+        "summary": "¡Únete a la familia azul y crea experiencias inolvidables!",
+        "employmentType": "Temporary",
+        "level": "Entry-level",
+        "salary": {
+          "min": 1518000,
+          "max": 1518000,
+          "currency": "COP",
+          "period": "monthly"
+        },
+        "eligibility": {
+          "label": "Colombia",
+          "worldwide": false,
+          "countries": "CO",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-26T11:28:18.000Z",
+        "expiresAt": "2027-02-24T11:28:18.000Z",
+        "applicationUrl": "https://himalayas.app/companies/emtelco-s-a/jobs/trabajo-en-casa-ventas-medellin?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/emtelco-s-a/jobs/trabajo-en-casa-ventas-medellin",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-27T05:55:49.420Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-26T17:43:54.468Z",
+        "descriptionPath": "data/jobs/remote/7fe09c39c8b959da5bf33f2ea4ea635a.json",
+        "pagePath": "jobs/remote/trabajo-en-casa-ventas-medellin-emtelco-s-a/"
       }
     },
     {

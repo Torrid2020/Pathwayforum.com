@@ -24,7 +24,8 @@
   "lastSupplied": "2026-12-04"
  },
  "world-vision": {
-  "lastSupplied": "2026-12-23"
+  "lastSupplied": "2026-12-23",
+  "failingSince": "2026-12-28T22:58:02.815Z"
  },
  "givedirectly": {
   "lastSupplied": "2026-12-28"
@@ -52,12 +53,10 @@
   "failingSince": "2026-12-27T06:27:55.078Z"
  },
  "diageo": {
-  "lastSupplied": "2026-10-30",
-  "failingSince": "2026-12-28T12:22:05.952Z"
+  "lastSupplied": "2026-10-30"
  },
  "path": {
-  "lastSupplied": "2026-12-28",
-  "failingSince": "2026-12-28T12:22:05.952Z"
+  "lastSupplied": "2026-12-28"
  },
  "educate": {
   "lastSupplied": "2026-12-28"

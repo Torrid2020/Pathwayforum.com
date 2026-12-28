@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T18:13:15.646Z",
+  "updatedAt": "2026-12-28T06:56:45.479Z",
   "entries": [
     {
       "id": "himalayas:hypeon-ai:https://himalayas.app/companies/hypeon-ai/jobs/founding-gtm-europe",
@@ -53,7 +53,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T15:19:03.193Z",
         "descriptionPath": "data/jobs/remote/17026f6b1b225305b4cda27af326b513.json",
@@ -111,7 +111,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d8ae4a9e7c34acd540a0761c6294f782.json",
@@ -164,7 +164,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/2247125a53bbb596f9ad7d6a52a9420f.json",
@@ -217,7 +217,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/e03c5529b2c650f4da7988b89b32980f.json",
@@ -270,11 +270,168 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/9a962cd4903ab02ecaf3466e7ddfbf0f.json",
         "pagePath": "jobs/remote/polish-english-opi-vri-interpretation-kalam/"
+      }
+    },
+    {
+      "id": "himalayas:siigo:https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto",
+      "slug": "aprendiz-de-comunicaciones-remoto-siigo",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:siigo:https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto",
+        "title": "Aprendiz de Comunicaciones / Remoto",
+        "company": "Siigo",
+        "logo": "https://cdn-images.himalayas.app/wsu5sa8mltz7dop4vtgppiacs1x5",
+        "summary": "¡Únete a Siigo y transforma vidas con nosotros! En Siigo nuestro propósito es transformar la vida de nuestro equipo, contadores y empresarios.",
+        "employmentType": "Internship",
+        "level": "Entry-level",
+        "salary": {
+          "min": 1750905,
+          "max": 1750905,
+          "currency": "COP",
+          "period": "monthly"
+        },
+        "eligibility": {
+          "label": "Colombia",
+          "worldwide": false,
+          "countries": "CO",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-27T14:21:09.000Z",
+        "expiresAt": "2027-02-25T14:21:09.000Z",
+        "applicationUrl": "https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto",
+        "studentFit": {
+          "score": 83,
+          "reasons": [
+            "Student or entry-level language",
+            "Internship"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-27T18:07:01.387Z",
+        "descriptionPath": "data/jobs/remote/50107ecfd2b3e3a74fb8c969f69a02ee.json",
+        "pagePath": "jobs/remote/aprendiz-de-comunicaciones-remoto-siigo/"
+      }
+    },
+    {
+      "id": "himalayas:clear-demand:https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship",
+      "slug": "machine-learning-engineer-internship-clear-demand",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:clear-demand:https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship",
+        "title": "Machine Learning Engineer - Internship",
+        "company": "Clear Demand",
+        "logo": "https://cdn-images.himalayas.app/evhlba0izmvx9qup3ztqwb4a5beb",
+        "summary": "Job Summary: We're looking for a Machine Learning Engineer to join our dynamic team.",
+        "employmentType": "Internship",
+        "level": "Entry-level",
+        "salary": {
+          "min": 25000,
+          "max": 25000,
+          "currency": "INR",
+          "period": "monthly"
+        },
+        "eligibility": {
+          "label": "India",
+          "worldwide": false,
+          "countries": "IN",
+          "openRegions": [],
+          "regions": [
+            "asia"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-27T09:09:37.000Z",
+        "expiresAt": "2027-02-25T09:09:37.000Z",
+        "applicationUrl": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship",
+        "studentFit": {
+          "score": 83,
+          "reasons": [
+            "Student or entry-level language",
+            "Internship"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-27T18:07:01.387Z",
+        "descriptionPath": "data/jobs/remote/04773249741c2fb38f59a8dc7a5d5125.json",
+        "pagePath": "jobs/remote/machine-learning-engineer-internship-clear-demand/"
+      }
+    },
+    {
+      "id": "himalayas:par-servicios-integrales:https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
+      "slug": "aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst-par-servicios-integrales",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:par-servicios-integrales:https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
+        "title": "Aprendiz SENA de Seguridad y Salud en el Trabajo (SST)",
+        "company": "PAR Servicios Integrales",
+        "logo": "https://cdn-images.himalayas.app/1rqsypjvdhoz3dh6xdx1f2nm29ib",
+        "summary": "¡Impulsa tu futuro profesional con Par Servicios Integrales!",
+        "employmentType": "Internship",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Colombia",
+          "worldwide": false,
+          "countries": "CO",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-27T03:19:01.000Z",
+        "expiresAt": "2027-02-25T03:19:00.000Z",
+        "applicationUrl": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
+        "studentFit": {
+          "score": 83,
+          "reasons": [
+            "Student or entry-level language",
+            "Internship"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-27T18:07:01.387Z",
+        "descriptionPath": "data/jobs/remote/bcbd315af75db383371557202edbcb63.json",
+        "pagePath": "jobs/remote/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst-par-servicios-integrales/"
       }
     },
     {
@@ -324,7 +481,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-27T05:55:49.420Z",
         "descriptionPath": "data/jobs/remote/7aee53dc457a4a906d64794e178a6385.json",
@@ -376,7 +533,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/9585d281b3b842cd7d360563322bf59b.json",
@@ -428,7 +585,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/66b6980ddabe798d0b9f7450a5218f8a.json",
@@ -480,7 +637,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/7547e62a42916df7e6edd84efcecdca0.json",
@@ -532,7 +689,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/755c0cab2357dc7d9b3c1c5859952788.json",
@@ -584,7 +741,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/c651659d141c805b2ed66a8ec1966df8.json",
@@ -639,7 +796,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-23T06:11:29.176Z",
         "descriptionPath": "data/jobs/remote/5395e5daebf6ba44e057800b22ac8a35.json",
@@ -693,7 +850,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-23T06:11:29.176Z",
         "descriptionPath": "data/jobs/remote/ebf5c7e298039d08e34ef75dcd96ec12.json",
@@ -745,7 +902,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-23T06:11:29.176Z",
         "descriptionPath": "data/jobs/remote/05c877c9b3a349422163f1656caadedd.json",
@@ -794,7 +951,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-23T06:11:29.176Z",
         "descriptionPath": "data/jobs/remote/f6d5746f50e80f95b502272d834e454e.json",
@@ -850,7 +1007,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T19:25:04.159Z",
         "descriptionPath": "data/jobs/remote/3d9e5344ed6c6fc20d0e794791743469.json",
@@ -902,7 +1059,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/b776624493e61fa01000807d63d72af4.json",
@@ -954,7 +1111,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/94552a13e63f41d1e83bac4afefaa25d.json",
@@ -1006,7 +1163,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/4600b81f6fc3761ef937b49e1eada284.json",
@@ -1058,7 +1215,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/8de5f34d92f046b8cd2569c355114507.json",
@@ -1110,7 +1267,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/20e53cc74285e1063efae8c5bd0ea5f3.json",
@@ -1167,7 +1324,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/6afc2b490ebdd93b62487bd1804718a3.json",
@@ -1224,7 +1381,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/345674cb7c1f01f6a9a694f88cb28ce8.json",
@@ -1276,7 +1433,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/20661bced04b3221a044e82518d76cea.json",
@@ -1328,7 +1485,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/0b81dde4cc782d74f3acd776f26a0d3d.json",
@@ -1379,7 +1536,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ba0362750aff912d22b807b4af506f1a.json",
@@ -1430,7 +1587,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/1a584a19e3492e4d65738cbc4f1e37d1.json",
@@ -1482,7 +1639,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/3e889c63d89094cf15809b8e2c5441d2.json",
@@ -1533,7 +1690,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ae848002a79e7b5c29c4b461b2b00914.json",
@@ -1584,7 +1741,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ba7d41ba9b157ca587d8dfa0909882a9.json",
@@ -1636,7 +1793,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/268d1f5b9974ccb6fcffaef744d99cf2.json",
@@ -1688,7 +1845,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/dbb9899eb63ebc5b902418f5b05aa474.json",
@@ -1739,7 +1896,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/da4274e6b2d32e733a0d8fb49f214886.json",
@@ -1790,7 +1947,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/538a71b267b7d6b495aac04f4b8a7a8b.json",
@@ -1842,7 +1999,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-27T05:55:49.420Z",
         "descriptionPath": "data/jobs/remote/dea101a62e6246562d24d8e0e01b1497.json",
@@ -1894,7 +2051,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-27T05:55:49.420Z",
         "descriptionPath": "data/jobs/remote/5c597f23b9e3a639289f10f2ac3c7e71.json",
@@ -1943,7 +2100,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-27T05:55:49.420Z",
         "descriptionPath": "data/jobs/remote/d816564daad303dae2b7c5152166eaef.json",
@@ -1992,7 +2149,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T06:06:36.181Z",
         "descriptionPath": "data/jobs/remote/3f0189cc6994144ab7fb717aa63380c9.json",
@@ -2041,7 +2198,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/3946e8980f39d0dafa7f5a5f95fd9784.json",
@@ -2093,7 +2250,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/c996e5031612e83c3025576812ba5a52.json",
@@ -2145,7 +2302,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/e9b70544b3fe4c97e8fc93994d749cfa.json",
@@ -2197,7 +2354,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/e9e72226d810cfafd6829794b9ce2b33.json",
@@ -2249,7 +2406,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/99ecfc59d15b2313f2fd0c945200f935.json",
@@ -2306,7 +2463,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/dd1c0097a47758ff4785724569f2cbf9.json",
@@ -2363,7 +2520,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ca8736325b4001c2c37fe47b1d1a1ae1.json",
@@ -2420,7 +2577,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/78195bb12a0707fc9aac65c40d5a07af.json",
@@ -2477,7 +2634,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d5eea158061786dc5617907ebde551a9.json",
@@ -2529,7 +2686,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/3d3787411337d7420e68551d3ce294b1.json",
@@ -2581,7 +2738,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/7c17b0a29b5cb0ed6482b23884ccde27.json",
@@ -2633,7 +2790,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/93cfc8bb05a4a4da4dc303568e4e8181.json",
@@ -2684,7 +2841,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/556ec395298b65f531f8ed521c564e56.json",
@@ -2736,7 +2893,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/85e840346d5d40410dfcf9a74bf8cf97.json",
@@ -2787,7 +2944,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a7c860b837a90eab0ca4a9018dbdff56.json",
@@ -2839,7 +2996,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/0921d546b8f3c5fbbde38d81ff04cdeb.json",
@@ -2891,7 +3048,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/3b82c3b79c9b7b76ce96608c0577fc40.json",
@@ -2943,7 +3100,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/4b105b994b9ca68da6aa75c60ac1547e.json",
@@ -2992,7 +3149,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-27T05:55:49.420Z",
         "descriptionPath": "data/jobs/remote/7b9b0bd947e8dedc042b96c146f72af4.json",
@@ -3041,7 +3198,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-27T05:55:49.420Z",
         "descriptionPath": "data/jobs/remote/055e39a646d2ac7b7ea6dde01170f028.json",
@@ -3090,7 +3247,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T18:46:44.543Z",
         "descriptionPath": "data/jobs/remote/c7e8faeace55fef82e2e2e1e0265c77b.json",
@@ -3139,7 +3296,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T06:18:12.707Z",
         "descriptionPath": "data/jobs/remote/d458c466141ffd131381e499f7b53e22.json",
@@ -3195,7 +3352,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T06:18:12.707Z",
         "descriptionPath": "data/jobs/remote/0f8e447125860ad2ed9998ac8e81afba.json",
@@ -3246,7 +3403,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T19:25:04.159Z",
         "descriptionPath": "data/jobs/remote/5fd738b643d89e52d588c96a6c8c07c6.json",
@@ -3302,7 +3459,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/0aeed95a0a2971dec23bfd8389347dcd.json",
@@ -3358,7 +3515,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/6fc22178cc1717fa80e157a53a8701db.json",
@@ -3409,7 +3566,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/805ea0d3735c31560342158ce5e97e29.json",
@@ -3461,7 +3618,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/459134f8c0828ca7d425a83fe64ad944.json",
@@ -3518,7 +3675,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/61a0e33c00715846fb24790c30ea584b.json",
@@ -3575,7 +3732,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/e923aa046dd8a28ed3ff055b80733307.json",
@@ -3632,7 +3789,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/0a51607611b2a17ef0011a9f4ba683d2.json",
@@ -3689,7 +3846,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/3bb76de9f3f8b3eb96885cc39da1d16b.json",
@@ -3746,7 +3903,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/66e37c822de69853d22617ffb8b0471c.json",
@@ -3798,7 +3955,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/0861e05f5056782d5f2069b1cc7ea166.json",
@@ -3849,7 +4006,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d3f68968abd61b0ade6466af65426768.json",
@@ -3901,7 +4058,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/8db8d7ba29c8ff39f41491a3655994d0.json",
@@ -3952,7 +4109,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/4aa15f574cb240184f3f13084e3d08d3.json",
@@ -4005,7 +4162,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-27T05:55:49.420Z",
         "descriptionPath": "data/jobs/remote/2133994ec56592d59577da019bf467b1.json",
@@ -4053,7 +4210,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T17:43:54.468Z",
         "descriptionPath": "data/jobs/remote/739ed8d65faa52569d916bf20e30934b.json",
@@ -4103,7 +4260,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T17:43:54.468Z",
         "descriptionPath": "data/jobs/remote/e87e8b6a3264622bb2320f2d18fc30cd.json",
@@ -4156,7 +4313,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T17:43:54.468Z",
         "descriptionPath": "data/jobs/remote/eb680691d65d92b0ee3299926dfabdf0.json",
@@ -4209,7 +4366,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T17:43:54.468Z",
         "descriptionPath": "data/jobs/remote/deb78a065596b420dddf8cba383b4cee.json",
@@ -4257,7 +4414,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T06:06:36.181Z",
         "descriptionPath": "data/jobs/remote/0a85e4eeb4eebeb67ff733c3780465c3.json",
@@ -4308,7 +4465,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T18:46:44.543Z",
         "descriptionPath": "data/jobs/remote/2aa640f4cb16cfffaeb8d7e60bde8b9d.json",
@@ -4356,7 +4513,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T06:06:36.181Z",
         "descriptionPath": "data/jobs/remote/121062fb364c018efc57bc46b636625d.json",
@@ -4409,7 +4566,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/ef3ad5a9e143cccb37d3c116a7b9e05a.json",
@@ -4462,7 +4619,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/c4d0da8db536e04ed9f084cc3306fe43.json",
@@ -4513,7 +4670,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/2db08dcb9a1bc42d4f158f2fefcbe4b9.json",
@@ -4562,7 +4719,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/693dedb19b2bcb9a11baf79d49a33605.json",
@@ -4613,7 +4770,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a5eb2886f95f3602b2c45905d87783af.json",
@@ -4664,7 +4821,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d269fe2e47fe5a220a78e8e318cd18c4.json",
@@ -4715,7 +4872,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/8cecb76484bc82b243e01cff683898ea.json",
@@ -4765,7 +4922,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/75a798c735368827db2e10e374ae1de4.json",
@@ -4815,7 +4972,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/557a6512aa5e81c96adeb86095fa702b.json",
@@ -4871,7 +5028,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/4f8b8b7861caff1f6cd2e5eea5860d31.json",
@@ -4921,7 +5078,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a9a62a69a6b817687a9726bcdbee50b5.json",
@@ -4977,7 +5134,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/5a1e5c6df9322d70beabadbf4210354b.json",
@@ -5033,7 +5190,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a702f5ba3bb2c28a1252a114c6b48785.json",
@@ -5089,7 +5246,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/c999a43216d7cab7d21d30eb61a50bc5.json",
@@ -5145,7 +5302,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/69aa3bdea068dddcb15a5df95a575fd4.json",
@@ -5201,7 +5358,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ca64eb0226122c8abac032ce9ac2766c.json",
@@ -5257,7 +5414,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a077148b71125b5ad608d8f7720dae18.json",
@@ -5313,7 +5470,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/47bd6cd676e08dc3c18c1d83ccabb4b8.json",
@@ -5369,7 +5526,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/524a7a43aaa4feb91f8600a09435df29.json",
@@ -5425,7 +5582,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/e5849ef1eff7b9ad069d752c2c69a1c6.json",
@@ -5481,7 +5638,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ebef690f1a79b0da43774236fdf6d592.json",
@@ -5537,7 +5694,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/5ca9b6a69a1f66b4b15900a33f70bcbc.json",
@@ -5593,7 +5750,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/c788905cd39edba8c81c1889d1e3b741.json",
@@ -5649,7 +5806,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/6c60913146198b67ee76e399ac6e1ecb.json",
@@ -5705,7 +5862,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/048c786623563db9698a6b2c2c732df2.json",
@@ -5756,7 +5913,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/04c48ac8d23cf92bd3f06fd77786cf9f.json",
@@ -5806,7 +5963,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/00b01a357b4e785ce0d38a1fee0a738a.json",
@@ -5854,7 +6011,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/337b49ec6de703cbe6dd89540829c7bf.json",
@@ -5905,7 +6062,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/1c42c00c311f3af0a608862a12e1597a.json",
@@ -5956,7 +6113,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/90d24f487d64f21099c1b8fc3a94f682.json",
@@ -6012,7 +6169,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/b8796823fe2ab611264643e7eca36873.json",
@@ -6063,7 +6220,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d6958a13f620c57ffe24e680f415dea0.json",
@@ -6114,7 +6271,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/1f20a45d50bea188cc63ff72e93c1899.json",
@@ -6165,7 +6322,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/501a13a4cab76eda4b75599431d2a29f.json",
@@ -6216,7 +6373,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/90e8133d779c5b713ec265cdfac1cb3c.json",
@@ -6267,7 +6424,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/2ca0c2d15ff079a1afea9f96c057e450.json",
@@ -6322,7 +6479,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/2d08faebd44993c864a1200ba6fdde13.json",
@@ -6372,7 +6529,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/560d3ec0c49fd23f2214b7d9e8eaefc8.json",
@@ -6428,7 +6585,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/c7f43d00e85f33aacabdab7b6f27501d.json",
@@ -6483,7 +6640,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ad7cdd292dafd32feb8f1407163ddc26.json",
@@ -6533,7 +6690,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/214eb86743749bcaae4a058bc3bbab3b.json",
@@ -6584,7 +6741,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/be1c21ada90a9ffd757ac046e11538bd.json",
@@ -6635,7 +6792,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/212f62acfe488781c8446a340c562308.json",
@@ -6686,7 +6843,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/996e50dad91658ea39d8b9107288333d.json",
@@ -6737,7 +6894,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/8f4c741c0fc2f2faddfca0d52859eb97.json",
@@ -6788,7 +6945,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/e185cc679272053d566e282c1debfb18.json",
@@ -6844,7 +7001,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ab6917d41e66884bf639c5109a2f1626.json",
@@ -6895,7 +7052,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/0e17a62a289f14d395a5a2b53b506846.json",
@@ -6951,7 +7108,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/5b6939637eb53b2490d933980bb9ced0.json",
@@ -7002,7 +7159,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ead05e31640db94d9f7eeec963a0a85e.json",
@@ -7052,7 +7209,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ec19bef623097ef1517bfae38a439c3c.json",
@@ -7107,7 +7264,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/98e4788a46ab88d59eccf1729dbe8201.json",
@@ -7158,7 +7315,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/958325024ef47e7aa2cd8898355cccda.json",
@@ -7208,7 +7365,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/121a89114200755e118520c03321aa19.json",
@@ -7258,7 +7415,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/962ea9bb413f395fc249dd540b758b8c.json",
@@ -7308,7 +7465,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/e7808a44d8c90b915e365791bb0a3527.json",
@@ -7359,7 +7516,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/3baf7c196a654962c015c98301f90bb3.json",
@@ -7410,7 +7567,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a3d83a90c1b7f2ba81d79bfeb15c47cd.json",
@@ -7461,7 +7618,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/b575790900048527fcfcf276542471a6.json",
@@ -7512,7 +7669,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/45950e372d31e1637c18be75cfff91ce.json",
@@ -7562,7 +7719,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/880eaf48230800cd86aaeaec0f613b01.json",
@@ -7612,7 +7769,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a3e9ba8ffd55af620ede080d51e78166.json",
@@ -7663,7 +7820,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d3947b8e0c7f68fab75ea8e94e7d2f04.json",
@@ -7713,168 +7870,11 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
+        "lastSeenAt": "2026-12-28T06:51:00.284Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/659fd9c131291970a3d95d41e7cc4dfb.json",
         "pagePath": "jobs/remote/junior-ads-specialist-canonical/"
-      }
-    },
-    {
-      "id": "himalayas:siigo:https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto",
-      "slug": "aprendiz-de-comunicaciones-remoto-siigo",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:siigo:https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto",
-        "title": "Aprendiz de Comunicaciones / Remoto",
-        "company": "Siigo",
-        "logo": "https://cdn-images.himalayas.app/wsu5sa8mltz7dop4vtgppiacs1x5",
-        "summary": "¡Únete a Siigo y transforma vidas con nosotros! En Siigo nuestro propósito es transformar la vida de nuestro equipo, contadores y empresarios.",
-        "employmentType": "Internship",
-        "level": "Entry-level",
-        "salary": {
-          "min": 1750905,
-          "max": 1750905,
-          "currency": "COP",
-          "period": "monthly"
-        },
-        "eligibility": {
-          "label": "Colombia",
-          "worldwide": false,
-          "countries": "CO",
-          "openRegions": [],
-          "regions": [
-            "southAmerica"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-27T14:21:09.000Z",
-        "expiresAt": "2027-02-25T14:21:09.000Z",
-        "applicationUrl": "https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/siigo/jobs/aprendiz-de-comunicaciones-remoto",
-        "studentFit": {
-          "score": 83,
-          "reasons": [
-            "Student or entry-level language",
-            "Internship"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-27T18:07:01.387Z",
-        "descriptionPath": "data/jobs/remote/50107ecfd2b3e3a74fb8c969f69a02ee.json",
-        "pagePath": "jobs/remote/aprendiz-de-comunicaciones-remoto-siigo/"
-      }
-    },
-    {
-      "id": "himalayas:clear-demand:https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship",
-      "slug": "machine-learning-engineer-internship-clear-demand",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:clear-demand:https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship",
-        "title": "Machine Learning Engineer - Internship",
-        "company": "Clear Demand",
-        "logo": "https://cdn-images.himalayas.app/evhlba0izmvx9qup3ztqwb4a5beb",
-        "summary": "Job Summary: We're looking for a Machine Learning Engineer to join our dynamic team.",
-        "employmentType": "Internship",
-        "level": "Entry-level",
-        "salary": {
-          "min": 25000,
-          "max": 25000,
-          "currency": "INR",
-          "period": "monthly"
-        },
-        "eligibility": {
-          "label": "India",
-          "worldwide": false,
-          "countries": "IN",
-          "openRegions": [],
-          "regions": [
-            "asia"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-27T09:09:37.000Z",
-        "expiresAt": "2027-02-25T09:09:37.000Z",
-        "applicationUrl": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship",
-        "studentFit": {
-          "score": 83,
-          "reasons": [
-            "Student or entry-level language",
-            "Internship"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-27T18:07:01.387Z",
-        "descriptionPath": "data/jobs/remote/04773249741c2fb38f59a8dc7a5d5125.json",
-        "pagePath": "jobs/remote/machine-learning-engineer-internship-clear-demand/"
-      }
-    },
-    {
-      "id": "himalayas:par-servicios-integrales:https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
-      "slug": "aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst-par-servicios-integrales",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:par-servicios-integrales:https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
-        "title": "Aprendiz SENA de Seguridad y Salud en el Trabajo (SST)",
-        "company": "PAR Servicios Integrales",
-        "logo": "https://cdn-images.himalayas.app/1rqsypjvdhoz3dh6xdx1f2nm29ib",
-        "summary": "¡Impulsa tu futuro profesional con Par Servicios Integrales!",
-        "employmentType": "Internship",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Colombia",
-          "worldwide": false,
-          "countries": "CO",
-          "openRegions": [],
-          "regions": [
-            "southAmerica"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-27T03:19:01.000Z",
-        "expiresAt": "2027-02-25T03:19:00.000Z",
-        "applicationUrl": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
-        "studentFit": {
-          "score": 83,
-          "reasons": [
-            "Student or entry-level language",
-            "Internship"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-27T18:07:01.387Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-27T18:07:01.387Z",
-        "descriptionPath": "data/jobs/remote/bcbd315af75db383371557202edbcb63.json",
-        "pagePath": "jobs/remote/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst-par-servicios-integrales/"
       }
     },
     {
@@ -17551,186 +17551,6 @@
         "lastSeenAt": "2026-11-29T01:16:33.618Z",
         "descriptionPath": "data/jobs/remote/9b954860152ac4a0cf52f2eaabb2c96e.json",
         "pagePath": "jobs/remote/software-engineer-python-cloud-graduate-level-canonical/"
-      }
-    },
-    {
-      "id": "himalayas:micro1:https://himalayas.app/companies/micro1/jobs/cozi-specialist",
-      "slug": "cozi-specialist-micro1",
-      "closedAt": "2026-11-27T19:57:37.125Z",
-      "job": {
-        "id": "himalayas:micro1:https://himalayas.app/companies/micro1/jobs/cozi-specialist",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/micro1/jobs/cozi-specialist",
-        "title": "Cozi Specialist",
-        "company": "micro1",
-        "logo": "https://cdn-images.himalayas.app/91oa56akgt3qjqc1nh3uoruub40c",
-        "summary": "Role Title: Cozi Specialist Role Type: Contractor Location: Remote micro1 is engaging Cozi Specialists to contribute to a customer's project focused on advancing family organization and household management solutions.",
-        "employmentType": "Contract",
-        "level": "Entry-level",
-        "salary": {
-          "min": 70,
-          "max": 130,
-          "currency": "USD",
-          "period": "hourly"
-        },
-        "eligibility": {
-          "label": "Worldwide",
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia"
-          ],
-          "countries": [],
-          "confidence": "verified"
-        },
-        "timezoneRestrictions": [
-          -11,
-          -10,
-          -9.5,
-          -9,
-          -8,
-          -7,
-          -6,
-          -5,
-          -4,
-          -3.5,
-          -3,
-          -2,
-          -1,
-          0,
-          1,
-          2,
-          3,
-          3.5,
-          4,
-          4.5,
-          5,
-          5.5,
-          5.75,
-          6,
-          6.5,
-          7,
-          8,
-          8.75,
-          9,
-          9.5,
-          10,
-          10.5,
-          11,
-          12,
-          12.75,
-          13,
-          14
-        ],
-        "publishedAt": "2026-11-25T09:29:50.000Z",
-        "expiresAt": "2027-01-24T09:29:50.000Z",
-        "applicationUrl": "https://himalayas.app/companies/micro1/jobs/cozi-specialist?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/micro1/jobs/cozi-specialist",
-        "studentFit": {
-          "score": 65,
-          "reasons": [
-            "Student or entry-level language"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-11-27T10:52:15.621Z",
-        "descriptionPath": "data/jobs/remote/17ed4a78226a20056881c98f9f23604d.json",
-        "pagePath": "jobs/remote/cozi-specialist-micro1/"
-      }
-    },
-    {
-      "id": "himalayas:micro1:https://himalayas.app/companies/micro1/jobs/tripit-specialist",
-      "slug": "tripit-specialist-micro1",
-      "closedAt": "2026-11-27T19:57:37.125Z",
-      "job": {
-        "id": "himalayas:micro1:https://himalayas.app/companies/micro1/jobs/tripit-specialist",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/micro1/jobs/tripit-specialist",
-        "title": "TripIt Specialist",
-        "company": "micro1",
-        "logo": "https://cdn-images.himalayas.app/91oa56akgt3qjqc1nh3uoruub40c",
-        "summary": "Role Title: TripIt Specialist Role Type: Contractor Location: Remote micro1 is engaging experienced TripIt Specialists to contribute to a customer's travel-focused project.",
-        "employmentType": "Contract",
-        "level": "Entry-level",
-        "salary": {
-          "min": 70,
-          "max": 130,
-          "currency": "USD",
-          "period": "hourly"
-        },
-        "eligibility": {
-          "label": "Worldwide",
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia"
-          ],
-          "countries": [],
-          "confidence": "verified"
-        },
-        "timezoneRestrictions": [
-          -11,
-          -10,
-          -9.5,
-          -9,
-          -8,
-          -7,
-          -6,
-          -5,
-          -4,
-          -3.5,
-          -3,
-          -2,
-          -1,
-          0,
-          1,
-          2,
-          3,
-          3.5,
-          4,
-          4.5,
-          5,
-          5.5,
-          5.75,
-          6,
-          6.5,
-          7,
-          8,
-          8.75,
-          9,
-          9.5,
-          10,
-          10.5,
-          11,
-          12,
-          12.75,
-          13,
-          14
-        ],
-        "publishedAt": "2026-11-25T08:20:50.000Z",
-        "expiresAt": "2027-01-24T08:20:50.000Z",
-        "applicationUrl": "https://himalayas.app/companies/micro1/jobs/tripit-specialist?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/micro1/jobs/tripit-specialist",
-        "studentFit": {
-          "score": 65,
-          "reasons": [
-            "Student or entry-level language"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-11-27T10:52:15.621Z",
-        "descriptionPath": "data/jobs/remote/52151e3f14ee392e4e41e91f0c7a1382.json",
-        "pagePath": "jobs/remote/tripit-specialist-micro1/"
       }
     }
   ]

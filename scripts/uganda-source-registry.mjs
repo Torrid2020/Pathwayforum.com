@@ -287,6 +287,7 @@ const advertPages = {
  uetcl: '^/20\\d\\d/\\d\\d/\\d\\d/[^/]+',
  'nssf-uganda': '^/specials/featured-jobs/[^/]+',
  utb: '^/careers/[^/]+/?$',
+ 'platinum-credit': '^/careers/[^/]+/?$',
  uiri: '^/opportunities/careers/[^/]+/?$',
  ucaa: '^/(?!available)[^/]*(engineer|officer|manager|trainee|assistant|specialist|director|inspector|technician|accountant|auditor|controller|driver)[^/]*/?$',
  centenary: '^/cente-careers/[^/]+',

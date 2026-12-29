@@ -52,7 +52,7 @@ export async function mogoCards(s,{request:req=request}={}){
 export async function odooJobs(s,{request:req=request}={}){
  const list=await(await req(s.adapter)).text();
  const links=[...new Set([...list.matchAll(/href="(\/jobs\/[a-z0-9-]+-\d+)"/gi)].map(m=>m[1]))];
- if(!links.length&&!/Our Job Offers|open positions?|no (?:open )?(?:jobs|positions|vacanc)/i.test(strip(list)))throw Error('Odoo jobs page not recognised');
+ if(!links.length&&!/Our Job Offers|open positions?|no (?:open )?(?:jobs|positions|vacanc)|no open job opportunities/i.test(strip(list)))throw Error('Odoo jobs page not recognised');
  const origin=new URL(s.adapter).origin,out=[];
  for(const path of links.slice(0,20)){
   const url=origin+path,html=await(await req(url)).text();
@@ -60,7 +60,7 @@ export async function odooJobs(s,{request:req=request}={}){
   const title=strip(meta('title')||(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)||[])[1]||'');
   const page=strip(html.slice(Math.max(0,html.indexOf('id="wrap"')))),from=page.search(/Apply Now!?/i),text=from>=0?page.slice(from).replace(/^Apply Now!?\s*/i,''):page,body=text.split(/How can we help\?|Contact us anytime/)[0].replace(/\s*Apply Now!?\s*$/i,'').trim();
   if(!title)continue;
-  out.push({id:url,title,description:strip(body).slice(0,6000)||'Read the official advert for requirements and how to apply.',location:'Kampala, Uganda',publishedAt:meta('datePosted')||null,deadline:null,employmentType:'Full-time',sourceUrl:url,applicationUrl:origin+'/jobs/apply/'+path.split('/').pop()});
+  out.push({id:url,title,description:strip(body).slice(0,6000)||'Read the official advert for requirements and how to apply.',location:s.location||'Kampala, Uganda',publishedAt:meta('datePosted')||null,deadline:null,employmentType:'Full-time',sourceUrl:url,applicationUrl:origin+'/jobs/apply/'+path.split('/').pop()});
  }
  return out;
 }

@@ -301,6 +301,8 @@ const sourceSettings = {
  mildmay: {method:'mildmay', url:'https://careers.mildmay.or.ug/'},
  // NITA-U's job site (Kola careers) publishes open jobs as public JSON.
  'nita-u': {method:'kola'},
+ // Rakai Health Sciences Program runs an Odoo jobs page; its main base is in Kalisizo, Kyotera.
+ rhsp: {method:'odoo-jobs', adapter:'https://www.rhsp.org/jobs', location:'Kalisizo, Kyotera, Uganda'},
  'pearl-bank': {method:'pearl', adapter:undefined},
  // Careers page and news feed are both checked.
  ira: {method:'watch'},

@@ -65,7 +65,7 @@ export function parseAdvert(raw,link,{now=Date.now(),fromSlug=false,requireDate=
  const html=clean(raw),text=plain(html);
  const title=(fromSlug?slugTitle(link.url):titleOf(html,link.label)).replace(/,?\s*#\d{4,}.*$/,'');
  if(!title||NOT_A_JOB.test(title))return null;
- const closes=after(text,/closing date|closing at|deadline(?: for submission)?|applications? (?:close|should reach|must be received|must reach)|not later than|close of business|on or before|apply by/gi);
+ const closes=after(text,/closing date|closing at|deadline(?: for submission)?|applications? (?:close|should reach|must be received|must reach)|not later than|close of business|on or before|apply by|submit[^.]{0,80}?\bbefore\b/gi);
  const posted=after(text,/posted date|date of advert|date posted/gi)
   ||String(raw).match(/article:published_time["'][^>]*content=["'](20\d\d-\d\d-\d\d)/i)?.[1]
   ||String(raw).match(/"datePosted"\s*:\s*"(20\d\d-\d\d-\d\d)/)?.[1]

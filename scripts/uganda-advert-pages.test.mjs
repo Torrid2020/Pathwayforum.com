@@ -131,3 +131,11 @@ test('Kyambogo portal lists only open external adverts, with tidy titles',async(
   assert.equal(kyambogoTitle('LECTURER-MANAGEMENT AND/OR ENTREPRENEURSHIP-DEC-2026'),'Lecturer – Management and/or Entrepreneurship');
   await assert.rejects(fetchKyambogo({},{request:async()=>({json:async()=>({data:null})}),now}),/feed changed/);
 });
+test('reads a closing date written as "submit ... before" (UIRI style)',()=>{
+  const job=parseAdvert('<h1>Planning Officer</h1><p>Submit a cover letter, CV and academic documents before 17:00 hrs EAT on 27 January 2027.</p>',{url:'https://uiri.go.ug/opportunities/careers/planning-officer',label:'Planning Officer'},{now});
+  assert.equal(job.deadline,'2027-01-27T20:59:59.000Z');
+});
+test('a watched page with no news feed is still read',async()=>{
+  const records=await fetchWatched({url:'https://example.org/careers/'},{request:async()=>({text:async()=>'<main><p>There are no vacancies at the moment.</p></main>'}),feed:()=>Promise.reject(Error('No news feed')),now,pause:0});
+  assert.equal(records.length,0);assert.match(records.note,/no open positions|Careers page/);
+});

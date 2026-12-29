@@ -286,6 +286,8 @@ const advertPages = {
  makchs: '^/careers/[^/]+/?$',
  uetcl: '^/20\\d\\d/\\d\\d/\\d\\d/[^/]+',
  'nssf-uganda': '^/specials/featured-jobs/[^/]+',
+ utb: '^/careers/[^/]+/?$',
+ uiri: '^/opportunities/careers/[^/]+/?$',
  ucaa: '^/(?!available)[^/]*(engineer|officer|manager|trainee|assistant|specialist|director|inspector|technician|accountant|auditor|controller|driver)[^/]*/?$',
  centenary: '^/cente-careers/[^/]+',
  // UNICEF bars automated keyword searches, so its site map is read instead.
@@ -305,6 +307,21 @@ const sourceSettings = {
  avsi: {method:'avsi', url:'https://jobs.avsi.org/en/jobs'},
  // Heifer International's jobs are on Jobvite, like Mercy Corps'.
  heifer: {method:'jobvite', url:'https://jobs.jobvite.com/heifer/jobs'},
+ // UNESCO's SuccessFactors job site, searched for Uganda (like Plan International's).
+ // UN Women recruits on the same Oracle system as UNDP and UNFPA.
+ unwomen: {method:'oracle', adapter:'estm.fa.em2.oraclecloud.com/CX_1001', url:'https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001'},
+ utb: {listing:'https://utb.go.ug/jobs/'},
+ // Careers pages (and, where the site has one, its news feed) watched for new adverts.
+ 'posta-uganda': {method:'watch', adapter:'https://ugapost.co.ug/feed/'},
+ ubc: {method:'watch', adapter:'https://ubc.go.ug/feed/'},
+ rhu: {method:'watch', adapter:'https://www.rhu.or.ug/feed/'},
+ naro: {method:'watch', adapter:'https://naro.go.ug/feed/'},
+ uvri: {method:'watch'},
+ uhrc: {method:'watch'},
+ 'actionaid-uganda': {method:'watch'},
+ 'orient-bank': {method:'watch', adapter:'https://www.orient-bank.com/feed/'},
+ ugafode: {method:'watch'},
+ unesco: {method:'successfactors', url:'https://careers.unesco.org/search/?q=&locationsearch=Uganda'},
  // Rakai Health Sciences Program runs an Odoo jobs page; its main base is in Kalisizo, Kyotera.
  rhsp: {method:'odoo-jobs', adapter:'https://www.rhsp.org/jobs', location:'Kalisizo, Kyotera, Uganda'},
  'pearl-bank': {method:'pearl', adapter:undefined},

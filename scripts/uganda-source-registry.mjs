@@ -307,6 +307,8 @@ const sourceSettings = {
  // AVSI's job site lists jobs worldwide in a table; only Uganda rows are taken.
  avsi: {method:'avsi', url:'https://jobs.avsi.org/en/jobs'},
  // Heifer International's jobs are on Jobvite, like Mercy Corps'.
+ // Q-Sourcing (a recruitment agency) lists openings on Zoho Recruit; the list has no dates.
+ 'q-sourcing': {method:'zoho-recruit'},
  heifer: {method:'jobvite', url:'https://jobs.jobvite.com/heifer/jobs'},
  // UNESCO's SuccessFactors job site, searched for Uganda (like Plan International's).
  // UN Women recruits on the same Oracle system as UNDP and UNFPA.

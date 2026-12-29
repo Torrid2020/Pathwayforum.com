@@ -229,3 +229,30 @@ export function parseAvsiRows(html,base,{now=Date.now()}={}){
  return Object.assign(records,{recordsRead:rows.length,note:rows.length+' jobs listed worldwide; '+records.length+' open in Uganda.'});
 }
 export const fetchAvsi=(source,{request,now=Date.now()})=>readTable(source,request,html=>parseAvsiRows(html,source.url,{now}));
+
+// Zoho Recruit careers sites (such as Q-Sourcing's jobs.qsourcing.com) carry the list of
+// published openings as JSON in a hidden "jobs" field of the careers page. The list gives
+// title, city, country and job type, but no dates, so the jobs are listed undated and readers
+// confirm the deadline on the official advert. Only published, non-remote Uganda openings are kept.
+// Agency titles start with internal codes ("QSSU-SA-SENIOR ACCOUNTANT"); the codes are removed.
+export function zohoTitle(text){
+ const title=plain(text).replace(/^(?:[A-Z0-9]{2,6}\s*-\s*)+(?=[A-Z(][A-Za-z(])/,'').trim();
+ return title===title.toUpperCase()?title.toLowerCase().replace(/(^|[\s(/-])([a-z])/g,(m,a,b)=>a+b.toUpperCase()).replace(/\b(And|Or|Of|In|For|The|To)\b/g,w=>w.toLowerCase()).replace(/^./,c=>c.toUpperCase()).replace(/\b(Hr|Ict|It|Smp|Ugx|Mbs)\b/g,w=>w.toUpperCase()):title;
+}
+export function parseZohoJobs(html,base){
+ const field=String(html).match(/<input\b(?=[^>]*\bid\s*=\s*["']jobs["'])[^>]*\bvalue\s*=\s*"([^"]*)"/i)||String(html).match(/<input\b(?=[^>]*\bid\s*=\s*["']jobs["'])[^>]*\bvalue\s*=\s*'([^']*)'/i);
+ if(!field)throw Error('Zoho Recruit job list not found on the careers page');
+ let jobs;try{jobs=JSON.parse(he.decode(field[1]))}catch{throw Error('Zoho Recruit job list could not be read')}
+ if(!Array.isArray(jobs))throw Error('Zoho Recruit job list changed');
+ const origin=new URL(base).origin,records=[];
+ for(const job of jobs){
+  if(job?.Publish!==true||String(job.Remote_Job)==='true'||!/^uganda$/i.test(String(job.Country||'').trim())||!/^\d+$/.test(String(job.id)))continue;
+  const raw=job.Posting_Title||job.Job_Opening_Name,title=zohoTitle(raw||'');
+  if(!title)continue;
+  const slug=plain(raw).replace(/[^A-Za-z0-9]/g,'-').replace(/^-+|-+$/g,'');
+  const url=origin+'/jobs/Careers/'+job.id+'/'+slug,town=ugandaDistrict(plain(job.City||''));
+  records.push({id:String(job.id),title,location:town==='Uganda'?'Uganda':town+', Uganda',employmentType:job.Job_Type||undefined,deadline:null,publishedAt:null,description:readAdvert,sourceUrl:url,applicationUrl:url});
+ }
+ return Object.assign(records,{recordsRead:jobs.length,note:jobs.length+' openings in the careers list; '+records.length+' published for Uganda (no dates in the list).'});
+}
+export const fetchZohoRecruit=(source,{request})=>readTable(source,request,html=>parseZohoJobs(html,source.url));

@@ -297,6 +297,10 @@ const sourceSettings = {
  ucu: {method:'ucu'},
  // Kyambogo's job portal reads a public JSON feed; only external adverts are listed.
  kyambogo: {method:'kyambogo', url:'https://vacancy.kyu.ac.ug/'},
+ // Mildmay's own careers site lists each role as a card with its closing date.
+ mildmay: {method:'mildmay', url:'https://careers.mildmay.or.ug/'},
+ // NITA-U's job site (Kola careers) publishes open jobs as public JSON.
+ 'nita-u': {method:'kola'},
  'pearl-bank': {method:'pearl', adapter:undefined},
  // Careers page and news feed are both checked.
  ira: {method:'watch'},

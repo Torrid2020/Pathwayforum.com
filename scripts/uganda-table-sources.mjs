@@ -147,3 +147,62 @@ export async function fetchAvature(source,{request,limit=15}){
  }
  return Object.assign(records,{recordsRead:list.length,note:'Search results read; '+records.length+' Uganda adverts opened.'});
 }
+
+// Mildmay Uganda's careers site lists each open role as a card: title, job type, a
+// "Closes 30 Dec 2026" tag and a link to the role's own page (?job=N). The listing gives
+// the closing date; each role's page is opened for its description (up to 15, with a pause).
+export function parseMildmayCards(html,base,{now=Date.now()}={}){
+ const cards=[...clean(html).matchAll(/<article\b[^>]*class\s*=\s*["'][^"']*\brcard\b[^"']*["'][^>]*>([\s\S]*?)<\/article>/gi)];
+ if(!cards.length){
+  if(/no (?:open |current )*(?:positions|roles|vacancies|jobs)/i.test(plain(html)))return Object.assign([],{recordsRead:0,note:'Official careers page reports no open positions.'});
+  throw Error('Mildmay careers cards not recognised');
+ }
+ const records=[];
+ for(const [,card]of cards){
+  const title=plain(card.match(/<h2\b[^>]*>([\s\S]*?)<\/h2>/i)?.[1]);
+  const href=card.match(/<a\b[^>]*href\s*=\s*["']([^"']*\?job=\d+)["']/i)?.[1];
+  const url=href&&absolute(href,base),closes=firstDate(plain(card).match(/closes?\s+(.{0,40})/i)?.[1]||'');
+  if(!title||!url||!closes)continue;
+  const deadline=endOfDay(closes);
+  if(Date.parse(deadline)<=now)continue;
+  const type=plain(card.match(/<div\b[^>]*class\s*=\s*["']tags["'][^>]*>\s*<span>([\s\S]*?)<\/span>/i)?.[1]);
+  records.push({id:url,title,location:'Uganda',employmentType:type||undefined,deadline,publishedAt:null,description:readAdvert,sourceUrl:url,applicationUrl:url});
+ }
+ return Object.assign(records,{recordsRead:cards.length,note:cards.length+' roles listed; '+records.length+' still open.'});
+}
+export async function fetchMildmay(source,{request,now=Date.now(),pause=1000}){
+ const records=await readTable(source,request,html=>parseMildmayCards(html,source.url,{now}));
+ for(const record of records.slice(0,15)){
+  await new Promise(resolve=>setTimeout(resolve,pause));
+  try{
+   const page=clean(await(await request(record.sourceUrl)).text());
+   const body=page.match(/<div\b[^>]*class\s*=\s*["']rich["'][^>]*>([\s\S]*?)<\/div>/i)?.[1];
+   if(body&&plain(body).length>80)record.description=body;
+  }catch{}
+ }
+ return records;
+}
+
+// "Kola careers" job sites (such as NITA-U's hr.nita.go.ug) publish open jobs as public JSON.
+// Each job has its own page at /jobs/<id>. Only public, open jobs with a future closing date are listed.
+export async function fetchKola(source,{request,now=Date.now()}){
+ const origin=new URL(source.url).origin;
+ const list=await(await request(origin+'/api/jobs?status=open',{headers:{Accept:'application/json'}})).json();
+ if(!Array.isArray(list))throw Error('Kola jobs feed changed: no list of jobs');
+ const records=[];
+ for(const job of list){
+  if(job?.status!=='open'||(job.visibility&&job.visibility!=='public')||!job.title||!/^\d+$/.test(String(job.id)))continue;
+  const closes=String(job.closing_date||'').match(/^(20\d\d-\d\d-\d\d)/)?.[1];
+  if(!closes)continue;
+  const deadline=endOfDay(closes);
+  if(Date.parse(deadline)<=now)continue;
+  const url=origin+'/jobs/'+job.id,type=String(job.type||'').replace(/[_-]+/g,' ').replace(/^./,c=>c.toUpperCase());
+  const section=(label,value)=>value?'<h3>'+label+'</h3>'+(/<[a-z]/i.test(value)?value:'<p>'+he.encode(String(value))+'</p>'):'';
+  const description=[section('Job purpose',job.job_purpose),section('Key accountabilities',job.key_accountabilities),section('Education',job.minimum_requirements_education),
+   section('Experience',job.minimum_requirements_experience),section('Technical competencies',job.minimum_requirements_technical_competencies),section('Behavioural competencies',job.behavioural_competencies)].join('');
+  records.push({id:String(job.id),title:plain(job.title),location:job.location?plain(job.location):'Kampala, Uganda',employmentType:type||undefined,deadline,
+   publishedAt:Number.isFinite(Date.parse(job.created_at))?new Date(job.created_at).toISOString():null,experience:job.minimum_requirements_experience?plain(job.minimum_requirements_experience).slice(0,200):undefined,
+   description:description||readAdvert,sourceUrl:url,applicationUrl:url});
+ }
+ return Object.assign(records,{recordsRead:list.length,note:'Official jobs feed read; '+records.length+' open.'});
+}

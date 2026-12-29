@@ -12,13 +12,13 @@
   "lastSupplied": "2026-12-09"
  },
  "totalenergies": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "stanbic": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "finca": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "brac-bank": {
   "lastSupplied": "2026-12-04"
@@ -28,22 +28,22 @@
   "failingSince": "2026-12-28T22:58:02.815Z"
  },
  "givedirectly": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "one-acre-fund": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "brac-international": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "nrc": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "plan": {
   "lastSupplied": "2026-12-11"
  },
  "unicef": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "wfp": {
   "lastSupplied": "2026-12-11"
@@ -53,19 +53,20 @@
   "failingSince": "2026-12-27T06:27:55.078Z"
  },
  "diageo": {
-  "lastSupplied": "2026-10-30"
+  "lastSupplied": "2026-10-30",
+  "failingSince": "2026-12-29T07:40:04.205Z"
  },
  "path": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "educate": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "jumia": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "m-kopa": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "wateraid": {
   "lastSupplied": "2026-11-25"
@@ -75,16 +76,16 @@
   "failingSince": "2026-12-20T10:34:01.130Z"
  },
  "sunking": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "laterite": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "vivo-energy": {
   "lastSupplied": "2026-11-25"
  },
  "kakira": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "eadb": {
   "lastSupplied": "2026-12-18"
@@ -104,60 +105,60 @@
   "lastSupplied": "2026-12-22"
  },
  "ucc": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "raising-the-village": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "ursb": {
   "lastSupplied": "2026-12-21"
  },
  "idi": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "red-cross": {
   "lastSupplied": "2026-12-21"
  },
  "ucu": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "jcrc": {
   "lastSupplied": "2026-12-18"
  },
  "village-enterprise": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "opportunity-bank": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "crs": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "unfpa": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "uedcl": {
   "lastSupplied": "2026-12-24"
  },
  "savanna": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "deloitte": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "thinkwell": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "cellulant": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "ecobank-uganda": {
   "lastSupplied": "2026-12-22"
  },
  "mogo-uganda": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  },
  "reliefweb": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-29"
  }
 }

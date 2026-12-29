@@ -81,3 +81,17 @@ See reports/uganda-employer-expansion-2026-11-03.md for the measured counts, off
 
 By James's decision (December 2026), open Uganda job pages are visible to Google and carry schema.org JobPosting markup (`scripts/job-structured-data.mjs`) when all of these hold: the source is an official employer feed or an employer-reviewed submission, the stored full description exists, and the advert has a published date. The full description is then written into the page HTML, as Google requires the marked-up description to be readable on the page. Every other Uganda page (ReliefWeb copies, adverts without a stored description, closed adverts) stays noindex with no markup. Closed adverts lose their markup at the next sync, and `validThrough` carries the deadline in between. `sitemap.xml` lists exactly the pages that are not noindex and is refreshed by the Uganda workflow.
 
+
+## December 29, 2026: more browse-only employers read automatically
+
+At James's request ("I need collectors to be running to collect job roles"), these employers moved from browse-only to automatic collection. Each checks robots.txt first; none uses a sign-in, a bot check or a blocked address.
+
+- Kyambogo University: the public JSON feed behind vacancy.kyu.ac.ug. Only EXTERNAL JOB adverts are listed; INTERNAL JOB adverts are for current staff. The portal has no page per advert, so Apply goes to the portal.
+- Mildmay Uganda: role cards on careers.mildmay.or.ug (closing date on the card, description from the role page).
+- NITA-U: public JSON of its Kola careers site (hr.nita.go.ug/api/jobs?status=open), with a page per job.
+- Q-Sourcing: the published-openings list in its Zoho Recruit careers page. The list has no dates, so these jobs are undated and applicants confirm the deadline on the advert. Agency reference codes are removed from titles.
+- AVSI (Uganda rows of its jobs table), Heifer (Jobvite, as Mercy Corps), UN Women (Oracle, as UNDP), UNESCO (SuccessFactors search for Uganda, as Plan), RHSP (Odoo jobs page, as UCC).
+- Advert pages with a closing date: Uganda Tourism Board, UIRI, Platinum Credit. Adverts saying "submit ... before <date>" are read as closing dates.
+- Watched careers pages (and news feed where the site has one): Posta Uganda, UBC, RHU, NARO, UVRI, UHRC, ActionAid Uganda, Orient Bank, UGAFODE.
+
+Left browse-only, with reasons: Workday sites refuse GitHub's runners (Absa, IRC, and the existing UNHCR, World Vision, Diageo, PATH, FHI 360); DRC refuses automated readers; sign-in needed (UNOC portal, FAO); SmartRecruiters' public API is barred by its robots.txt for new sources (PSI, EGPAF); script-only searches or vendor portals without a readable list (Standard Chartered, WHO, Pathfinder, Medical Teams, Malaria Consortium, CCBA, Liquid, FCDO/UK High Commission, NWSC, Umeme, Bank of Uganda); the Public Service Commission portal returned 502 on Dec 29; the rest show no open adverts or only undated PDFs or email instructions.

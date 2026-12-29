@@ -206,3 +206,26 @@ export async function fetchKola(source,{request,now=Date.now()}){
  }
  return Object.assign(records,{recordsRead:list.length,note:'Official jobs feed read; '+records.length+' open.'});
 }
+
+// AVSI's job site lists every open job as a table row: title link, city, country and
+// "Deadline 31.12.2026". Only rows whose country is Uganda are listed.
+export function parseAvsiRows(html,base,{now=Date.now()}={}){
+ const rows=[...clean(html).matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map(m=>m[1]).filter(row=>/href\s*=\s*["'][^"']*\/jobs\/V-\d+/i.test(row));
+ if(!rows.length){
+  if(/no (?:open |current )*(?:positions|vacancies|jobs)|0 jobs/i.test(plain(html)))return Object.assign([],{recordsRead:0,note:'Official job site reports no open positions.'});
+  throw Error('AVSI job table not recognised');
+ }
+ const records=[];
+ for(const row of rows){
+  const cells=[...row.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map(c=>plain(c[1]));
+  const href=row.match(/href\s*=\s*["']([^"']*\/jobs\/V-\d+)["']/i)[1],url=absolute(href,base);
+  const country=cells[2]||'',city=cells[1]||'',date=plain(row).match(/deadline\s*(\d{1,2})\.(\d{1,2})\.(20\d\d)/i);
+  if(!/^uganda$/i.test(country.trim())||!url||!date||!cells[0])continue;
+  const deadline=endOfDay(date[3]+'-'+date[2].padStart(2,'0')+'-'+date[1].padStart(2,'0'));
+  if(!Number.isFinite(Date.parse(deadline))||Date.parse(deadline)<=now)continue;
+  const town=ugandaDistrict(city);
+  records.push({id:url,title:cells[0],location:town==='Uganda'?'Uganda':town+', Uganda',deadline,publishedAt:null,description:readAdvert,sourceUrl:url,applicationUrl:url});
+ }
+ return Object.assign(records,{recordsRead:rows.length,note:rows.length+' jobs listed worldwide; '+records.length+' open in Uganda.'});
+}
+export const fetchAvsi=(source,{request,now=Date.now()})=>readTable(source,request,html=>parseAvsiRows(html,source.url,{now}));

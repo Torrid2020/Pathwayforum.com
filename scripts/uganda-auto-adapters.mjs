@@ -49,7 +49,8 @@ export async function fetchAutomatic(s,io){const {request,json,strip,structuredJ
   for(const j of records){const detail=await(await request(j.sourceUrl)).text();j.description=strip(detail.match(/<h1[^>]*>[\s\S]*?(?=<h2[^>]*>\s*Info|<footer)/i)?.[0]||detail);j.location=strip(detail.match(/Workplace\s*<[^>]*>([\s\S]*?)<\//i)?.[1]||j.location)+', Uganda'}
   return records;
  }
- const selectors={jobvite:/\/prosperglobal\/job\//,successfactors:/\/job\//,icims:/\/jobs\/\d+\/.+\/job/,pageup:/\/en-us\/job\/\d+\//,trakstar:/\/jobs\/fk[\w]+\//};
+ const board=new URL(s.url).pathname.split('/')[1]||'';
+ const selectors={jobvite:new RegExp('^/'+board.replace(/[^\w-]/g,'')+'/job/'),successfactors:/\/job\//,icims:/\/jobs\/\d+\/.+\/job/,pageup:/\/en-us\/job\/\d+\//,trakstar:/\/jobs\/fk[\w]+\//};
  const pattern=selectors[s.method];if(!pattern)throw Error('Unsupported adapter '+s.method);
  const all=[...new Map(linksFrom(html,r.url).filter(l=>pattern.test(new URL(l.url).pathname)).map(l=>[l.url,l])).values()];
  if(!all.length){if(/no (?:matching |current |open )?(?:jobs|vacancies|positions|results)|0 results|there are currently no/i.test(strip(html)))return[];throw Error('Recruitment listing markup not recognised')}

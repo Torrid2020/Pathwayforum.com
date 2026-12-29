@@ -301,6 +301,10 @@ const sourceSettings = {
  mildmay: {method:'mildmay', url:'https://careers.mildmay.or.ug/'},
  // NITA-U's job site (Kola careers) publishes open jobs as public JSON.
  'nita-u': {method:'kola'},
+ // AVSI's job site lists jobs worldwide in a table; only Uganda rows are taken.
+ avsi: {method:'avsi', url:'https://jobs.avsi.org/en/jobs'},
+ // Heifer International's jobs are on Jobvite, like Mercy Corps'.
+ heifer: {method:'jobvite', url:'https://jobs.jobvite.com/heifer/jobs'},
  // Rakai Health Sciences Program runs an Odoo jobs page; its main base is in Kalisizo, Kyotera.
  rhsp: {method:'odoo-jobs', adapter:'https://www.rhsp.org/jobs', location:'Kalisizo, Kyotera, Uganda'},
  'pearl-bank': {method:'pearl', adapter:undefined},

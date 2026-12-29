@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {advertLinks,parseAdvert,fetchAdvertPages,firstDate,fetchUcu,fetchPearl,watchLinks,parsePdf,fetchWatched} from './uganda-advert-pages.mjs';
+import {advertLinks,parseAdvert,fetchAdvertPages,firstDate,fetchUcu,fetchKyambogo,kyambogoTitle,fetchPearl,watchLinks,parsePdf,fetchWatched} from './uganda-advert-pages.mjs';
 import {stampFirstSeen} from './uganda-first-seen.mjs';
 const now=Date.parse('2026-12-17T00:00:00Z');
 const page=body=>'<html><h1>Finance Officer</h1><body>'+body+'</body></html>';
@@ -115,4 +115,19 @@ test('Savanna Fibre adverts come from its job openings feed, recent or still ope
  assert.equal(jobs[1].deadline,'2027-01-10T20:59:59.000Z');
  assert.equal(jobs.recordsRead,4);
  await assert.rejects(fetchWpJobOpenings(savanna,{request:async()=>({json:async()=>({code:'rest_no_route'})})}),/feed changed/);
+});
+test('Kyambogo portal lists only open external adverts, with tidy titles',async()=>{
+  const type=v=>({id:'1',metadata_value:v}),published={id:'854',metadata_value:'PUBLISHED'};
+  const rows=[
+   {id:'412',job_position_name:'SENIOR TECHNICIAN (SIGN LANGUAGE)-DEC 2026',job_position_description:'<p>The Senior Technician will be responsible to the Chief Technician</p>',job_position_requirements:'<p>Must have a minimum working experience of three (3) years.</p>',vacancies:1,posting_date:'2026-12-28T03:00:00.000Z',closing_date:new Date(now+30*86400000).toISOString(),job_position_type:type('EXTERNAL JOB'),job_position_status:published,employment_type:type('PERMANENT')},
+   {id:'400',job_position_name:'OFFICE ATTENDANT -DEC-2026',job_position_description:'<p>Staff only</p>',vacancies:8,closing_date:new Date(now+10*86400000).toISOString(),job_position_type:type('INTERNAL JOB'),job_position_status:published},
+   {id:'300',job_position_name:'LECTURER-ECONOMICS-JUN-2026',closing_date:new Date(now-86400000).toISOString(),job_position_type:type('EXTERNAL JOB'),job_position_status:published},
+   {id:'301',job_position_name:'DRAFT',closing_date:new Date(now+86400000).toISOString(),job_position_type:type('EXTERNAL JOB'),job_position_status:type('DRAFT')}
+  ];
+  const records=await fetchKyambogo({url:'https://vacancy.kyu.ac.ug/'},{request:async()=>({json:async()=>({server:{status:true},data:rows})}),now});
+  assert.deepEqual(records.map(r=>[r.id,r.title,r.location,r.employmentType]),[['412','Senior Technician (Sign Language)','Kyambogo, Kampala, Uganda','Permanent']]);
+  assert.equal(records[0].applicationUrl,'https://vacancy.kyu.ac.ug/');
+  assert.equal(records.recordsRead,4);assert.match(records.note,/1 internal staff-only/);
+  assert.equal(kyambogoTitle('LECTURER-MANAGEMENT AND/OR ENTREPRENEURSHIP-DEC-2026'),'Lecturer – Management and/or Entrepreneurship');
+  await assert.rejects(fetchKyambogo({},{request:async()=>({json:async()=>({data:null})}),now}),/feed changed/);
 });

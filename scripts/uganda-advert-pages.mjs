@@ -200,3 +200,31 @@ export async function fetchWpJobOpenings(source,{request,now=Date.now()}){
  }
  return Object.assign(records,{recordsRead:data.length,note:data.length+' adverts read; '+records.length+' still open or posted in the last 30 days.'});
 }
+
+// Kyambogo University's online job portal (vacancy.kyu.ac.ug) loads its running adverts
+// from a public JSON feed. Only adverts marked EXTERNAL JOB are listed: INTERNAL JOB
+// adverts are open to current Kyambogo staff only. The portal has no page per advert,
+// so readers are sent to the portal, where every running advert is listed and applied for.
+const KYU_PORTAL='https://vacancy.kyu.ac.ug/';
+const titleCase=t=>t===t.toUpperCase()?t.toLowerCase().replace(/(^|[\s(/-])([a-z])/g,(m,a,b)=>a+b.toUpperCase()).replace(/\b(And|Or|Of|In|For|The)\b/g,w=>w.toLowerCase()).replace(/^./,c=>c.toUpperCase()):t;
+export function kyambogoTitle(name){
+ return titleCase(plain(name).replace(/\s*-\s*(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*[\s-]*20\d\d\s*$/i,'').replace(/\s*-\s*/g,' - ').replace(/\(\s*/g,' (').replace(/\s+/g,' ').trim())
+  .replace(/ - /g,' – ');
+}
+export async function fetchKyambogo(source,{request,now=Date.now()}){
+ const body=await(await request('https://vacancy.kyu.ac.ug/api/v1/human-resource/landing-page')).json();
+ const rows=body?.data;
+ if(!Array.isArray(rows))throw Error('Kyambogo vacancy feed changed: no list of adverts');
+ const kind=row=>String(row?.job_position_type?.metadata_value||'').toUpperCase();
+ const records=rows.filter(v=>kind(v)==='EXTERNAL JOB'&&String(v?.job_position_status?.metadata_value||'').toUpperCase()==='PUBLISHED'&&v.job_position_name&&Date.parse(v.closing_date)>now)
+  .map(v=>{
+   const description=[v.job_position_description,v.job_position_responsibility,v.job_position_requirements].filter(Boolean).join('');
+   const count=Number(v.vacancies)>1?'<p>Number of posts: '+Number(v.vacancies)+'</p>':'';
+   return {id:String(v.id),title:kyambogoTitle(v.job_position_name),location:'Kyambogo, Kampala, Uganda',
+    employmentType:v.employment_type?.metadata_value?titleCase(String(v.employment_type.metadata_value)):undefined,
+    deadline:new Date(Date.parse(v.closing_date)).toISOString(),publishedAt:Number.isFinite(Date.parse(v.posting_date))?new Date(Date.parse(v.posting_date)).toISOString():null,
+    description:count+description,sourceUrl:KYU_PORTAL,applicationUrl:KYU_PORTAL};
+  });
+ const internal=rows.filter(v=>kind(v)==='INTERNAL JOB').length;
+ return Object.assign(records,{recordsRead:rows.length,note:'Official vacancy portal read; '+records.length+' external adverts open'+(internal?'; '+internal+' internal staff-only adverts not listed':'')+'.'});
+}

@@ -295,6 +295,8 @@ const sourceSettings = {
  centenary: {url:'https://www.centenarybank.co.ug/cente-careers', slugTitle:true},
  unicef: {url:'https://jobs.unicef.org/jobs/search', listing:'https://jobs.unicef.org/sitemap.xml', pause:5000},
  ucu: {method:'ucu'},
+ // Kyambogo's job portal reads a public JSON feed; only external adverts are listed.
+ kyambogo: {method:'kyambogo', url:'https://vacancy.kyu.ac.ug/'},
  'pearl-bank': {method:'pearl', adapter:undefined},
  // Careers page and news feed are both checked.
  ira: {method:'watch'},

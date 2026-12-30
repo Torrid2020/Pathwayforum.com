@@ -89,7 +89,7 @@ export async function readConfirmToken(env, token, now = Date.now()) {
   if (!same) throw new FormError(400, 'This confirmation link is not valid. Please sign up again.');
   let data; try { data = JSON.parse(new TextDecoder().decode(fromB64url(body))); } catch { throw new FormError(400, 'This confirmation link is not valid. Please sign up again.'); }
   if (!data || typeof data.x !== 'number' || data.x * 1000 < now) throw new FormError(410, 'This confirmation link has expired. Please sign up again on pathwayforum.com.');
-  return validate('newsletter', { email: data.e, firstName: data.f });
+  return { ...validate('newsletter', { email: data.e, firstName: data.f }), issuedAt: (data.x - CONFIRM_DAYS * 86400) * 1000 };
 }
 
 const lines = (kind, data) => KINDS[kind].fields.map(([key, label]) => label + ': ' + (data[key] || 'Not provided')).join('\n');
@@ -150,6 +150,10 @@ export async function verifyHuman(env, fetchImpl, token, ip) {
 async function confirmNewsletter(env, fetchImpl, token) {
   const data = await readConfirmToken(env, token);
   const listId = await ensureList(env, fetchImpl);
+  // The same link pressed again (or opened on a second device) must not send another welcome. If Brevo shows the
+  // person on the list and their record changed after this link was made, this link was already used.
+  const known = await brevo(env, fetchImpl, '/contacts/' + encodeURIComponent(data.email), null, 'GET');
+  if (known.ok && (known.data.listIds || []).includes(listId) && Date.parse(known.data.modifiedAt) >= data.issuedAt) return json(200, { ok: true, email: data.email, already: true });
   const added = await brevo(env, fetchImpl, '/contacts', { email: data.email, listIds: [listId], updateEnabled: true, ...(data.firstName ? { attributes: { FIRSTNAME: data.firstName } } : {}) });
   if (!added.ok && added.status !== 204) throw new FormError(502, 'Confirming did not go through. Please try again in a moment.');
   const mail = compose('newsletter', data);

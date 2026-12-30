@@ -6,12 +6,13 @@ const ENV = { BREVO_API_KEY: 'test-key', TURNSTILE_SECRET: 'test-secret', BREVO_
 const ORIGIN = 'https://pathwayforum.com';
 
 // A pretend Cloudflare + Brevo that records every call.
-function network({ human = true, brevoOk = true } = {}) {
+function network({ human = true, brevoOk = true, contact = null } = {}) {
   const calls = [];
   const fetchImpl = async (url, init = {}) => {
     const body = init.body instanceof URLSearchParams ? Object.fromEntries(init.body) : init.body ? JSON.parse(init.body) : null;
     calls.push({ url, method: init.method, body, headers: init.headers });
     if (url.includes('turnstile')) return { ok: true, json: async () => ({ success: human }) };
+    if (init.method === 'GET' && /\/contacts\/[^/?]+$/.test(url)) return contact ? { ok: true, status: 200, text: async () => JSON.stringify(contact) } : { ok: false, status: 404, text: async () => '{}' };
     return { ok: brevoOk, status: brevoOk ? 201 : 400, text: async () => '{}' };
   };
   return { calls, fetchImpl };
@@ -66,6 +67,16 @@ test('newsletter confirm: the link adds the person to the list, tells the inbox 
   assert.match(welcome.textContent, /^Hi Nena,/);
   assert.match(welcome.textContent, /confirmed/);
   assert.match(welcome.textContent, /unsubscribe/i);
+});
+
+test('newsletter confirm: pressing the same link again sends no second welcome, but a new sign-up later still does', async () => {
+  const token = await makeConfirmToken(ENV, { email: 'sam@example.com' });
+  const again = await run({ kind: 'newsletter-confirm', token }, network({ contact: { listIds: [7], modifiedAt: new Date(Date.now() + 1000).toISOString() } }));
+  assert.equal(again.status, 200); assert.equal(again.body.already, true);
+  assert.equal(mails(again.calls).length, 0);
+  assert.equal(again.calls.filter(c => c.method === 'POST').length, 0);
+  const older = await run({ kind: 'newsletter-confirm', token }, network({ contact: { listIds: [7], modifiedAt: '2026-12-01T00:00:00Z' } }));
+  assert.equal(mails(older.calls).length, 2, 'an old subscriber who signs up again is welcomed, as before');
 });
 
 test('newsletter confirm: a changed, cut, foreign or expired link adds nobody', async () => {

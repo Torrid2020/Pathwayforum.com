@@ -31,3 +31,10 @@ test('pages with a sign-up box load the newsletter script; contact, report and p
   }
   for (const page of ['contact.html', 'report-job.html', 'privacy.html']) assert.doesNotMatch(await fs.readFile(path.join(root, page), 'utf8'), /data-newsletter|newsletter\.mjs/, page);
 });
+
+test('the confirmation page is not indexed and loads its script', async () => {
+  const html = await fs.readFile(path.join(root, 'newsletter-confirm.html'), 'utf8');
+  assert.match(html, /<meta name="robots" content="noindex">/);
+  assert.match(html, /id="confirm-button"/);
+  assert.ok(html.includes('<script type="module" src="/assets/newsletter-confirm.mjs"></script>'));
+});

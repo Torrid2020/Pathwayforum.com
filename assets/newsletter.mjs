@@ -1,8 +1,26 @@
 // The email newsletter sign-up, shared by every page that offers it.
 // A page adds an empty <div data-newsletter></div> (or data-newsletter="form-only" where the page already
 // has its own heading) and loads this module. The form sends through forms.mjs to the site's form service,
-// which adds the person to the Brevo newsletter list. First name is optional; email is required.
+// which emails the person a link to confirm. They join the Brevo newsletter list only after confirming.
+// Before sending, the form checks the address for common typing mistakes (emailTypo) and asks the
+// person to fix it, or to press Subscribe again to keep it as typed. First name is optional; email is required.
 import { sendForm, attachHumanCheck, fixableMessage } from './forms.mjs';
+import { emailTypo } from './email-typos.mjs';
+
+export const SENT_MESSAGE = 'Almost done. We sent a link to {email}. Open it to confirm your sign-up. If it does not arrive in a few minutes, check your Spam or Promotions folder.';
+
+// Shows the typo warning in the note, with a button that puts the suggested address in the box.
+function showTypo(note, input, typo) {
+  note.textContent = 'Please check your email address. ' + typo.message + ' ';
+  if (typo.suggestion) {
+    const use = document.createElement('button');
+    use.type = 'button'; use.className = 'link-button';
+    use.textContent = 'Use ' + typo.suggestion;
+    use.addEventListener('click', () => { input.value = typo.suggestion; note.textContent = 'Address updated. Press Subscribe to continue.'; input.focus(); });
+    note.append('Did you mean ', use, '? ');
+  }
+  note.append('If your address is right as typed, press Subscribe again.');
+}
 
 export const WHATSAPP_URL = 'https://chat.whatsapp.com/LSOORCNih13GDiMtwgfoce';
 const PRIVACY_URL = new URL('../privacy.html', import.meta.url).pathname;
@@ -36,15 +54,20 @@ export function mountNewsletter(box) {
   const form = box.querySelector('form');
   const note = box.querySelector('.form-note');
   const check = attachHumanCheck(form);
+  const emailInput = form.querySelector('input[type=email]');
+  let keptAsTyped = '';
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (!form.reportValidity()) return;
     const data = Object.fromEntries(new FormData(form));
+    data.EMAIL = String(data.EMAIL || '').trim();
+    const typo = emailTypo(data.EMAIL);
+    if (typo && keptAsTyped !== data.EMAIL) { keptAsTyped = data.EMAIL; showTypo(note, emailInput, typo); emailInput.focus(); return; }
     const button = form.querySelector('button');
     button.disabled = true; note.textContent = 'Signing you up…';
     const result = await sendForm({ kind: 'newsletter', data: { firstName: data.FIRSTNAME || '', email: data.EMAIL }, honeypot: data.botcheck, token: await check.getToken() });
     check.reset(); button.disabled = false;
-    if (result.ok) { form.reset(); note.textContent = 'Thank you. You are on the list for deadline reminders and job updates.'; }
+    if (result.ok) { form.reset(); keptAsTyped = ''; note.textContent = SENT_MESSAGE.replace('{email}', data.EMAIL); }
     else note.textContent = fixableMessage(result) || 'Sorry, sign-up did not go through. Please try again, or join the Pathway Forum WhatsApp group.';
   });
   return form;

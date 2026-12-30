@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { handleForm, validate, compose, FormError } from '../server/forms-core.mjs';
+import { handleForm, validate, compose, FormError, makeConfirmToken, readConfirmToken } from '../server/forms-core.mjs';
 
 const ENV = { BREVO_API_KEY: 'test-key', TURNSTILE_SECRET: 'test-secret', BREVO_LIST_ID: '7' };
 const ORIGIN = 'https://pathwayforum.com';
@@ -35,25 +35,60 @@ test('contact form: inbox gets the message with the visitor as reply-to, and the
   assert.equal(calls.find(c => c.url.endsWith('/smtp/email')).headers['api-key'], 'test-key');
 });
 
-test('newsletter: adds the person to the list, tells the inbox, thanks the subscriber', async () => {
-  const { status, calls } = await run({ kind: 'newsletter', token: 't', data: { email: 'sam@example.com' } });
-  assert.equal(status, 200);
-  const add = calls.find(c => c.url.endsWith('/contacts'));
-  assert.deepEqual(add.body, { email: 'sam@example.com', listIds: [7], updateEnabled: true });
-  const [inbox, thanks] = mails(calls);
-  assert.equal(inbox.to[0].email, 'info@pathwayforum.com');
-  assert.equal(thanks.to[0].email, 'sam@example.com');
-  assert.match(thanks.textContent, /unsubscribe/i);
+const linkIn = text => text.match(/https:\/\/pathwayforum\.com\/newsletter-confirm#t=(\S+)/)?.[1];
+
+test('newsletter sign-up: only a confirmation email goes out; nobody is added to the list yet', async () => {
+  const { status, body, calls } = await run({ kind: 'newsletter', token: 't', data: { email: 'sam@example.com' } });
+  assert.equal(status, 200); assert.equal(body.confirm, true);
+  assert.equal(calls.filter(c => c.url.includes('/contacts')).length, 0);
+  const sent = mails(calls);
+  assert.equal(sent.length, 1);
+  assert.equal(sent[0].to[0].email, 'sam@example.com');
+  assert.match(sent[0].subject, /confirm/i);
+  assert.ok(linkIn(sent[0].textContent), 'the email carries a confirmation link');
+  assert.match(sent[0].textContent, /did not sign up, ignore this email/);
 });
 
-test('newsletter: an optional first name is saved to Brevo and used in the welcome email', async () => {
-  const { status, calls } = await run({ kind: 'newsletter', token: 't', data: { firstName: 'Nena', email: 'nena@example.com' } });
+test('newsletter confirm: the link adds the person to the list, tells the inbox and sends the welcome', async () => {
+  const signup = await run({ kind: 'newsletter', token: 't', data: { firstName: 'Nena', email: 'nena@example.com' } });
+  const token = linkIn(mails(signup.calls)[0].textContent);
+  assert.match(mails(signup.calls)[0].textContent, /^Hi Nena,/);
+  const { status, calls } = await run({ kind: 'newsletter-confirm', token });
   assert.equal(status, 200);
+  assert.equal(calls.filter(c => c.url.includes('turnstile')).length, 0, 'the signed link needs no human check');
   const add = calls.find(c => c.url.endsWith('/contacts'));
   assert.deepEqual(add.body, { email: 'nena@example.com', listIds: [7], updateEnabled: true, attributes: { FIRSTNAME: 'Nena' } });
-  const [inbox, thanks] = mails(calls);
+  const [inbox, welcome] = mails(calls);
+  assert.equal(inbox.to[0].email, 'info@pathwayforum.com');
+  assert.match(inbox.textContent, /confirmed/);
   assert.match(inbox.textContent, /First name: Nena/);
-  assert.match(thanks.textContent, /^Hi Nena,/);
+  assert.equal(welcome.to[0].email, 'nena@example.com');
+  assert.match(welcome.textContent, /^Hi Nena,/);
+  assert.match(welcome.textContent, /confirmed/);
+  assert.match(welcome.textContent, /unsubscribe/i);
+});
+
+test('newsletter confirm: a changed, cut, foreign or expired link adds nobody', async () => {
+  const token = await makeConfirmToken(ENV, { email: 'sam@example.com' });
+  const [body, sig] = token.split('.');
+  const other = btoa(JSON.stringify({ e: 'eve@example.com', f: '', x: 9999999999 })).replace(/=+$/, '');
+  for (const bad of [other + '.' + sig, body, body + '.' + sig.slice(0, -2), '', 'a.b.c']) {
+    const { status, calls } = await run({ kind: 'newsletter-confirm', token: bad });
+    assert.equal(status, 400, bad);
+    assert.equal(calls.length, 0);
+  }
+  const fromOtherKey = await makeConfirmToken({ BREVO_API_KEY: 'another-key' }, { email: 'sam@example.com' });
+  assert.equal((await run({ kind: 'newsletter-confirm', token: fromOtherKey })).status, 400);
+  const old = await makeConfirmToken(ENV, { email: 'sam@example.com' }, Date.now() - 8 * 86400e3);
+  const expired = await run({ kind: 'newsletter-confirm', token: old });
+  assert.equal(expired.status, 410); assert.match(expired.body.error, /expired/);
+  assert.equal((await readConfirmToken(ENV, token)).email, 'sam@example.com');
+  assert.equal((await run({ kind: 'newsletter-confirm', token }, network(), ENV, { Origin: 'https://evil.example' })).status, 403);
+});
+
+test('newsletter sign-up: if the confirmation email cannot be sent, the visitor is told', async () => {
+  const { status, body } = await run({ kind: 'newsletter', token: 't', data: { email: 'sam@example.com' } }, network({ brevoOk: false }));
+  assert.equal(status, 502); assert.match(body.error, /confirmation email/);
 });
 
 test('newsletter: a first name that looks like a link is dropped', () => {

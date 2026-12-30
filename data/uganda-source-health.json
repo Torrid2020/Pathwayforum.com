@@ -1,6 +1,7 @@
 {
  "dfcu": {
-  "lastSupplied": "2026-12-28"
+  "lastSupplied": "2026-12-28",
+  "failingSince": "2026-12-30T07:11:47.173Z"
  },
  "nssf-uganda": {
   "lastSupplied": "2026-11-03"
@@ -9,41 +10,43 @@
   "lastSupplied": "2026-12-11"
  },
  "uganda-airlines": {
-  "lastSupplied": "2026-12-09"
+  "lastSupplied": "2026-12-30"
  },
  "totalenergies": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "stanbic": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "finca": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-29",
+  "failingSince": "2026-12-30T07:11:47.173Z"
  },
  "brac-bank": {
-  "lastSupplied": "2026-12-04"
+  "lastSupplied": "2026-12-04",
+  "failingSince": "2026-12-30T07:11:47.173Z"
  },
  "world-vision": {
   "lastSupplied": "2026-12-23",
   "failingSince": "2026-12-28T22:58:02.815Z"
  },
  "givedirectly": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "one-acre-fund": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "brac-international": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "nrc": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "plan": {
   "lastSupplied": "2026-12-11"
  },
  "unicef": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "wfp": {
   "lastSupplied": "2026-12-11"
@@ -57,16 +60,16 @@
   "failingSince": "2026-12-29T07:40:04.205Z"
  },
  "path": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "educate": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "jumia": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "m-kopa": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "wateraid": {
   "lastSupplied": "2026-11-25"
@@ -76,16 +79,16 @@
   "failingSince": "2026-12-20T10:34:01.130Z"
  },
  "sunking": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "laterite": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "vivo-energy": {
   "lastSupplied": "2026-11-25"
  },
  "kakira": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "eadb": {
   "lastSupplied": "2026-12-18"
@@ -105,84 +108,85 @@
   "lastSupplied": "2026-12-22"
  },
  "ucc": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "raising-the-village": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "ursb": {
   "lastSupplied": "2026-12-21"
  },
  "idi": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "red-cross": {
   "lastSupplied": "2026-12-21"
  },
  "ucu": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "jcrc": {
-  "lastSupplied": "2026-12-18"
+  "lastSupplied": "2026-12-18",
+  "failingSince": "2026-12-30T07:11:47.173Z"
  },
  "village-enterprise": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "finance-trust": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "opportunity-bank": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "crs": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "unfpa": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "mildmay": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "uedcl": {
   "lastSupplied": "2026-12-24"
  },
  "platinum-credit": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "savanna": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "deloitte": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "thinkwell": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "cellulant": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "ecobank-uganda": {
   "lastSupplied": "2026-12-22"
  },
  "mogo-uganda": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "nita-u": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "naro": {
   "lastSupplied": "2026-12-29"
  },
  "uiri": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "kyambogo": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "utb": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  },
  "reliefweb": {
-  "lastSupplied": "2026-12-29"
+  "lastSupplied": "2026-12-30"
  }
 }

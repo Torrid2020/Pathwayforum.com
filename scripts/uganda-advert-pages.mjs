@@ -60,6 +60,18 @@ function after(text,keyword){
  return null;
 }
 
+// A closing date that an advert states in its own words, such as "Application deadline: 15 April 2026",
+// "Closing date: Thursday, 17 September 2026" or "apply by October 23, 2026", as the end of that
+// Uganda day. Only wording about applications counts, so a deliverable's "deadline" in a consultancy's
+// terms of reference is not read as the job's closing date.
+const STATED_CLOSING=/\b(?:closing date|application deadline|deadline for (?:the )?(?:submission of )?applications?|applications? (?:close|closes|should reach|must be received|must reach)|apply (?:by|before)|submit (?:your |the )?applications? (?:by|before|not later than))\b/gi;
+export function statedClosing(text){
+ const date=after(plain(he.decode(String(text||''))),STATED_CLOSING);
+ return date?date+'T20:59:59.000Z':null;
+}
+// Wording an employer uses on an advert it has closed but not taken down.
+export function markedClosed(text){return CLOSED.test(plain(he.decode(String(text||''))))}
+
 const slugTitle=url=>decodeURIComponent(new URL(url).pathname.replace(/\/+$/,'').split('/').pop()).replace(/[-_]+/g,' ').replace(/\b[a-z]/g,c=>c.toUpperCase());
 
 export function parseAdvert(raw,link,{now=Date.now(),fromSlug=false,requireDate=false}={}){

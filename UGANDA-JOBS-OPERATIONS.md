@@ -104,3 +104,15 @@ UIRI's site shows a banner on every page, "Apply by 11 January 2027", for its Ka
 - Named deadlines ("closing date", "application deadline", "deadline", "applications close") are read before looser wording ("apply by", "not later than", "on or before", "submit ... before").
 
 The other December 29 advert-page sources (Uganda Tourism Board, Platinum Credit) and Finance Trust Bank were checked against their own pages on Dec 30 and show the right closing dates.
+
+## December 30, 2026: closing dates written only in the advert text
+
+Some recruitment boards keep an advert up, with no closing date in their feed, long after the closing date written in the advert itself. On Dec 30 that kept 9 closed jobs on the site: BRAC International's 4 Nakaseke jobs (Trakstar, "Application deadline: 15 April 2026"), Deloitte Uganda's Audit Associate and Audit & Assurance Manager (SmartRecruiters, "Closing date" Sep 2 and Sep 17, 2026), Catholic Relief Services' Program Manager I - Emergency Response (Oracle, "apply by October 23, 2026") and One Acre Fund's Program Expansion Associate and Global MEL Manager (Greenhouse, "Application Deadline" Sep 26 and Nov 17, 2026).
+
+For every automatic collector (`normal()` in `scripts/uganda-extra-sources.mjs`):
+
+- When the feed gives no closing date, the date written after application wording in the advert ("closing date", "application deadline", "deadline for applications", "applications close", "apply by", "submit your application by") is used, as the end of that Uganda day. A passed date drops the advert; a future date is shown on the site. Bare "deadline" or "not later than" is not read, because consultancy terms of reference use them for deliverables.
+- An advert whose text says it is closed or no longer accepting applications is dropped.
+- A Greenhouse `application_deadline`, when a board sets one, is read as the closing date.
+
+Undated adverts with no closing date anywhere in their text are still published, because Greenhouse, Workable, Ashby, Oracle, BambooHR and Avature remove adverts from their feeds when they close.

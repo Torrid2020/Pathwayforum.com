@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:11:26.663Z",
+  "updatedAt": "2026-12-30T06:49:11.979Z",
   "entries": [
     {
       "id": "himalayas:hypeon-ai:https://himalayas.app/companies/hypeon-ai/jobs/founding-gtm-europe",
@@ -53,7 +53,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T15:19:03.193Z",
         "descriptionPath": "data/jobs/remote/17026f6b1b225305b4cda27af326b513.json",
@@ -111,7 +111,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d8ae4a9e7c34acd540a0761c6294f782.json",
@@ -164,7 +164,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/2247125a53bbb596f9ad7d6a52a9420f.json",
@@ -217,7 +217,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/e03c5529b2c650f4da7988b89b32980f.json",
@@ -270,11 +270,60 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/9a962cd4903ab02ecaf3466e7ddfbf0f.json",
         "pagePath": "jobs/remote/polish-english-opi-vri-interpretation-kalam/"
+      }
+    },
+    {
+      "id": "himalayas:grupo-tecnospeed:https://himalayas.app/companies/grupo-tecnospeed/jobs/estagio-em-consultoria-tecnica",
+      "slug": "estagio-em-consultoria-tecnica-grupo-tecnospeed",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:grupo-tecnospeed:https://himalayas.app/companies/grupo-tecnospeed/jobs/estagio-em-consultoria-tecnica",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/grupo-tecnospeed/jobs/estagio-em-consultoria-tecnica",
+        "title": "Estágio em Consultoria Técnica",
+        "company": "Grupo TecnoSpeed 💙",
+        "logo": null,
+        "summary": "Quer dar o start na sua carreira em Consultoria Técnica aqui na TecnoSpeed?",
+        "employmentType": "Internship",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Brazil",
+          "worldwide": false,
+          "countries": "BR",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-29T15:48:32.000Z",
+        "expiresAt": "2027-02-27T15:48:31.000Z",
+        "applicationUrl": "https://himalayas.app/companies/grupo-tecnospeed/jobs/estagio-em-consultoria-tecnica?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/grupo-tecnospeed/jobs/estagio-em-consultoria-tecnica",
+        "studentFit": {
+          "score": 83,
+          "reasons": [
+            "Student or entry-level language",
+            "Internship"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-29T20:05:24.847Z",
+        "descriptionPath": "data/jobs/remote/cc11d11bbf0c793e00ece77b99f8b205.json",
+        "pagePath": "jobs/remote/estagio-em-consultoria-tecnica-grupo-tecnospeed/"
       }
     },
     {
@@ -324,7 +373,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-27T18:07:01.387Z",
         "descriptionPath": "data/jobs/remote/50107ecfd2b3e3a74fb8c969f69a02ee.json",
@@ -378,60 +427,11 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-27T18:07:01.387Z",
         "descriptionPath": "data/jobs/remote/04773249741c2fb38f59a8dc7a5d5125.json",
         "pagePath": "jobs/remote/machine-learning-engineer-internship-clear-demand/"
-      }
-    },
-    {
-      "id": "himalayas:par-servicios-integrales:https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
-      "slug": "aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst-par-servicios-integrales",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:par-servicios-integrales:https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
-        "title": "Aprendiz SENA de Seguridad y Salud en el Trabajo (SST)",
-        "company": "PAR Servicios Integrales",
-        "logo": "https://cdn-images.himalayas.app/1rqsypjvdhoz3dh6xdx1f2nm29ib",
-        "summary": "¡Impulsa tu futuro profesional con Par Servicios Integrales!",
-        "employmentType": "Internship",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Colombia",
-          "worldwide": false,
-          "countries": "CO",
-          "openRegions": [],
-          "regions": [
-            "southAmerica"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-27T03:19:01.000Z",
-        "expiresAt": "2027-02-25T03:19:00.000Z",
-        "applicationUrl": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
-        "studentFit": {
-          "score": 83,
-          "reasons": [
-            "Student or entry-level language",
-            "Internship"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-27T18:07:01.387Z",
-        "descriptionPath": "data/jobs/remote/bcbd315af75db383371557202edbcb63.json",
-        "pagePath": "jobs/remote/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst-par-servicios-integrales/"
       }
     },
     {
@@ -481,7 +481,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-27T05:55:49.420Z",
         "descriptionPath": "data/jobs/remote/7aee53dc457a4a906d64794e178a6385.json",
@@ -533,7 +533,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/9585d281b3b842cd7d360563322bf59b.json",
@@ -585,7 +585,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/66b6980ddabe798d0b9f7450a5218f8a.json",
@@ -637,7 +637,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/7547e62a42916df7e6edd84efcecdca0.json",
@@ -689,7 +689,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/755c0cab2357dc7d9b3c1c5859952788.json",
@@ -741,7 +741,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/c651659d141c805b2ed66a8ec1966df8.json",
@@ -795,7 +795,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-23T06:11:29.176Z",
         "descriptionPath": "data/jobs/remote/ebf5c7e298039d08e34ef75dcd96ec12.json",
@@ -847,7 +847,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-23T06:11:29.176Z",
         "descriptionPath": "data/jobs/remote/05c877c9b3a349422163f1656caadedd.json",
@@ -896,7 +896,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-23T06:11:29.176Z",
         "descriptionPath": "data/jobs/remote/f6d5746f50e80f95b502272d834e454e.json",
@@ -952,7 +952,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T19:25:04.159Z",
         "descriptionPath": "data/jobs/remote/3d9e5344ed6c6fc20d0e794791743469.json",
@@ -1004,7 +1004,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/b776624493e61fa01000807d63d72af4.json",
@@ -1056,7 +1056,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/94552a13e63f41d1e83bac4afefaa25d.json",
@@ -1108,7 +1108,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/4600b81f6fc3761ef937b49e1eada284.json",
@@ -1160,7 +1160,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/8de5f34d92f046b8cd2569c355114507.json",
@@ -1212,125 +1212,11 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/20e53cc74285e1063efae8c5bd0ea5f3.json",
         "pagePath": "jobs/remote/robotics-and-software-engineering-intern-remote-position-fortune-100-brand-oakode/"
-      }
-    },
-    {
-      "id": "himalayas:the-lonely-entrepreneur:https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist",
-      "slug": "small-business-sales-specialist-the-lonely-entrepreneur",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:the-lonely-entrepreneur:https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist",
-        "title": "Small Business Sales Specialist",
-        "company": "The Lonely Entrepreneur",
-        "logo": "https://cdn-images.himalayas.app/rs4vs672lqejied4u9872gjzndlx",
-        "summary": "The Lonely Entrepreneur exists because founders are overwhelmed, isolated, and unsure who to trust—especially in an AI-driven economy.",
-        "employmentType": "Full-time",
-        "level": "Entry-level",
-        "salary": {
-          "min": 45000,
-          "max": 55000,
-          "currency": "USD",
-          "period": "annual"
-        },
-        "eligibility": {
-          "label": "Worldwide",
-          "worldwide": true,
-          "countries": "",
-          "openRegions": [],
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia",
-            "middleEast"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-19T23:44:00.000Z",
-        "expiresAt": "2027-01-18T16:34:17.000Z",
-        "applicationUrl": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist",
-        "studentFit": {
-          "score": 83,
-          "reasons": [
-            "Student or entry-level language",
-            "Internship"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-21T05:50:37.044Z",
-        "descriptionPath": "data/jobs/remote/6afc2b490ebdd93b62487bd1804718a3.json",
-        "pagePath": "jobs/remote/small-business-sales-specialist-the-lonely-entrepreneur/"
-      }
-    },
-    {
-      "id": "himalayas:the-lonely-entrepreneur:https://himalayas.app/companies/the-lonely-entrepreneur/jobs/digital-marketing-coordinator",
-      "slug": "digital-marketing-coordinator-the-lonely-entrepreneur",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:the-lonely-entrepreneur:https://himalayas.app/companies/the-lonely-entrepreneur/jobs/digital-marketing-coordinator",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/digital-marketing-coordinator",
-        "title": "Digital Marketing Coordinator",
-        "company": "The Lonely Entrepreneur",
-        "logo": "https://cdn-images.himalayas.app/rs4vs672lqejied4u9872gjzndlx",
-        "summary": "The Lonely Entrepreneur exists because founders are overwhelmed, isolated, and unsure who to trust—especially in an AI-driven economy.",
-        "employmentType": "Full-time",
-        "level": "Entry-level",
-        "salary": {
-          "min": 52000,
-          "max": 65000,
-          "currency": "USD",
-          "period": "annual"
-        },
-        "eligibility": {
-          "label": "Worldwide",
-          "worldwide": true,
-          "countries": "",
-          "openRegions": [],
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia",
-            "middleEast"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-19T23:43:59.000Z",
-        "expiresAt": "2027-01-18T16:33:42.000Z",
-        "applicationUrl": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/digital-marketing-coordinator?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/digital-marketing-coordinator",
-        "studentFit": {
-          "score": 83,
-          "reasons": [
-            "Student or entry-level language",
-            "Internship"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-21T05:50:37.044Z",
-        "descriptionPath": "data/jobs/remote/345674cb7c1f01f6a9a694f88cb28ce8.json",
-        "pagePath": "jobs/remote/digital-marketing-coordinator-the-lonely-entrepreneur/"
       }
     },
     {
@@ -1378,7 +1264,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/20661bced04b3221a044e82518d76cea.json",
@@ -1430,7 +1316,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/0b81dde4cc782d74f3acd776f26a0d3d.json",
@@ -1481,7 +1367,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ba0362750aff912d22b807b4af506f1a.json",
@@ -1532,7 +1418,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/1a584a19e3492e4d65738cbc4f1e37d1.json",
@@ -1584,62 +1470,11 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/3e889c63d89094cf15809b8e2c5441d2.json",
         "pagePath": "jobs/remote/graduate-sales-supply-chain-intern-the-studio/"
-      }
-    },
-    {
-      "id": "himalayas:tng-technology-consulting:https://himalayas.app/companies/tng-technology-consulting/jobs/praktikum-in-der-softwareentwicklung-m-w-d",
-      "slug": "praktikum-in-der-softwareentwicklung-m-w-d-tng-technology-consulting",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:tng-technology-consulting:https://himalayas.app/companies/tng-technology-consulting/jobs/praktikum-in-der-softwareentwicklung-m-w-d",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/tng-technology-consulting/jobs/praktikum-in-der-softwareentwicklung-m-w-d",
-        "title": "Praktikum in der Softwareentwicklung (m/w/d)",
-        "company": "TNG Technology Consulting",
-        "logo": "https://cdn-images.himalayas.app/if44miz7tfyssagxjo4j169zr0qj",
-        "summary": "du ... • willst ständig Neues lernen und hast ein Faible für technische Themen • besitzt eine schnelle Auffassungsgabe und analytisches Denkvermögen • studierst erfolgreich in einem technischen Fach…",
-        "employmentType": "Internship",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "141 countries",
-          "worldwide": false,
-          "countries": "AF AL DZ AD AO AQ AM AT AZ BH BY BE BJ BA BW BV BG BF BI CM CF TD KM CG CD CK HR CW CY CZ CI DK DJ EG GQ ER EE SZ ET FO FI FR GF TF GA GM GE DE GH GI GR GL GP GG GN GW HU IS IR IQ IE IM IL IT JE JO KZ KE XK KW KG LV LB LS LR LY LI LT LU MG MW ML MT MQ MR MU YT MD MC ME MA MZ NA NL NE NG MK NO OM PL PT QA RO RW RE BL PM SM ST SA SN RS SC SL SK SI SO ZA SS ES SD SJ SE CH SY TJ TZ TG TN TR TM UG UA AE GB UZ EH YE ZM ZW AX",
-          "openRegions": [],
-          "regions": [
-            "asia",
-            "africa",
-            "middleEast"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-08T17:05:35.000Z",
-        "expiresAt": "2027-02-06T17:05:35.000Z",
-        "applicationUrl": "https://himalayas.app/companies/tng-technology-consulting/jobs/praktikum-in-der-softwareentwicklung-m-w-d?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/tng-technology-consulting/jobs/praktikum-in-der-softwareentwicklung-m-w-d",
-        "studentFit": {
-          "score": 83,
-          "reasons": [
-            "Student or entry-level language",
-            "Internship"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-21T05:50:37.044Z",
-        "descriptionPath": "data/jobs/remote/ae848002a79e7b5c29c4b461b2b00914.json",
-        "pagePath": "jobs/remote/praktikum-in-der-softwareentwicklung-m-w-d-tng-technology-consulting/"
       }
     },
     {
@@ -1686,7 +1521,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ba7d41ba9b157ca587d8dfa0909882a9.json",
@@ -1738,7 +1573,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/268d1f5b9974ccb6fcffaef744d99cf2.json",
@@ -1789,7 +1624,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/da4274e6b2d32e733a0d8fb49f214886.json",
@@ -1840,7 +1675,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/538a71b267b7d6b495aac04f4b8a7a8b.json",
@@ -1892,11 +1727,219 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-29T07:18:50.943Z",
         "descriptionPath": "data/jobs/remote/fbbc609ef1fe7bfa979a14cea296fb63.json",
         "pagePath": "jobs/remote/ai-safety-evaluator-portuguese-mexico-deccan-ai/"
+      }
+    },
+    {
+      "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico",
+      "slug": "ai-safety-evaluator-spanish-mexico-deccan-ai",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico",
+        "title": "AI Safety Evaluator – Spanish (Mexico)",
+        "company": "Deccan AI",
+        "logo": "https://cdn-images.himalayas.app/eo4yc0w92wlellnvqais2lp98lml",
+        "summary": "Location: Mexico (Candidates must currently reside in Mexico) Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months About the Project We are looking for native or near-native Mexican Spanish s…",
+        "employmentType": "Part-time",
+        "level": "Mid-level, Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Worldwide",
+          "worldwide": true,
+          "countries": "",
+          "openRegions": [],
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-28T22:55:52.000Z",
+        "expiresAt": "2027-01-27T06:25:25.000Z",
+        "applicationUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico",
+        "studentFit": {
+          "score": 77,
+          "reasons": [
+            "Student or entry-level language",
+            "Part-time"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-29T07:18:50.943Z",
+        "descriptionPath": "data/jobs/remote/707eddf37b4448409960fee5ecb16566.json",
+        "pagePath": "jobs/remote/ai-safety-evaluator-spanish-mexico-deccan-ai/"
+      }
+    },
+    {
+      "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin",
+      "slug": "ai-safety-evaluator-taiwan-mandarin-deccan-ai",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin",
+        "title": "AI Safety Evaluator – Taiwan Mandarin",
+        "company": "Deccan AI",
+        "logo": "https://cdn-images.himalayas.app/eo4yc0w92wlellnvqais2lp98lml",
+        "summary": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Taiwan Mandarin speaker…",
+        "employmentType": "Part-time",
+        "level": "Mid-level, Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Worldwide",
+          "worldwide": true,
+          "countries": "",
+          "openRegions": [],
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-28T22:55:52.000Z",
+        "expiresAt": "2027-01-27T06:06:07.000Z",
+        "applicationUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin",
+        "studentFit": {
+          "score": 77,
+          "reasons": [
+            "Student or entry-level language",
+            "Part-time"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-29T07:18:50.943Z",
+        "descriptionPath": "data/jobs/remote/77012640171bbb70e6f5ec48219143f5.json",
+        "pagePath": "jobs/remote/ai-safety-evaluator-taiwan-mandarin-deccan-ai/"
+      }
+    },
+    {
+      "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese",
+      "slug": "ai-safety-evaluator-japanese-deccan-ai",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese",
+        "title": "AI Safety Evaluator – Japanese",
+        "company": "Deccan AI",
+        "logo": "https://cdn-images.himalayas.app/eo4yc0w92wlellnvqais2lp98lml",
+        "summary": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Japanese speakers curre…",
+        "employmentType": "Part-time",
+        "level": "Mid-level, Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Worldwide",
+          "worldwide": true,
+          "countries": "",
+          "openRegions": [],
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-28T22:55:52.000Z",
+        "expiresAt": "2027-01-26T12:12:31.000Z",
+        "applicationUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese",
+        "studentFit": {
+          "score": 77,
+          "reasons": [
+            "Student or entry-level language",
+            "Part-time"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-29T07:18:50.943Z",
+        "descriptionPath": "data/jobs/remote/193150d2d115fc2c3d6e8652190614b0.json",
+        "pagePath": "jobs/remote/ai-safety-evaluator-japanese-deccan-ai/"
+      }
+    },
+    {
+      "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian",
+      "slug": "ai-safety-evaluator-indonesian-deccan-ai",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian",
+        "title": "AI Safety Evaluator – Indonesian",
+        "company": "Deccan AI",
+        "logo": "https://cdn-images.himalayas.app/eo4yc0w92wlellnvqais2lp98lml",
+        "summary": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Indonesian speakers cur…",
+        "employmentType": "Part-time",
+        "level": "Mid-level, Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Worldwide",
+          "worldwide": true,
+          "countries": "",
+          "openRegions": [],
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-28T22:55:51.000Z",
+        "expiresAt": "2027-01-25T09:28:44.000Z",
+        "applicationUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian",
+        "studentFit": {
+          "score": 77,
+          "reasons": [
+            "Student or entry-level language",
+            "Part-time"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-29T07:18:50.943Z",
+        "descriptionPath": "data/jobs/remote/8c03cdd975be1650b8e1021a64f1e47b.json",
+        "pagePath": "jobs/remote/ai-safety-evaluator-indonesian-deccan-ai/"
       }
     },
     {
@@ -1941,7 +1984,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-27T18:07:01.387Z",
         "descriptionPath": "data/jobs/remote/e5a2cf94f64ecc46f57a913f4e0df083.json",
@@ -1998,7 +2041,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-27T18:07:01.387Z",
         "descriptionPath": "data/jobs/remote/767f2c51782788f78793c499499f4946.json",
@@ -2050,7 +2093,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-27T05:55:49.420Z",
         "descriptionPath": "data/jobs/remote/dea101a62e6246562d24d8e0e01b1497.json",
@@ -2102,60 +2145,11 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-27T05:55:49.420Z",
         "descriptionPath": "data/jobs/remote/5c597f23b9e3a639289f10f2ac3c7e71.json",
         "pagePath": "jobs/remote/ai-safety-evaluator-french-deccan-ai/"
-      }
-    },
-    {
-      "id": "himalayas:grupo-ceta:https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
-      "slug": "analista-de-rrhh-jr-guardia-grupo-ceta",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:grupo-ceta:https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
-        "title": "Analista de RRHH Jr (guardia)",
-        "company": "Grupo Ceta",
-        "logo": "https://cdn-images.himalayas.app/0k37yqsisnwnmw1bg9db8jvflx1n",
-        "summary": "🔍En Grupo Ceta estamos en búsqueda de un Analista de RRHH Jr para unirse a nuestro equipo!",
-        "employmentType": "Part-time",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Argentina",
-          "worldwide": false,
-          "countries": "AR",
-          "openRegions": [],
-          "regions": [
-            "southAmerica"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-26T20:19:12.000Z",
-        "expiresAt": "2027-02-24T20:19:12.000Z",
-        "applicationUrl": "https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
-        "studentFit": {
-          "score": 77,
-          "reasons": [
-            "Student or entry-level language",
-            "Part-time"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-27T05:55:49.420Z",
-        "descriptionPath": "data/jobs/remote/d816564daad303dae2b7c5152166eaef.json",
-        "pagePath": "jobs/remote/analista-de-rrhh-jr-guardia-grupo-ceta/"
       }
     },
     {
@@ -2200,7 +2194,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/3946e8980f39d0dafa7f5a5f95fd9784.json",
@@ -2252,7 +2246,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/c996e5031612e83c3025576812ba5a52.json",
@@ -2304,7 +2298,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/e9b70544b3fe4c97e8fc93994d749cfa.json",
@@ -2356,7 +2350,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/e9e72226d810cfafd6829794b9ce2b33.json",
@@ -2408,7 +2402,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/99ecfc59d15b2313f2fd0c945200f935.json",
@@ -2465,7 +2459,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-24T18:52:49.927Z",
         "descriptionPath": "data/jobs/remote/dd1c0097a47758ff4785724569f2cbf9.json",
@@ -2522,7 +2516,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ca8736325b4001c2c37fe47b1d1a1ae1.json",
@@ -2579,7 +2573,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/78195bb12a0707fc9aac65c40d5a07af.json",
@@ -2636,7 +2630,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d5eea158061786dc5617907ebde551a9.json",
@@ -2688,7 +2682,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/3d3787411337d7420e68551d3ce294b1.json",
@@ -2740,7 +2734,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/7c17b0a29b5cb0ed6482b23884ccde27.json",
@@ -2792,7 +2786,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/93cfc8bb05a4a4da4dc303568e4e8181.json",
@@ -2843,7 +2837,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/556ec395298b65f531f8ed521c564e56.json",
@@ -2895,7 +2889,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/85e840346d5d40410dfcf9a74bf8cf97.json",
@@ -2946,7 +2940,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a7c860b837a90eab0ca4a9018dbdff56.json",
@@ -2998,7 +2992,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/3b82c3b79c9b7b76ce96608c0577fc40.json",
@@ -3050,7 +3044,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/4b105b994b9ca68da6aa75c60ac1547e.json",
@@ -3099,165 +3093,11 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-27T05:55:49.420Z",
         "descriptionPath": "data/jobs/remote/7b9b0bd947e8dedc042b96c146f72af4.json",
         "pagePath": "jobs/remote/rbt-sourcing-specialist-us-aba-therapy-est-hours-remote-ista-personnel-solutions/"
-      }
-    },
-    {
-      "id": "himalayas:it-scout:https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
-      "slug": "reclutador-jr-bilingue-it-scout",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:it-scout:https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
-        "title": "Reclutador Jr. (Bilingue)",
-        "company": "IT SCOUT",
-        "logo": "https://cdn-images.himalayas.app/syp2n8mt0e0z9ikbcosxlo38u6jd",
-        "summary": "We’re a recruiting agency match working with leading IT & Digital companies, including an international client in the iGaming sector — and we’re currently looking for a Recruiter based in Brazil to j…",
-        "employmentType": "Full-time",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Brazil",
-          "worldwide": false,
-          "countries": "BR",
-          "openRegions": [],
-          "regions": [
-            "southAmerica"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-26T21:14:08.000Z",
-        "expiresAt": "2027-02-24T21:14:07.000Z",
-        "applicationUrl": "https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
-        "studentFit": {
-          "score": 73,
-          "reasons": [
-            "Student or entry-level language",
-            "1 year or less"
-          ],
-          "maxYears": 1,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-27T05:55:49.420Z",
-        "descriptionPath": "data/jobs/remote/055e39a646d2ac7b7ea6dde01170f028.json",
-        "pagePath": "jobs/remote/reclutador-jr-bilingue-it-scout/"
-      }
-    },
-    {
-      "id": "himalayas:deluxe:https://himalayas.app/companies/deluxe/jobs/localization-coordinator-subtitling-8648316407",
-      "slug": "localization-coordinator-subtitling-deluxe",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:deluxe:https://himalayas.app/companies/deluxe/jobs/localization-coordinator-subtitling-8648316407",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/deluxe/jobs/localization-coordinator-subtitling-8648316407",
-        "title": "Localization Coordinator, Subtitling",
-        "company": "Deluxe",
-        "logo": "https://cdn-images.himalayas.app/ibykunifdlgzt46yfw370hbjkwq5",
-        "summary": "Job Localization Coordinator, Subtitling Description Title: Localization Coordinator, Subtitling Reports to: Team Lead, Subtitle Coordination About the Company As the world’s leading multidisciplinar…",
-        "employmentType": "Full-time",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Philippines",
-          "worldwide": false,
-          "countries": "PH",
-          "openRegions": [],
-          "regions": [
-            "asia"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-25T11:27:30.000Z",
-        "expiresAt": "2027-02-23T11:27:30.000Z",
-        "applicationUrl": "https://himalayas.app/companies/deluxe/jobs/localization-coordinator-subtitling-8648316407?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/deluxe/jobs/localization-coordinator-subtitling-8648316407",
-        "studentFit": {
-          "score": 73,
-          "reasons": [
-            "Student or entry-level language",
-            "2 years or less"
-          ],
-          "maxYears": 2,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-25T18:46:44.543Z",
-        "descriptionPath": "data/jobs/remote/c7e8faeace55fef82e2e2e1e0265c77b.json",
-        "pagePath": "jobs/remote/localization-coordinator-subtitling-deluxe/"
-      }
-    },
-    {
-      "id": "himalayas:hire-hangar:https://himalayas.app/companies/hire-hangar/jobs/growth-marketing-associate",
-      "slug": "growth-marketing-associate-hire-hangar",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:hire-hangar:https://himalayas.app/companies/hire-hangar/jobs/growth-marketing-associate",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/hire-hangar/jobs/growth-marketing-associate",
-        "title": "Growth & Marketing Associate",
-        "company": "Hire Hangar",
-        "logo": null,
-        "summary": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
-        "employmentType": "Contract",
-        "level": "Entry-level",
-        "salary": {
-          "min": 1000,
-          "max": 1200,
-          "currency": "USD",
-          "period": "monthly"
-        },
-        "eligibility": {
-          "label": "11 countries",
-          "worldwide": false,
-          "countries": "DZ EG GH IN LB MA PH ZA TZ TN YE",
-          "openRegions": [],
-          "regions": [
-            "africa",
-            "asia",
-            "middleEast"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-23T02:34:25.000Z",
-        "expiresAt": "2027-02-21T02:34:24.000Z",
-        "applicationUrl": "https://himalayas.app/companies/hire-hangar/jobs/growth-marketing-associate?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/hire-hangar/jobs/growth-marketing-associate",
-        "studentFit": {
-          "score": 73,
-          "reasons": [
-            "Student or entry-level language",
-            "2 years or less"
-          ],
-          "maxYears": 2,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-24T06:18:12.707Z",
-        "descriptionPath": "data/jobs/remote/0f8e447125860ad2ed9998ac8e81afba.json",
-        "pagePath": "jobs/remote/growth-marketing-associate-hire-hangar/"
       }
     },
     {
@@ -3304,7 +3144,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T19:25:04.159Z",
         "descriptionPath": "data/jobs/remote/5fd738b643d89e52d588c96a6c8c07c6.json",
@@ -3360,7 +3200,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/0aeed95a0a2971dec23bfd8389347dcd.json",
@@ -3416,7 +3256,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-22T06:49:06.246Z",
         "descriptionPath": "data/jobs/remote/6fc22178cc1717fa80e157a53a8701db.json",
@@ -3467,7 +3307,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/805ea0d3735c31560342158ce5e97e29.json",
@@ -3519,7 +3359,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/459134f8c0828ca7d425a83fe64ad944.json",
@@ -3576,7 +3416,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/61a0e33c00715846fb24790c30ea584b.json",
@@ -3633,7 +3473,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/e923aa046dd8a28ed3ff055b80733307.json",
@@ -3690,7 +3530,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/0a51607611b2a17ef0011a9f4ba683d2.json",
@@ -3747,7 +3587,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/3bb76de9f3f8b3eb96885cc39da1d16b.json",
@@ -3804,7 +3644,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/66e37c822de69853d22617ffb8b0471c.json",
@@ -3856,7 +3696,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/0861e05f5056782d5f2069b1cc7ea166.json",
@@ -3907,63 +3747,11 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d3f68968abd61b0ade6466af65426768.json",
         "pagePath": "jobs/remote/junior-performance-marketer-adult-rtb-europe-careerxtra/"
-      }
-    },
-    {
-      "id": "himalayas:banco-plata-s-a-institucion-de-banca-multiple:https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/business-analyst-junior-antifraud-disputes",
-      "slug": "business-analyst-junior-antifraud-disputes-banco-plata-s-a-institucion-de-banca-multiple",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:banco-plata-s-a-institucion-de-banca-multiple:https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/business-analyst-junior-antifraud-disputes",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/business-analyst-junior-antifraud-disputes",
-        "title": "Business Analyst Junior [Antifraud & Disputes]",
-        "company": "Banco Plata, S.A., Institución de Banca Múltiple",
-        "logo": "https://cdn-images.himalayas.app/cu15rhdxs9omvo0ml1kwr014ai5y",
-        "summary": "We’re looking for a Business Analyst to join our Antifraud & Disputes team.",
-        "employmentType": "Full-time",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Worldwide",
-          "worldwide": true,
-          "countries": "",
-          "openRegions": [],
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia",
-            "middleEast"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-11-19T17:00:55.000Z",
-        "expiresAt": "2026-12-29T22:47:01.000Z",
-        "applicationUrl": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/business-analyst-junior-antifraud-disputes?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/business-analyst-junior-antifraud-disputes",
-        "studentFit": {
-          "score": 73,
-          "reasons": [
-            "Student or entry-level language",
-            "1 year or less"
-          ],
-          "maxYears": 1,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-21T05:50:37.044Z",
-        "descriptionPath": "data/jobs/remote/8db8d7ba29c8ff39f41491a3655994d0.json",
-        "pagePath": "jobs/remote/business-analyst-junior-antifraud-disputes-banco-plata-s-a-institucion-de-banca-multiple/"
       }
     },
     {
@@ -4010,7 +3798,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/4aa15f574cb240184f3f13084e3d08d3.json",
@@ -4058,7 +3846,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T17:43:54.468Z",
         "descriptionPath": "data/jobs/remote/739ed8d65faa52569d916bf20e30934b.json",
@@ -4108,7 +3896,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T17:43:54.468Z",
         "descriptionPath": "data/jobs/remote/e87e8b6a3264622bb2320f2d18fc30cd.json",
@@ -4161,7 +3949,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T17:43:54.468Z",
         "descriptionPath": "data/jobs/remote/eb680691d65d92b0ee3299926dfabdf0.json",
@@ -4214,7 +4002,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-26T17:43:54.468Z",
         "descriptionPath": "data/jobs/remote/deb78a065596b420dddf8cba383b4cee.json",
@@ -4265,7 +4053,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T18:46:44.543Z",
         "descriptionPath": "data/jobs/remote/2aa640f4cb16cfffaeb8d7e60bde8b9d.json",
@@ -4318,7 +4106,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/ef3ad5a9e143cccb37d3c116a7b9e05a.json",
@@ -4371,7 +4159,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-25T06:19:08.221Z",
         "descriptionPath": "data/jobs/remote/c4d0da8db536e04ed9f084cc3306fe43.json",
@@ -4422,7 +4210,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/2db08dcb9a1bc42d4f158f2fefcbe4b9.json",
@@ -4471,7 +4259,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/693dedb19b2bcb9a11baf79d49a33605.json",
@@ -4522,7 +4310,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a5eb2886f95f3602b2c45905d87783af.json",
@@ -4573,7 +4361,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d269fe2e47fe5a220a78e8e318cd18c4.json",
@@ -4624,7 +4412,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/8cecb76484bc82b243e01cff683898ea.json",
@@ -4674,61 +4462,11 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/75a798c735368827db2e10e374ae1de4.json",
         "pagePath": "jobs/remote/junior-b-p-sales-representative-trackman/"
-      }
-    },
-    {
-      "id": "himalayas:plantyn-nv:https://himalayas.app/companies/plantyn-nv/jobs/auteur-enseignement-francophone",
-      "slug": "auteur-enseignement-francophone-plantyn-nv",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:plantyn-nv:https://himalayas.app/companies/plantyn-nv/jobs/auteur-enseignement-francophone",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/plantyn-nv/jobs/auteur-enseignement-francophone",
-        "title": "Auteur (Enseignement francophone)",
-        "company": "Plantyn NV",
-        "logo": "https://cdn-images.himalayas.app/b44rgl0hhx5rap1c1f7cwbqekkl5",
-        "summary": "Pourquoi devenir auteur(e) pour Plantyn ? • Pour avoir un impact : vous laissez votre marque non seulement sur vos propres élèves ou sur le matériel pédagogique que vous utilisez, mais aussi sur les…",
-        "employmentType": "Temporary",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "141 countries",
-          "worldwide": false,
-          "countries": "AF AL DZ AD AO AQ AM AT AZ BH BY BE BJ BA BW BV BG BF BI CM CF TD KM CG CD CK HR CW CY CZ CI DK DJ EG GQ ER EE SZ ET FO FI FR GF TF GA GM GE DE GH GI GR GL GP GG GN GW HU IS IR IQ IE IM IL IT JE JO KZ KE XK KW KG LV LB LS LR LY LI LT LU MG MW ML MT MQ MR MU YT MD MC ME MA MZ NA NL NE NG MK NO OM PL PT QA RO RW RE BL PM SM ST SA SN RS SC SL SK SI SO ZA SS ES SD SJ SE CH SY TJ TZ TG TN TR TM UG UA AE GB UZ EH YE ZM ZW AX",
-          "openRegions": [],
-          "regions": [
-            "asia",
-            "africa",
-            "middleEast"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-16T21:37:46.000Z",
-        "expiresAt": "2027-02-14T21:37:46.000Z",
-        "applicationUrl": "https://himalayas.app/companies/plantyn-nv/jobs/auteur-enseignement-francophone?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/plantyn-nv/jobs/auteur-enseignement-francophone",
-        "studentFit": {
-          "score": 65,
-          "reasons": [
-            "Student or entry-level language"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-21T05:50:37.044Z",
-        "descriptionPath": "data/jobs/remote/557a6512aa5e81c96adeb86095fa702b.json",
-        "pagePath": "jobs/remote/auteur-enseignement-francophone-plantyn-nv/"
       }
     },
     {
@@ -4780,7 +4518,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/4f8b8b7861caff1f6cd2e5eea5860d31.json",
@@ -4830,7 +4568,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a9a62a69a6b817687a9726bcdbee50b5.json",
@@ -4886,7 +4624,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/5a1e5c6df9322d70beabadbf4210354b.json",
@@ -4942,7 +4680,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a702f5ba3bb2c28a1252a114c6b48785.json",
@@ -4998,7 +4736,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/c999a43216d7cab7d21d30eb61a50bc5.json",
@@ -5054,7 +4792,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/69aa3bdea068dddcb15a5df95a575fd4.json",
@@ -5110,7 +4848,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ca64eb0226122c8abac032ce9ac2766c.json",
@@ -5166,7 +4904,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a077148b71125b5ad608d8f7720dae18.json",
@@ -5222,7 +4960,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/47bd6cd676e08dc3c18c1d83ccabb4b8.json",
@@ -5278,7 +5016,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/524a7a43aaa4feb91f8600a09435df29.json",
@@ -5334,7 +5072,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/e5849ef1eff7b9ad069d752c2c69a1c6.json",
@@ -5390,7 +5128,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ebef690f1a79b0da43774236fdf6d592.json",
@@ -5446,7 +5184,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/5ca9b6a69a1f66b4b15900a33f70bcbc.json",
@@ -5502,123 +5240,11 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/c788905cd39edba8c81c1889d1e3b741.json",
         "pagePath": "jobs/remote/language-alignment-resource-partner-lithuanian-freelance-ai-trainer-projec-invisible-technologies/"
-      }
-    },
-    {
-      "id": "himalayas:inv:https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-czech-freelance-ai-trainer-project",
-      "slug": "language-alignment-resource-partner-czech-freelance-ai-trainer-project-invisible-technologies",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:inv:https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-czech-freelance-ai-trainer-project",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-czech-freelance-ai-trainer-project",
-        "title": "Language Alignment & Resource Partner (Czech) - Freelance AI Trainer Project",
-        "company": "Invisible Technologies",
-        "logo": "https://cdn-images.himalayas.app/hugty4e1xzzccz96n63gfd888sas",
-        "summary": "Project Overview We are sourcing independent Language Alignment & Resource Partners (LARPs) to provide native-level Czech language vetting and QA for a specialized AI data project.",
-        "employmentType": "Contract",
-        "level": "Entry-level",
-        "salary": {
-          "min": 6,
-          "max": 65,
-          "currency": "USD",
-          "period": "hourly"
-        },
-        "eligibility": {
-          "label": "Worldwide",
-          "worldwide": true,
-          "countries": "",
-          "openRegions": [],
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia",
-            "middleEast"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-13T17:00:31.000Z",
-        "expiresAt": "2027-02-11T17:00:31.000Z",
-        "applicationUrl": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-czech-freelance-ai-trainer-project?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-czech-freelance-ai-trainer-project",
-        "studentFit": {
-          "score": 65,
-          "reasons": [
-            "Student or entry-level language"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-21T05:50:37.044Z",
-        "descriptionPath": "data/jobs/remote/6c60913146198b67ee76e399ac6e1ecb.json",
-        "pagePath": "jobs/remote/language-alignment-resource-partner-czech-freelance-ai-trainer-project-invisible-technologies/"
-      }
-    },
-    {
-      "id": "himalayas:inv:https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-norwegian-freelance-ai-trainer-project",
-      "slug": "language-alignment-resource-partner-norwegian-freelance-ai-trainer-project-invisible-technologies",
-      "closedAt": null,
-      "job": {
-        "id": "himalayas:inv:https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-norwegian-freelance-ai-trainer-project",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-norwegian-freelance-ai-trainer-project",
-        "title": "Language Alignment & Resource Partner (Norwegian) - Freelance AI Trainer Project",
-        "company": "Invisible Technologies",
-        "logo": "https://cdn-images.himalayas.app/hugty4e1xzzccz96n63gfd888sas",
-        "summary": "Project Overview We are sourcing independent Language Alignment & Resource Partners (LARPs) to provide native-level Norwegian language vetting and QA for a specialized AI data project.",
-        "employmentType": "Contract",
-        "level": "Entry-level",
-        "salary": {
-          "min": 6,
-          "max": 65,
-          "currency": "USD",
-          "period": "hourly"
-        },
-        "eligibility": {
-          "label": "Worldwide",
-          "worldwide": true,
-          "countries": "",
-          "openRegions": [],
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia",
-            "middleEast"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-12-13T17:00:30.000Z",
-        "expiresAt": "2027-02-11T17:00:30.000Z",
-        "applicationUrl": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-norwegian-freelance-ai-trainer-project?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-norwegian-freelance-ai-trainer-project",
-        "studentFit": {
-          "score": 65,
-          "reasons": [
-            "Student or entry-level language"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-21T05:50:37.044Z",
-        "descriptionPath": "data/jobs/remote/048c786623563db9698a6b2c2c732df2.json",
-        "pagePath": "jobs/remote/language-alignment-resource-partner-norwegian-freelance-ai-trainer-project-invisible-technologies/"
       }
     },
     {
@@ -5665,7 +5291,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/04c48ac8d23cf92bd3f06fd77786cf9f.json",
@@ -5715,7 +5341,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/00b01a357b4e785ce0d38a1fee0a738a.json",
@@ -5763,7 +5389,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/337b49ec6de703cbe6dd89540829c7bf.json",
@@ -5814,7 +5440,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/1c42c00c311f3af0a608862a12e1597a.json",
@@ -5865,7 +5491,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/90d24f487d64f21099c1b8fc3a94f682.json",
@@ -5921,7 +5547,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/b8796823fe2ab611264643e7eca36873.json",
@@ -5972,7 +5598,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d6958a13f620c57ffe24e680f415dea0.json",
@@ -6023,7 +5649,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/1f20a45d50bea188cc63ff72e93c1899.json",
@@ -6074,7 +5700,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/501a13a4cab76eda4b75599431d2a29f.json",
@@ -6125,7 +5751,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/90e8133d779c5b713ec265cdfac1cb3c.json",
@@ -6176,7 +5802,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/2ca0c2d15ff079a1afea9f96c057e450.json",
@@ -6231,7 +5857,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/2d08faebd44993c864a1200ba6fdde13.json",
@@ -6281,7 +5907,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/560d3ec0c49fd23f2214b7d9e8eaefc8.json",
@@ -6337,7 +5963,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/c7f43d00e85f33aacabdab7b6f27501d.json",
@@ -6392,7 +6018,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ad7cdd292dafd32feb8f1407163ddc26.json",
@@ -6442,7 +6068,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/214eb86743749bcaae4a058bc3bbab3b.json",
@@ -6493,7 +6119,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/be1c21ada90a9ffd757ac046e11538bd.json",
@@ -6544,7 +6170,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/212f62acfe488781c8446a340c562308.json",
@@ -6595,7 +6221,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/996e50dad91658ea39d8b9107288333d.json",
@@ -6646,7 +6272,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/8f4c741c0fc2f2faddfca0d52859eb97.json",
@@ -6697,7 +6323,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/e185cc679272053d566e282c1debfb18.json",
@@ -6753,7 +6379,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ab6917d41e66884bf639c5109a2f1626.json",
@@ -6804,7 +6430,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/0e17a62a289f14d395a5a2b53b506846.json",
@@ -6860,7 +6486,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/5b6939637eb53b2490d933980bb9ced0.json",
@@ -6910,7 +6536,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/ec19bef623097ef1517bfae38a439c3c.json",
@@ -6965,7 +6591,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/98e4788a46ab88d59eccf1729dbe8201.json",
@@ -7016,7 +6642,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/958325024ef47e7aa2cd8898355cccda.json",
@@ -7066,7 +6692,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/121a89114200755e118520c03321aa19.json",
@@ -7116,7 +6742,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/962ea9bb413f395fc249dd540b758b8c.json",
@@ -7166,7 +6792,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/e7808a44d8c90b915e365791bb0a3527.json",
@@ -7217,7 +6843,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/3baf7c196a654962c015c98301f90bb3.json",
@@ -7268,7 +6894,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a3d83a90c1b7f2ba81d79bfeb15c47cd.json",
@@ -7319,7 +6945,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/b575790900048527fcfcf276542471a6.json",
@@ -7370,7 +6996,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/45950e372d31e1637c18be75cfff91ce.json",
@@ -7420,7 +7046,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/880eaf48230800cd86aaeaec0f613b01.json",
@@ -7470,7 +7096,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/a3e9ba8ffd55af620ede080d51e78166.json",
@@ -7521,7 +7147,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/d3947b8e0c7f68fab75ea8e94e7d2f04.json",
@@ -7571,7 +7197,7 @@
           "status": "passed",
           "flags": []
         },
-        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
         "beginner": true,
         "firstSeenAt": "2026-12-21T05:50:37.044Z",
         "descriptionPath": "data/jobs/remote/659fd9c131291970a3d95d41e7cc4dfb.json",
@@ -7579,18 +7205,495 @@
       }
     },
     {
-      "id": "himalayas:grupo-tecnospeed:https://himalayas.app/companies/grupo-tecnospeed/jobs/estagio-em-consultoria-tecnica",
-      "slug": "estagio-em-consultoria-tecnica-grupo-tecnospeed",
+      "id": "himalayas:hackerrank:https://himalayas.app/companies/hackerrank/jobs/campus-crew-ambassador-student-program",
+      "slug": "campus-crew-ambassador-student-program-hackerrank",
       "closedAt": null,
       "job": {
-        "id": "himalayas:grupo-tecnospeed:https://himalayas.app/companies/grupo-tecnospeed/jobs/estagio-em-consultoria-tecnica",
+        "id": "himalayas:hackerrank:https://himalayas.app/companies/hackerrank/jobs/campus-crew-ambassador-student-program",
         "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/grupo-tecnospeed/jobs/estagio-em-consultoria-tecnica",
-        "title": "Estágio em Consultoria Técnica",
-        "company": "Grupo TecnoSpeed 💙",
+        "sourceId": "https://himalayas.app/companies/hackerrank/jobs/campus-crew-ambassador-student-program",
+        "title": "Campus Crew Ambassador (Student Program)",
+        "company": "HackerRank",
+        "logo": "https://cdn-images.himalayas.app/xudoju7lrxs5776m3b709apjbtan",
+        "summary": "HackerRank helps companies like NVIDIA, Amazon, and Microsoft hire and upskill the next generation of developers based on skills, not pedigree.",
+        "employmentType": "Volunteer",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Worldwide",
+          "worldwide": true,
+          "countries": "",
+          "openRegions": [],
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-29T23:33:50.000Z",
+        "expiresAt": "2027-02-27T23:33:50.000Z",
+        "applicationUrl": "https://himalayas.app/companies/hackerrank/jobs/campus-crew-ambassador-student-program?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/hackerrank/jobs/campus-crew-ambassador-student-program",
+        "studentFit": {
+          "score": 77,
+          "reasons": [
+            "Student or entry-level language",
+            "Part-time"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-30T06:43:18.809Z",
+        "descriptionPath": "data/jobs/remote/0921d546b8f3c5fbbde38d81ff04cdeb.json",
+        "pagePath": "jobs/remote/campus-crew-ambassador-student-program-hackerrank/"
+      }
+    },
+    {
+      "id": "himalayas:hire-hangar:https://himalayas.app/companies/hire-hangar/jobs/patient-coordinator",
+      "slug": "patient-coordinator-hire-hangar",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:hire-hangar:https://himalayas.app/companies/hire-hangar/jobs/patient-coordinator",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/hire-hangar/jobs/patient-coordinator",
+        "title": "Patient Coordinator",
+        "company": "Hire Hangar",
         "logo": null,
-        "summary": "Quer dar o start na sua carreira em Consultoria Técnica aqui na TecnoSpeed?",
-        "employmentType": "Internship",
+        "summary": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
+        "employmentType": "Contract",
+        "level": "Entry-level",
+        "salary": {
+          "min": 800,
+          "max": 1300,
+          "currency": "USD",
+          "period": "monthly"
+        },
+        "eligibility": {
+          "label": "12 countries",
+          "worldwide": false,
+          "countries": "AR BO CL CO EC HT HN MX NI PA PY ZA",
+          "openRegions": [],
+          "regions": [
+            "southAmerica",
+            "africa"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-30T01:56:48.000Z",
+        "expiresAt": "2027-02-28T01:56:47.000Z",
+        "applicationUrl": "https://himalayas.app/companies/hire-hangar/jobs/patient-coordinator?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/hire-hangar/jobs/patient-coordinator",
+        "studentFit": {
+          "score": 73,
+          "reasons": [
+            "Student or entry-level language",
+            "2 years or less"
+          ],
+          "maxYears": 2,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-30T06:43:18.809Z",
+        "descriptionPath": "data/jobs/remote/a9156ad4b6ef28d8cf208d657e9ca74b.json",
+        "pagePath": "jobs/remote/patient-coordinator-hire-hangar/"
+      }
+    },
+    {
+      "id": "jobicy:172713",
+      "slug": "influencer-marketing-coordinator-jr-associate-fresh-prints",
+      "closedAt": null,
+      "job": {
+        "id": "jobicy:172713",
+        "source": "Jobicy",
+        "sourceId": "172713",
+        "title": "Influencer Marketing Coordinator (Jr. Associate)",
+        "company": "Fresh Prints",
+        "logo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/d38b1af3-221.jpeg",
+        "summary": "Fresh Prints is hiring an Influencer Marketing Coordinator to find, reach, and manage the creators behind our campus campaigns. You will own the top of our influencer pipeline: scouting creators who…",
+        "employmentType": "Full-time",
+        "level": "Any",
+        "salary": null,
+        "eligibility": {
+          "label": "Philippines",
+          "worldwide": false,
+          "countries": "PH",
+          "openRegions": [],
+          "regions": [
+            "asia"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-28T21:16:53+00:00",
+        "expiresAt": null,
+        "applicationUrl": "https://jobicy.com/jobs/172713-influencer-marketing-coordinator-jr-associate",
+        "sourceUrl": "https://jobicy.com/jobs/172713-influencer-marketing-coordinator-jr-associate",
+        "studentFit": {
+          "score": 73,
+          "reasons": [
+            "Student or entry-level language",
+            "2 years or less"
+          ],
+          "maxYears": 2,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-29T07:18:50.943Z",
+        "descriptionPath": "data/jobs/remote/c0f57d277344f7a3831a5922f2344391.json",
+        "pagePath": "jobs/remote/influencer-marketing-coordinator-jr-associate-fresh-prints/"
+      }
+    },
+    {
+      "id": "himalayas:phil-am-insurance-llc:https://himalayas.app/companies/phil-am-insurance-llc/jobs/insurance-contracting-administrator",
+      "slug": "insurance-contracting-administrator-phil-am-insurance-llc",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:phil-am-insurance-llc:https://himalayas.app/companies/phil-am-insurance-llc/jobs/insurance-contracting-administrator",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/phil-am-insurance-llc/jobs/insurance-contracting-administrator",
+        "title": "Insurance Contracting Administrator",
+        "company": "Phil-Am Insurance LLC",
+        "logo": null,
+        "summary": "Position Summary Phil-Am Insurance Agency is seeking a detail-oriented Insurance Contracting Administrator based in the Philippines to support the contracting, credentialing, and onboarding of U.",
+        "employmentType": "Contract",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Philippines",
+          "worldwide": false,
+          "countries": "PH",
+          "openRegions": [],
+          "regions": [
+            "asia"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-28T16:09:12.000Z",
+        "expiresAt": "2027-02-26T16:09:12.000Z",
+        "applicationUrl": "https://himalayas.app/companies/phil-am-insurance-llc/jobs/insurance-contracting-administrator?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/phil-am-insurance-llc/jobs/insurance-contracting-administrator",
+        "studentFit": {
+          "score": 73,
+          "reasons": [
+            "Student or entry-level language",
+            "1 year or less"
+          ],
+          "maxYears": 1,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-28T22:36:59.754Z",
+        "descriptionPath": "data/jobs/remote/b74885e5dd3959774f848de26ed2548d.json",
+        "pagePath": "jobs/remote/insurance-contracting-administrator-phil-am-insurance-llc/"
+      }
+    },
+    {
+      "id": "himalayas:hire-hangar:https://himalayas.app/companies/hire-hangar/jobs/client-implementation-operations-analyst",
+      "slug": "client-implementation-operations-analyst-hire-hangar",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:hire-hangar:https://himalayas.app/companies/hire-hangar/jobs/client-implementation-operations-analyst",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/hire-hangar/jobs/client-implementation-operations-analyst",
+        "title": "Client Implementation & Operations Analyst",
+        "company": "Hire Hangar",
+        "logo": null,
+        "summary": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
+        "employmentType": "Contract",
+        "level": "Entry-level",
+        "salary": {
+          "min": 800,
+          "max": 1200,
+          "currency": "USD",
+          "period": "monthly"
+        },
+        "eligibility": {
+          "label": "9 countries",
+          "worldwide": false,
+          "countries": "AR CL CO EG GT MX MA PE ZA",
+          "openRegions": [],
+          "regions": [
+            "southAmerica",
+            "africa"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-30T01:48:00.000Z",
+        "expiresAt": "2027-02-28T01:48:00.000Z",
+        "applicationUrl": "https://himalayas.app/companies/hire-hangar/jobs/client-implementation-operations-analyst?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/hire-hangar/jobs/client-implementation-operations-analyst",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-30T06:43:18.809Z",
+        "descriptionPath": "data/jobs/remote/68fcd1b85c4fd314c276d32a4dfd08be.json",
+        "pagePath": "jobs/remote/client-implementation-operations-analyst-hire-hangar/"
+      }
+    },
+    {
+      "id": "himalayas:tcc-com:https://himalayas.app/companies/tcc-com/jobs/auxiliar-digitacion-agencia-de-aduanas-7642464914",
+      "slug": "auxiliar-digitacion-agencia-de-aduanas-tcc",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:tcc-com:https://himalayas.app/companies/tcc-com/jobs/auxiliar-digitacion-agencia-de-aduanas-7642464914",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/tcc-com/jobs/auxiliar-digitacion-agencia-de-aduanas-7642464914",
+        "title": "Auxiliar Digitación - Agencia de Aduanas",
+        "company": "TCC",
+        "logo": "https://cdn-images.himalayas.app/yosbnfet6umqpilnki4ehj2k8pa1",
+        "summary": "En el grupo logístico TCC nos encontramos en la búsqueda de un Auxiliar de Digitación.",
+        "employmentType": "Contract",
+        "level": "Entry-level",
+        "salary": {
+          "min": 2306416,
+          "max": 2306416,
+          "currency": "COP",
+          "period": "monthly"
+        },
+        "eligibility": {
+          "label": "Colombia",
+          "worldwide": false,
+          "countries": "CO",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-29T23:52:38.000Z",
+        "expiresAt": "2027-02-27T23:52:38.000Z",
+        "applicationUrl": "https://himalayas.app/companies/tcc-com/jobs/auxiliar-digitacion-agencia-de-aduanas-7642464914?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/tcc-com/jobs/auxiliar-digitacion-agencia-de-aduanas-7642464914",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-30T06:43:18.809Z",
+        "descriptionPath": "data/jobs/remote/e4ade251d1a3df48a58b8bd9c8879d52.json",
+        "pagePath": "jobs/remote/auxiliar-digitacion-agencia-de-aduanas-tcc/"
+      }
+    },
+    {
+      "id": "himalayas:inv:https://himalayas.app/companies/inv/jobs/religion-specialist-freelance-ai-trainer-project",
+      "slug": "religion-specialist-freelance-ai-trainer-project-invisible-technologies",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:inv:https://himalayas.app/companies/inv/jobs/religion-specialist-freelance-ai-trainer-project",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/inv/jobs/religion-specialist-freelance-ai-trainer-project",
+        "title": "Religion Specialist – Freelance AI Trainer Project",
+        "company": "Invisible Technologies",
+        "logo": "https://cdn-images.himalayas.app/hugty4e1xzzccz96n63gfd888sas",
+        "summary": "Are you knowledgeable about religion or religious studies and eager to shape the future of AI?",
+        "employmentType": "Contract",
+        "level": "Entry-level",
+        "salary": {
+          "min": 6,
+          "max": 65,
+          "currency": "USD",
+          "period": "hourly"
+        },
+        "eligibility": {
+          "label": "Worldwide",
+          "worldwide": true,
+          "countries": "",
+          "openRegions": [],
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-29T23:23:22.000Z",
+        "expiresAt": "2027-02-27T23:23:22.000Z",
+        "applicationUrl": "https://himalayas.app/companies/inv/jobs/religion-specialist-freelance-ai-trainer-project?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/inv/jobs/religion-specialist-freelance-ai-trainer-project",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-30T06:43:18.809Z",
+        "descriptionPath": "data/jobs/remote/eb7192c6c258bf4cbee93057f04f0d2c.json",
+        "pagePath": "jobs/remote/religion-specialist-freelance-ai-trainer-project-invisible-technologies/"
+      }
+    },
+    {
+      "id": "himalayas:inv:https://himalayas.app/companies/inv/jobs/investment-specialist-freelance-ai-trainer-project",
+      "slug": "investment-specialist-freelance-ai-trainer-project-invisible-technologies",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:inv:https://himalayas.app/companies/inv/jobs/investment-specialist-freelance-ai-trainer-project",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/inv/jobs/investment-specialist-freelance-ai-trainer-project",
+        "title": "Investment Specialist – Freelance AI Trainer Project",
+        "company": "Invisible Technologies",
+        "logo": "https://cdn-images.himalayas.app/hugty4e1xzzccz96n63gfd888sas",
+        "summary": "Are you knowledgeable about investments and eager to shape the future of AI?",
+        "employmentType": "Contract",
+        "level": "Entry-level",
+        "salary": {
+          "min": 6,
+          "max": 65,
+          "currency": "USD",
+          "period": "hourly"
+        },
+        "eligibility": {
+          "label": "Worldwide",
+          "worldwide": true,
+          "countries": "",
+          "openRegions": [],
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-29T23:19:56.000Z",
+        "expiresAt": "2027-02-27T23:19:55.000Z",
+        "applicationUrl": "https://himalayas.app/companies/inv/jobs/investment-specialist-freelance-ai-trainer-project?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/inv/jobs/investment-specialist-freelance-ai-trainer-project",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-30T06:43:18.809Z",
+        "descriptionPath": "data/jobs/remote/16e716b19eaaa66003df3188dab82d0e.json",
+        "pagePath": "jobs/remote/investment-specialist-freelance-ai-trainer-project-invisible-technologies/"
+      }
+    },
+    {
+      "id": "himalayas:rezifi:https://himalayas.app/companies/rezifi/jobs/junior-react-developer",
+      "slug": "junior-react-developer-rezifi",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:rezifi:https://himalayas.app/companies/rezifi/jobs/junior-react-developer",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/rezifi/jobs/junior-react-developer",
+        "title": "Junior React Developer",
+        "company": "Rezifi",
+        "logo": "https://cdn-images.himalayas.app/frd0opdjsm3n65e1yz998t73v1oy",
+        "summary": "Rezifi is looking for a junior React developer to build the screens job seekers use to edit a resume, find a job and send an application.",
+        "employmentType": "Full-time",
+        "level": "Entry-level",
+        "salary": {
+          "min": 800000,
+          "max": 1000000,
+          "currency": "INR",
+          "period": "annual"
+        },
+        "eligibility": {
+          "label": "India",
+          "worldwide": false,
+          "countries": "IN",
+          "openRegions": [],
+          "regions": [
+            "asia"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-29T21:37:20.000Z",
+        "expiresAt": "2027-01-28T13:36:36.000Z",
+        "applicationUrl": "https://himalayas.app/companies/rezifi/jobs/junior-react-developer?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/rezifi/jobs/junior-react-developer",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-30T06:43:18.809Z",
+        "descriptionPath": "data/jobs/remote/d4d8ae055b8b3fe93a629fb4bfd57f35.json",
+        "pagePath": "jobs/remote/junior-react-developer-rezifi/"
+      }
+    },
+    {
+      "id": "himalayas:deal-group:https://himalayas.app/companies/deal-group/jobs/assistente-de-monitoracao-noturno",
+      "slug": "assistente-de-monitoracao-noturno-deal-group",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:deal-group:https://himalayas.app/companies/deal-group/jobs/assistente-de-monitoracao-noturno",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/deal-group/jobs/assistente-de-monitoracao-noturno",
+        "title": "Assistente de Monitoração - Noturno",
+        "company": "Deal Group",
+        "logo": null,
+        "summary": "Responsabilidades: • Acompanhar e analisar o desempenho dos sistemas, aplicações, redes e infraestrutura, utilizando ferramentas de monitoração como: Datadog, Zabbix, Grafana, etc.",
+        "employmentType": "Full-time",
         "level": "Entry-level",
         "salary": null,
         "eligibility": {
@@ -7603,10 +7706,202 @@
           ],
           "confidence": "verified"
         },
-        "publishedAt": "2026-12-29T15:48:32.000Z",
-        "expiresAt": "2027-02-27T15:48:31.000Z",
-        "applicationUrl": "https://himalayas.app/companies/grupo-tecnospeed/jobs/estagio-em-consultoria-tecnica?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/grupo-tecnospeed/jobs/estagio-em-consultoria-tecnica",
+        "publishedAt": "2026-12-29T20:30:39.000Z",
+        "expiresAt": "2027-02-27T20:30:38.000Z",
+        "applicationUrl": "https://himalayas.app/companies/deal-group/jobs/assistente-de-monitoracao-noturno?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/deal-group/jobs/assistente-de-monitoracao-noturno",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-30T06:43:18.809Z",
+        "descriptionPath": "data/jobs/remote/10edf757d63ceaf0f0c0612533316cbd.json",
+        "pagePath": "jobs/remote/assistente-de-monitoracao-noturno-deal-group/"
+      }
+    },
+    {
+      "id": "himalayas:principia:https://himalayas.app/companies/principia/jobs/analista-de-e-commerce-jr-gestao-de-creators-e-lives-tiktok-shop",
+      "slug": "analista-de-e-commerce-jr-gestao-de-creators-e-lives-tiktok-shop-principia",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:principia:https://himalayas.app/companies/principia/jobs/analista-de-e-commerce-jr-gestao-de-creators-e-lives-tiktok-shop",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/principia/jobs/analista-de-e-commerce-jr-gestao-de-creators-e-lives-tiktok-shop",
+        "title": "Analista de E-commerce Jr. - Gestão de Creators e Lives - TikTok Shop",
+        "company": "Principia",
+        "logo": "https://cdn-images.himalayas.app/188a5vo6ycby4wygvrdam1q5ieey",
+        "summary": "Objetivo da posição Atuar na gestão comercial e estratégica de uma carteira de creators do TikTok Shop, com foco no planejamento, organização e execução da grade de lives, principalmente de quarta-fe…",
+        "employmentType": "Full-time",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Brazil",
+          "worldwide": false,
+          "countries": "BR",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-29T19:42:09.000Z",
+        "expiresAt": "2027-02-27T19:42:08.000Z",
+        "applicationUrl": "https://himalayas.app/companies/principia/jobs/analista-de-e-commerce-jr-gestao-de-creators-e-lives-tiktok-shop?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/principia/jobs/analista-de-e-commerce-jr-gestao-de-creators-e-lives-tiktok-shop",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-30T06:43:18.809Z",
+        "descriptionPath": "data/jobs/remote/4f46f5af0bea7dbe2497b4bdd4883d5d.json",
+        "pagePath": "jobs/remote/analista-de-e-commerce-jr-gestao-de-creators-e-lives-tiktok-shop-principia/"
+      }
+    },
+    {
+      "id": "himalayas:maxtrack-tecnologia-e-servicos-ltda:https://himalayas.app/companies/maxtrack-tecnologia-e-servicos-ltda/jobs/analista-de-suporte-jr-atendimento-exclusiva-para-pessoas-com-deficiencia",
+      "slug": "analista-de-suporte-jr-atendimento-exclusiva-para-pessoas-com-deficiencia-maxtrack-tecnologia-e-servicos-ltda",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:maxtrack-tecnologia-e-servicos-ltda:https://himalayas.app/companies/maxtrack-tecnologia-e-servicos-ltda/jobs/analista-de-suporte-jr-atendimento-exclusiva-para-pessoas-com-deficiencia",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/maxtrack-tecnologia-e-servicos-ltda/jobs/analista-de-suporte-jr-atendimento-exclusiva-para-pessoas-com-deficiencia",
+        "title": "Analista de Suporte JR - Atendimento - Exclusiva para pessoas com deficiência",
+        "company": "MAXTRACK TECNOLOGIA E SERVICOS LTDA.",
+        "logo": "https://cdn-images.himalayas.app/cvkbfmp8wc1qdqnz9q0uyf6lbt6h",
+        "summary": "Sobre a Maxtrack Com 25 anos de mercado, a Maxtrack é referência em gestão de frotas, eficiência logística e tecnologia para rastreamento veicular de alta performance.",
+        "employmentType": "Full-time",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Brazil",
+          "worldwide": false,
+          "countries": "BR",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-29T15:53:02.000Z",
+        "expiresAt": "2027-02-27T15:53:02.000Z",
+        "applicationUrl": "https://himalayas.app/companies/maxtrack-tecnologia-e-servicos-ltda/jobs/analista-de-suporte-jr-atendimento-exclusiva-para-pessoas-com-deficiencia?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/maxtrack-tecnologia-e-servicos-ltda/jobs/analista-de-suporte-jr-atendimento-exclusiva-para-pessoas-com-deficiencia",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-29T20:05:24.847Z",
+        "descriptionPath": "data/jobs/remote/44a9e644543fd92fc986ac2ad9599524.json",
+        "pagePath": "jobs/remote/analista-de-suporte-jr-atendimento-exclusiva-para-pessoas-com-deficiencia-maxtrack-tecnologia-e-servicos-ltda/"
+      }
+    },
+    {
+      "id": "himalayas:7comm:https://himalayas.app/companies/7comm/jobs/analista-de-qualidade-qa-junior",
+      "slug": "analista-de-qualidade-qa-junior-7comm",
+      "closedAt": null,
+      "job": {
+        "id": "himalayas:7comm:https://himalayas.app/companies/7comm/jobs/analista-de-qualidade-qa-junior",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/7comm/jobs/analista-de-qualidade-qa-junior",
+        "title": "Analista de Qualidade (QA) Júnior",
+        "company": "7COMm",
+        "logo": null,
+        "summary": "Na nossa jornada, cada talento importa. Valorizamos o desenvolvimento individual, o trabalho em equipe e a troca constante de conhecimento, pois acreditamos que é assim que crescemos juntos.",
+        "employmentType": "Contract",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Brazil",
+          "worldwide": false,
+          "countries": "BR",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-29T12:32:33.000Z",
+        "expiresAt": "2027-02-27T12:32:32.000Z",
+        "applicationUrl": "https://himalayas.app/companies/7comm/jobs/analista-de-qualidade-qa-junior?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/7comm/jobs/analista-de-qualidade-qa-junior",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-30T06:43:18.809Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-29T20:05:24.847Z",
+        "descriptionPath": "data/jobs/remote/f95b22ac7fe8e107b39e5838a75d8bde.json",
+        "pagePath": "jobs/remote/analista-de-qualidade-qa-junior-7comm/"
+      }
+    },
+    {
+      "id": "himalayas:par-servicios-integrales:https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
+      "slug": "aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst-par-servicios-integrales",
+      "closedAt": "2026-12-30T06:49:11.979Z",
+      "job": {
+        "id": "himalayas:par-servicios-integrales:https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
+        "title": "Aprendiz SENA de Seguridad y Salud en el Trabajo (SST)",
+        "company": "PAR Servicios Integrales",
+        "logo": "https://cdn-images.himalayas.app/1rqsypjvdhoz3dh6xdx1f2nm29ib",
+        "summary": "¡Impulsa tu futuro profesional con Par Servicios Integrales!",
+        "employmentType": "Internship",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Colombia",
+          "worldwide": false,
+          "countries": "CO",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-27T03:19:01.000Z",
+        "expiresAt": "2027-02-25T03:19:00.000Z",
+        "applicationUrl": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/par-servicios-integrales/jobs/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst",
         "studentFit": {
           "score": 83,
           "reasons": [
@@ -7622,26 +7917,31 @@
         },
         "lastSeenAt": "2026-12-29T20:05:24.847Z",
         "beginner": true,
-        "firstSeenAt": "2026-12-29T20:05:24.847Z",
-        "descriptionPath": "data/jobs/remote/cc11d11bbf0c793e00ece77b99f8b205.json",
-        "pagePath": "jobs/remote/estagio-em-consultoria-tecnica-grupo-tecnospeed/"
+        "firstSeenAt": "2026-12-27T18:07:01.387Z",
+        "descriptionPath": "data/jobs/remote/bcbd315af75db383371557202edbcb63.json",
+        "pagePath": "jobs/remote/aprendiz-sena-de-seguridad-y-salud-en-el-trabajo-sst-par-servicios-integrales/"
       }
     },
     {
-      "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico",
-      "slug": "ai-safety-evaluator-spanish-mexico-deccan-ai",
-      "closedAt": null,
+      "id": "himalayas:the-lonely-entrepreneur:https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist",
+      "slug": "small-business-sales-specialist-the-lonely-entrepreneur",
+      "closedAt": "2026-12-30T06:49:11.979Z",
       "job": {
-        "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico",
+        "id": "himalayas:the-lonely-entrepreneur:https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist",
         "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico",
-        "title": "AI Safety Evaluator – Spanish (Mexico)",
-        "company": "Deccan AI",
-        "logo": "https://cdn-images.himalayas.app/eo4yc0w92wlellnvqais2lp98lml",
-        "summary": "Location: Mexico (Candidates must currently reside in Mexico) Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months About the Project We are looking for native or near-native Mexican Spanish s…",
-        "employmentType": "Part-time",
-        "level": "Mid-level, Entry-level",
-        "salary": null,
+        "sourceId": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist",
+        "title": "Small Business Sales Specialist",
+        "company": "The Lonely Entrepreneur",
+        "logo": "https://cdn-images.himalayas.app/rs4vs672lqejied4u9872gjzndlx",
+        "summary": "The Lonely Entrepreneur exists because founders are overwhelmed, isolated, and unsure who to trust—especially in an AI-driven economy.",
+        "employmentType": "Full-time",
+        "level": "Entry-level",
+        "salary": {
+          "min": 45000,
+          "max": 55000,
+          "currency": "USD",
+          "period": "annual"
+        },
         "eligibility": {
           "label": "Worldwide",
           "worldwide": true,
@@ -7655,10 +7955,167 @@
           ],
           "confidence": "verified"
         },
-        "publishedAt": "2026-12-28T22:55:52.000Z",
-        "expiresAt": "2027-01-27T06:25:25.000Z",
-        "applicationUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico",
+        "publishedAt": "2026-12-19T23:44:00.000Z",
+        "expiresAt": "2027-01-18T16:34:17.000Z",
+        "applicationUrl": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist",
+        "studentFit": {
+          "score": 83,
+          "reasons": [
+            "Student or entry-level language",
+            "Internship"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-21T05:50:37.044Z",
+        "descriptionPath": "data/jobs/remote/6afc2b490ebdd93b62487bd1804718a3.json",
+        "pagePath": "jobs/remote/small-business-sales-specialist-the-lonely-entrepreneur/"
+      }
+    },
+    {
+      "id": "himalayas:the-lonely-entrepreneur:https://himalayas.app/companies/the-lonely-entrepreneur/jobs/digital-marketing-coordinator",
+      "slug": "digital-marketing-coordinator-the-lonely-entrepreneur",
+      "closedAt": "2026-12-30T06:49:11.979Z",
+      "job": {
+        "id": "himalayas:the-lonely-entrepreneur:https://himalayas.app/companies/the-lonely-entrepreneur/jobs/digital-marketing-coordinator",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/digital-marketing-coordinator",
+        "title": "Digital Marketing Coordinator",
+        "company": "The Lonely Entrepreneur",
+        "logo": "https://cdn-images.himalayas.app/rs4vs672lqejied4u9872gjzndlx",
+        "summary": "The Lonely Entrepreneur exists because founders are overwhelmed, isolated, and unsure who to trust—especially in an AI-driven economy.",
+        "employmentType": "Full-time",
+        "level": "Entry-level",
+        "salary": {
+          "min": 52000,
+          "max": 65000,
+          "currency": "USD",
+          "period": "annual"
+        },
+        "eligibility": {
+          "label": "Worldwide",
+          "worldwide": true,
+          "countries": "",
+          "openRegions": [],
+          "regions": [
+            "africa",
+            "southAmerica",
+            "asia",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-19T23:43:59.000Z",
+        "expiresAt": "2027-01-18T16:33:42.000Z",
+        "applicationUrl": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/digital-marketing-coordinator?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/digital-marketing-coordinator",
+        "studentFit": {
+          "score": 83,
+          "reasons": [
+            "Student or entry-level language",
+            "Internship"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-21T05:50:37.044Z",
+        "descriptionPath": "data/jobs/remote/345674cb7c1f01f6a9a694f88cb28ce8.json",
+        "pagePath": "jobs/remote/digital-marketing-coordinator-the-lonely-entrepreneur/"
+      }
+    },
+    {
+      "id": "himalayas:tng-technology-consulting:https://himalayas.app/companies/tng-technology-consulting/jobs/praktikum-in-der-softwareentwicklung-m-w-d",
+      "slug": "praktikum-in-der-softwareentwicklung-m-w-d-tng-technology-consulting",
+      "closedAt": "2026-12-30T06:49:11.979Z",
+      "job": {
+        "id": "himalayas:tng-technology-consulting:https://himalayas.app/companies/tng-technology-consulting/jobs/praktikum-in-der-softwareentwicklung-m-w-d",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/tng-technology-consulting/jobs/praktikum-in-der-softwareentwicklung-m-w-d",
+        "title": "Praktikum in der Softwareentwicklung (m/w/d)",
+        "company": "TNG Technology Consulting",
+        "logo": "https://cdn-images.himalayas.app/if44miz7tfyssagxjo4j169zr0qj",
+        "summary": "du ... • willst ständig Neues lernen und hast ein Faible für technische Themen • besitzt eine schnelle Auffassungsgabe und analytisches Denkvermögen • studierst erfolgreich in einem technischen Fach…",
+        "employmentType": "Internship",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "141 countries",
+          "worldwide": false,
+          "countries": "AF AL DZ AD AO AQ AM AT AZ BH BY BE BJ BA BW BV BG BF BI CM CF TD KM CG CD CK HR CW CY CZ CI DK DJ EG GQ ER EE SZ ET FO FI FR GF TF GA GM GE DE GH GI GR GL GP GG GN GW HU IS IR IQ IE IM IL IT JE JO KZ KE XK KW KG LV LB LS LR LY LI LT LU MG MW ML MT MQ MR MU YT MD MC ME MA MZ NA NL NE NG MK NO OM PL PT QA RO RW RE BL PM SM ST SA SN RS SC SL SK SI SO ZA SS ES SD SJ SE CH SY TJ TZ TG TN TR TM UG UA AE GB UZ EH YE ZM ZW AX",
+          "openRegions": [],
+          "regions": [
+            "asia",
+            "africa",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-08T17:05:35.000Z",
+        "expiresAt": "2027-02-06T17:05:35.000Z",
+        "applicationUrl": "https://himalayas.app/companies/tng-technology-consulting/jobs/praktikum-in-der-softwareentwicklung-m-w-d?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/tng-technology-consulting/jobs/praktikum-in-der-softwareentwicklung-m-w-d",
+        "studentFit": {
+          "score": 83,
+          "reasons": [
+            "Student or entry-level language",
+            "Internship"
+          ],
+          "maxYears": null,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-21T05:50:37.044Z",
+        "descriptionPath": "data/jobs/remote/ae848002a79e7b5c29c4b461b2b00914.json",
+        "pagePath": "jobs/remote/praktikum-in-der-softwareentwicklung-m-w-d-tng-technology-consulting/"
+      }
+    },
+    {
+      "id": "himalayas:grupo-ceta:https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
+      "slug": "analista-de-rrhh-jr-guardia-grupo-ceta",
+      "closedAt": "2026-12-30T06:49:11.979Z",
+      "job": {
+        "id": "himalayas:grupo-ceta:https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
+        "title": "Analista de RRHH Jr (guardia)",
+        "company": "Grupo Ceta",
+        "logo": "https://cdn-images.himalayas.app/0k37yqsisnwnmw1bg9db8jvflx1n",
+        "summary": "🔍En Grupo Ceta estamos en búsqueda de un Analista de RRHH Jr para unirse a nuestro equipo!",
+        "employmentType": "Part-time",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Argentina",
+          "worldwide": false,
+          "countries": "AR",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-26T20:19:12.000Z",
+        "expiresAt": "2027-02-24T20:19:12.000Z",
+        "applicationUrl": "https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia",
         "studentFit": {
           "score": 77,
           "reasons": [
@@ -7674,25 +8131,179 @@
         },
         "lastSeenAt": "2026-12-29T20:05:24.847Z",
         "beginner": true,
-        "firstSeenAt": "2026-12-29T07:18:50.943Z",
-        "descriptionPath": "data/jobs/remote/707eddf37b4448409960fee5ecb16566.json",
-        "pagePath": "jobs/remote/ai-safety-evaluator-spanish-mexico-deccan-ai/"
+        "firstSeenAt": "2026-12-27T05:55:49.420Z",
+        "descriptionPath": "data/jobs/remote/d816564daad303dae2b7c5152166eaef.json",
+        "pagePath": "jobs/remote/analista-de-rrhh-jr-guardia-grupo-ceta/"
       }
     },
     {
-      "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin",
-      "slug": "ai-safety-evaluator-taiwan-mandarin-deccan-ai",
-      "closedAt": null,
+      "id": "himalayas:it-scout:https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
+      "slug": "reclutador-jr-bilingue-it-scout",
+      "closedAt": "2026-12-30T06:49:11.979Z",
       "job": {
-        "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin",
+        "id": "himalayas:it-scout:https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
         "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin",
-        "title": "AI Safety Evaluator – Taiwan Mandarin",
-        "company": "Deccan AI",
-        "logo": "https://cdn-images.himalayas.app/eo4yc0w92wlellnvqais2lp98lml",
-        "summary": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Taiwan Mandarin speaker…",
-        "employmentType": "Part-time",
-        "level": "Mid-level, Entry-level",
+        "sourceId": "https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
+        "title": "Reclutador Jr. (Bilingue)",
+        "company": "IT SCOUT",
+        "logo": "https://cdn-images.himalayas.app/syp2n8mt0e0z9ikbcosxlo38u6jd",
+        "summary": "We’re a recruiting agency match working with leading IT & Digital companies, including an international client in the iGaming sector — and we’re currently looking for a Recruiter based in Brazil to j…",
+        "employmentType": "Full-time",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Brazil",
+          "worldwide": false,
+          "countries": "BR",
+          "openRegions": [],
+          "regions": [
+            "southAmerica"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-26T21:14:08.000Z",
+        "expiresAt": "2027-02-24T21:14:07.000Z",
+        "applicationUrl": "https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/it-scout/jobs/reclutador-jr-bilingue",
+        "studentFit": {
+          "score": 73,
+          "reasons": [
+            "Student or entry-level language",
+            "1 year or less"
+          ],
+          "maxYears": 1,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-27T05:55:49.420Z",
+        "descriptionPath": "data/jobs/remote/055e39a646d2ac7b7ea6dde01170f028.json",
+        "pagePath": "jobs/remote/reclutador-jr-bilingue-it-scout/"
+      }
+    },
+    {
+      "id": "himalayas:deluxe:https://himalayas.app/companies/deluxe/jobs/localization-coordinator-subtitling-8648316407",
+      "slug": "localization-coordinator-subtitling-deluxe",
+      "closedAt": "2026-12-30T06:49:11.979Z",
+      "job": {
+        "id": "himalayas:deluxe:https://himalayas.app/companies/deluxe/jobs/localization-coordinator-subtitling-8648316407",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/deluxe/jobs/localization-coordinator-subtitling-8648316407",
+        "title": "Localization Coordinator, Subtitling",
+        "company": "Deluxe",
+        "logo": "https://cdn-images.himalayas.app/ibykunifdlgzt46yfw370hbjkwq5",
+        "summary": "Job Localization Coordinator, Subtitling Description Title: Localization Coordinator, Subtitling Reports to: Team Lead, Subtitle Coordination About the Company As the world’s leading multidisciplinar…",
+        "employmentType": "Full-time",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "Philippines",
+          "worldwide": false,
+          "countries": "PH",
+          "openRegions": [],
+          "regions": [
+            "asia"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-25T11:27:30.000Z",
+        "expiresAt": "2027-02-23T11:27:30.000Z",
+        "applicationUrl": "https://himalayas.app/companies/deluxe/jobs/localization-coordinator-subtitling-8648316407?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/deluxe/jobs/localization-coordinator-subtitling-8648316407",
+        "studentFit": {
+          "score": 73,
+          "reasons": [
+            "Student or entry-level language",
+            "2 years or less"
+          ],
+          "maxYears": 2,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-25T18:46:44.543Z",
+        "descriptionPath": "data/jobs/remote/c7e8faeace55fef82e2e2e1e0265c77b.json",
+        "pagePath": "jobs/remote/localization-coordinator-subtitling-deluxe/"
+      }
+    },
+    {
+      "id": "himalayas:hire-hangar:https://himalayas.app/companies/hire-hangar/jobs/growth-marketing-associate",
+      "slug": "growth-marketing-associate-hire-hangar",
+      "closedAt": "2026-12-30T06:49:11.979Z",
+      "job": {
+        "id": "himalayas:hire-hangar:https://himalayas.app/companies/hire-hangar/jobs/growth-marketing-associate",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/hire-hangar/jobs/growth-marketing-associate",
+        "title": "Growth & Marketing Associate",
+        "company": "Hire Hangar",
+        "logo": null,
+        "summary": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
+        "employmentType": "Contract",
+        "level": "Entry-level",
+        "salary": {
+          "min": 1000,
+          "max": 1200,
+          "currency": "USD",
+          "period": "monthly"
+        },
+        "eligibility": {
+          "label": "11 countries",
+          "worldwide": false,
+          "countries": "DZ EG GH IN LB MA PH ZA TZ TN YE",
+          "openRegions": [],
+          "regions": [
+            "africa",
+            "asia",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-23T02:34:25.000Z",
+        "expiresAt": "2027-02-21T02:34:24.000Z",
+        "applicationUrl": "https://himalayas.app/companies/hire-hangar/jobs/growth-marketing-associate?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/hire-hangar/jobs/growth-marketing-associate",
+        "studentFit": {
+          "score": 73,
+          "reasons": [
+            "Student or entry-level language",
+            "2 years or less"
+          ],
+          "maxYears": 2,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-24T06:18:12.707Z",
+        "descriptionPath": "data/jobs/remote/0f8e447125860ad2ed9998ac8e81afba.json",
+        "pagePath": "jobs/remote/growth-marketing-associate-hire-hangar/"
+      }
+    },
+    {
+      "id": "himalayas:banco-plata-s-a-institucion-de-banca-multiple:https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/business-analyst-junior-antifraud-disputes",
+      "slug": "business-analyst-junior-antifraud-disputes-banco-plata-s-a-institucion-de-banca-multiple",
+      "closedAt": "2026-12-29T22:47:01.000Z",
+      "job": {
+        "id": "himalayas:banco-plata-s-a-institucion-de-banca-multiple:https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/business-analyst-junior-antifraud-disputes",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/business-analyst-junior-antifraud-disputes",
+        "title": "Business Analyst Junior [Antifraud & Disputes]",
+        "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+        "logo": "https://cdn-images.himalayas.app/cu15rhdxs9omvo0ml1kwr014ai5y",
+        "summary": "We’re looking for a Business Analyst to join our Antifraud & Disputes team.",
+        "employmentType": "Full-time",
+        "level": "Entry-level",
         "salary": null,
         "eligibility": {
           "label": "Worldwide",
@@ -7707,15 +8318,65 @@
           ],
           "confidence": "verified"
         },
-        "publishedAt": "2026-12-28T22:55:52.000Z",
-        "expiresAt": "2027-01-27T06:06:07.000Z",
-        "applicationUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-taiwan-mandarin",
+        "publishedAt": "2026-11-19T17:00:55.000Z",
+        "expiresAt": "2026-12-29T22:47:01.000Z",
+        "applicationUrl": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/business-analyst-junior-antifraud-disputes?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/business-analyst-junior-antifraud-disputes",
         "studentFit": {
-          "score": 77,
+          "score": 73,
           "reasons": [
             "Student or entry-level language",
-            "Part-time"
+            "1 year or less"
+          ],
+          "maxYears": 1,
+          "evidence": true
+        },
+        "safety": {
+          "status": "passed",
+          "flags": []
+        },
+        "lastSeenAt": "2026-12-29T20:05:24.847Z",
+        "beginner": true,
+        "firstSeenAt": "2026-12-21T05:50:37.044Z",
+        "descriptionPath": "data/jobs/remote/8db8d7ba29c8ff39f41491a3655994d0.json",
+        "pagePath": "jobs/remote/business-analyst-junior-antifraud-disputes-banco-plata-s-a-institucion-de-banca-multiple/"
+      }
+    },
+    {
+      "id": "himalayas:plantyn-nv:https://himalayas.app/companies/plantyn-nv/jobs/auteur-enseignement-francophone",
+      "slug": "auteur-enseignement-francophone-plantyn-nv",
+      "closedAt": "2026-12-30T06:49:11.979Z",
+      "job": {
+        "id": "himalayas:plantyn-nv:https://himalayas.app/companies/plantyn-nv/jobs/auteur-enseignement-francophone",
+        "source": "Himalayas",
+        "sourceId": "https://himalayas.app/companies/plantyn-nv/jobs/auteur-enseignement-francophone",
+        "title": "Auteur (Enseignement francophone)",
+        "company": "Plantyn NV",
+        "logo": "https://cdn-images.himalayas.app/b44rgl0hhx5rap1c1f7cwbqekkl5",
+        "summary": "Pourquoi devenir auteur(e) pour Plantyn ? • Pour avoir un impact : vous laissez votre marque non seulement sur vos propres élèves ou sur le matériel pédagogique que vous utilisez, mais aussi sur les…",
+        "employmentType": "Temporary",
+        "level": "Entry-level",
+        "salary": null,
+        "eligibility": {
+          "label": "141 countries",
+          "worldwide": false,
+          "countries": "AF AL DZ AD AO AQ AM AT AZ BH BY BE BJ BA BW BV BG BF BI CM CF TD KM CG CD CK HR CW CY CZ CI DK DJ EG GQ ER EE SZ ET FO FI FR GF TF GA GM GE DE GH GI GR GL GP GG GN GW HU IS IR IQ IE IM IL IT JE JO KZ KE XK KW KG LV LB LS LR LY LI LT LU MG MW ML MT MQ MR MU YT MD MC ME MA MZ NA NL NE NG MK NO OM PL PT QA RO RW RE BL PM SM ST SA SN RS SC SL SK SI SO ZA SS ES SD SJ SE CH SY TJ TZ TG TN TR TM UG UA AE GB UZ EH YE ZM ZW AX",
+          "openRegions": [],
+          "regions": [
+            "asia",
+            "africa",
+            "middleEast"
+          ],
+          "confidence": "verified"
+        },
+        "publishedAt": "2026-12-16T21:37:46.000Z",
+        "expiresAt": "2027-02-14T21:37:46.000Z",
+        "applicationUrl": "https://himalayas.app/companies/plantyn-nv/jobs/auteur-enseignement-francophone?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/plantyn-nv/jobs/auteur-enseignement-francophone",
+        "studentFit": {
+          "score": 65,
+          "reasons": [
+            "Student or entry-level language"
           ],
           "maxYears": null,
           "evidence": true
@@ -7726,26 +8387,31 @@
         },
         "lastSeenAt": "2026-12-29T20:05:24.847Z",
         "beginner": true,
-        "firstSeenAt": "2026-12-29T07:18:50.943Z",
-        "descriptionPath": "data/jobs/remote/77012640171bbb70e6f5ec48219143f5.json",
-        "pagePath": "jobs/remote/ai-safety-evaluator-taiwan-mandarin-deccan-ai/"
+        "firstSeenAt": "2026-12-21T05:50:37.044Z",
+        "descriptionPath": "data/jobs/remote/557a6512aa5e81c96adeb86095fa702b.json",
+        "pagePath": "jobs/remote/auteur-enseignement-francophone-plantyn-nv/"
       }
     },
     {
-      "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese",
-      "slug": "ai-safety-evaluator-japanese-deccan-ai",
-      "closedAt": null,
+      "id": "himalayas:inv:https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-czech-freelance-ai-trainer-project",
+      "slug": "language-alignment-resource-partner-czech-freelance-ai-trainer-project-invisible-technologies",
+      "closedAt": "2026-12-30T06:49:11.979Z",
       "job": {
-        "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese",
+        "id": "himalayas:inv:https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-czech-freelance-ai-trainer-project",
         "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese",
-        "title": "AI Safety Evaluator – Japanese",
-        "company": "Deccan AI",
-        "logo": "https://cdn-images.himalayas.app/eo4yc0w92wlellnvqais2lp98lml",
-        "summary": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Japanese speakers curre…",
-        "employmentType": "Part-time",
-        "level": "Mid-level, Entry-level",
-        "salary": null,
+        "sourceId": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-czech-freelance-ai-trainer-project",
+        "title": "Language Alignment & Resource Partner (Czech) - Freelance AI Trainer Project",
+        "company": "Invisible Technologies",
+        "logo": "https://cdn-images.himalayas.app/hugty4e1xzzccz96n63gfd888sas",
+        "summary": "Project Overview We are sourcing independent Language Alignment & Resource Partners (LARPs) to provide native-level Czech language vetting and QA for a specialized AI data project.",
+        "employmentType": "Contract",
+        "level": "Entry-level",
+        "salary": {
+          "min": 6,
+          "max": 65,
+          "currency": "USD",
+          "period": "hourly"
+        },
         "eligibility": {
           "label": "Worldwide",
           "worldwide": true,
@@ -7759,15 +8425,14 @@
           ],
           "confidence": "verified"
         },
-        "publishedAt": "2026-12-28T22:55:52.000Z",
-        "expiresAt": "2027-01-26T12:12:31.000Z",
-        "applicationUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-japanese",
+        "publishedAt": "2026-12-13T17:00:31.000Z",
+        "expiresAt": "2027-02-11T17:00:31.000Z",
+        "applicationUrl": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-czech-freelance-ai-trainer-project?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-czech-freelance-ai-trainer-project",
         "studentFit": {
-          "score": 77,
+          "score": 65,
           "reasons": [
-            "Student or entry-level language",
-            "Part-time"
+            "Student or entry-level language"
           ],
           "maxYears": null,
           "evidence": true
@@ -7778,26 +8443,31 @@
         },
         "lastSeenAt": "2026-12-29T20:05:24.847Z",
         "beginner": true,
-        "firstSeenAt": "2026-12-29T07:18:50.943Z",
-        "descriptionPath": "data/jobs/remote/193150d2d115fc2c3d6e8652190614b0.json",
-        "pagePath": "jobs/remote/ai-safety-evaluator-japanese-deccan-ai/"
+        "firstSeenAt": "2026-12-21T05:50:37.044Z",
+        "descriptionPath": "data/jobs/remote/6c60913146198b67ee76e399ac6e1ecb.json",
+        "pagePath": "jobs/remote/language-alignment-resource-partner-czech-freelance-ai-trainer-project-invisible-technologies/"
       }
     },
     {
-      "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian",
-      "slug": "ai-safety-evaluator-indonesian-deccan-ai",
-      "closedAt": null,
+      "id": "himalayas:inv:https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-norwegian-freelance-ai-trainer-project",
+      "slug": "language-alignment-resource-partner-norwegian-freelance-ai-trainer-project-invisible-technologies",
+      "closedAt": "2026-12-30T06:49:11.979Z",
       "job": {
-        "id": "himalayas:deccan-ai:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian",
+        "id": "himalayas:inv:https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-norwegian-freelance-ai-trainer-project",
         "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian",
-        "title": "AI Safety Evaluator – Indonesian",
-        "company": "Deccan AI",
-        "logo": "https://cdn-images.himalayas.app/eo4yc0w92wlellnvqais2lp98lml",
-        "summary": "Required Location: Taguig, Philippines Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Indonesian speakers cur…",
-        "employmentType": "Part-time",
-        "level": "Mid-level, Entry-level",
-        "salary": null,
+        "sourceId": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-norwegian-freelance-ai-trainer-project",
+        "title": "Language Alignment & Resource Partner (Norwegian) - Freelance AI Trainer Project",
+        "company": "Invisible Technologies",
+        "logo": "https://cdn-images.himalayas.app/hugty4e1xzzccz96n63gfd888sas",
+        "summary": "Project Overview We are sourcing independent Language Alignment & Resource Partners (LARPs) to provide native-level Norwegian language vetting and QA for a specialized AI data project.",
+        "employmentType": "Contract",
+        "level": "Entry-level",
+        "salary": {
+          "min": 6,
+          "max": 65,
+          "currency": "USD",
+          "period": "hourly"
+        },
         "eligibility": {
           "label": "Worldwide",
           "worldwide": true,
@@ -7811,15 +8481,14 @@
           ],
           "confidence": "verified"
         },
-        "publishedAt": "2026-12-28T22:55:51.000Z",
-        "expiresAt": "2027-01-25T09:28:44.000Z",
-        "applicationUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-indonesian",
+        "publishedAt": "2026-12-13T17:00:30.000Z",
+        "expiresAt": "2027-02-11T17:00:30.000Z",
+        "applicationUrl": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-norwegian-freelance-ai-trainer-project?utm_source=api",
+        "sourceUrl": "https://himalayas.app/companies/inv/jobs/language-alignment-resource-partner-norwegian-freelance-ai-trainer-project",
         "studentFit": {
-          "score": 77,
+          "score": 65,
           "reasons": [
-            "Student or entry-level language",
-            "Part-time"
+            "Student or entry-level language"
           ],
           "maxYears": null,
           "evidence": true
@@ -7830,15 +8499,15 @@
         },
         "lastSeenAt": "2026-12-29T20:05:24.847Z",
         "beginner": true,
-        "firstSeenAt": "2026-12-29T07:18:50.943Z",
-        "descriptionPath": "data/jobs/remote/8c03cdd975be1650b8e1021a64f1e47b.json",
-        "pagePath": "jobs/remote/ai-safety-evaluator-indonesian-deccan-ai/"
+        "firstSeenAt": "2026-12-21T05:50:37.044Z",
+        "descriptionPath": "data/jobs/remote/048c786623563db9698a6b2c2c732df2.json",
+        "pagePath": "jobs/remote/language-alignment-resource-partner-norwegian-freelance-ai-trainer-project-invisible-technologies/"
       }
     },
     {
       "id": "himalayas:ista-personnel-solutions:https://himalayas.app/companies/ista-personnel-solutions/jobs/junior-procurement-support-coordinator-est-hours",
       "slug": "junior-procurement-support-coordinator-est-hours-ista-personnel-solutions",
-      "closedAt": null,
+      "closedAt": "2026-12-30T06:49:11.979Z",
       "job": {
         "id": "himalayas:ista-personnel-solutions:https://himalayas.app/companies/ista-personnel-solutions/jobs/junior-procurement-support-coordinator-est-hours",
         "source": "Himalayas",
@@ -7986,58 +8655,6 @@
         "firstSeenAt": "2026-12-26T06:06:36.181Z",
         "descriptionPath": "data/jobs/remote/3f0189cc6994144ab7fb717aa63380c9.json",
         "pagePath": "jobs/remote/pessoa-engenheira-de-ciberseguranca-junior-efi-bank/"
-      }
-    },
-    {
-      "id": "himalayas:hackerrank:https://himalayas.app/companies/hackerrank/jobs/campus-crew-ambassador-student-program",
-      "slug": "campus-crew-ambassador-student-program-hackerrank",
-      "closedAt": "2026-12-29T16:49:09.000Z",
-      "job": {
-        "id": "himalayas:hackerrank:https://himalayas.app/companies/hackerrank/jobs/campus-crew-ambassador-student-program",
-        "source": "Himalayas",
-        "sourceId": "https://himalayas.app/companies/hackerrank/jobs/campus-crew-ambassador-student-program",
-        "title": "Campus Crew Ambassador (Student Program)",
-        "company": "HackerRank",
-        "logo": "https://cdn-images.himalayas.app/xudoju7lrxs5776m3b709apjbtan",
-        "summary": "HackerRank helps companies like NVIDIA, Amazon, and Microsoft hire and upskill the next generation of developers based on skills, not pedigree.",
-        "employmentType": "Volunteer",
-        "level": "Entry-level",
-        "salary": null,
-        "eligibility": {
-          "label": "Worldwide",
-          "worldwide": true,
-          "countries": "",
-          "openRegions": [],
-          "regions": [
-            "africa",
-            "southAmerica",
-            "asia",
-            "middleEast"
-          ],
-          "confidence": "verified"
-        },
-        "publishedAt": "2026-11-19T18:14:34.000Z",
-        "expiresAt": "2026-12-29T16:49:09.000Z",
-        "applicationUrl": "https://himalayas.app/companies/hackerrank/jobs/campus-crew-ambassador-student-program?utm_source=api",
-        "sourceUrl": "https://himalayas.app/companies/hackerrank/jobs/campus-crew-ambassador-student-program",
-        "studentFit": {
-          "score": 77,
-          "reasons": [
-            "Student or entry-level language",
-            "Part-time"
-          ],
-          "maxYears": null,
-          "evidence": true
-        },
-        "safety": {
-          "status": "passed",
-          "flags": []
-        },
-        "lastSeenAt": "2026-12-29T07:18:50.943Z",
-        "beginner": true,
-        "firstSeenAt": "2026-12-21T05:50:37.044Z",
-        "descriptionPath": "data/jobs/remote/0921d546b8f3c5fbbde38d81ff04cdeb.json",
-        "pagePath": "jobs/remote/campus-crew-ambassador-student-program-hackerrank/"
       }
     },
     {

@@ -15,9 +15,10 @@ function showTypo(note, input, typo) {
   if (typo.suggestion) {
     const use = document.createElement('button');
     use.type = 'button'; use.className = 'link-button';
-    use.textContent = 'Use ' + typo.suggestion;
+    use.textContent = typo.suggestion;
+    use.setAttribute('aria-label', 'Use ' + typo.suggestion);
     use.addEventListener('click', () => { input.value = typo.suggestion; note.textContent = 'Address updated. Press Subscribe to continue.'; input.focus(); });
-    note.append('Did you mean ', use, '? ');
+    note.append('Did you mean ', use, '? Tap it to use it. ');
   }
   note.append('If your address is right as typed, press Subscribe again.');
 }

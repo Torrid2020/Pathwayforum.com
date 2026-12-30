@@ -67,7 +67,8 @@ export function mountNewsletter(box) {
     const button = form.querySelector('button');
     button.disabled = true; note.textContent = 'Signing you up…';
     const result = await sendForm({ kind: 'newsletter', data: { firstName: data.FIRSTNAME || '', email: data.EMAIL }, honeypot: data.botcheck, token: await check.getToken() });
-    check.reset(); button.disabled = false;
+    if (result.reason !== 'human-check') check.reset(); // keep a tick that arrived after the wait, so the next press goes through
+    button.disabled = false;
     if (result.ok) { form.reset(); keptAsTyped = ''; note.textContent = SENT_MESSAGE.replace('{email}', data.EMAIL); }
     else note.textContent = fixableMessage(result) || 'Sorry, sign-up did not go through. Please try again, or join the Pathway Forum WhatsApp group.';
   });

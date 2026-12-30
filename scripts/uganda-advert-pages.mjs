@@ -23,6 +23,7 @@ export function advertLinks(html,base,pattern){
 }
 
 const GENERIC=/^(?:view|more|read|see|apply|download|open|opportunity)?\s*(?:job\s*)?(?:details?|more|now|here)?$/i;
+const CLOSED=/\b(?:this |the )?deadline has (?:now )?passed\b|\b(?:this|the) (?:vacancy|position|job|advert(?:isement)?|post) (?:is|has) (?:now )?(?:closed|expired)\b|\bno longer accepting applications\b|\bapplications? (?:are |is )?now closed\b/i;
 const NOT_A_JOB=/scholarship|fellowship program|mobility|admission|tender|\bbids?\b|shortlist|interview|results|volunteer|fraud/i;
 
 function titleOf(html,label){
@@ -65,7 +66,12 @@ export function parseAdvert(raw,link,{now=Date.now(),fromSlug=false,requireDate=
  const html=clean(raw),text=plain(html);
  const title=(fromSlug?slugTitle(link.url):titleOf(html,link.label)).replace(/,?\s*#\d{4,}.*$/,'');
  if(!title||NOT_A_JOB.test(title))return null;
- const closes=after(text,/closing date|closing at|deadline(?: for submission)?|applications? (?:close|should reach|must be received|must reach)|not later than|close of business|on or before|apply by|submit[^.]{0,80}?\bbefore\b/gi);
+ // An advert the employer has marked closed is never published, whatever dates it shows.
+ if(CLOSED.test(text))return null;
+ // Named deadlines win over looser wording, so a site-wide banner such as UIRI's
+ // "Apply by 11 January 2027" for another call is not read as this job's deadline.
+ const closes=after(text,/closing date|closing at|application deadline|deadline(?: for submission)?|applications? (?:close|should reach|must be received|must reach)/gi)
+  ||after(text,/not later than|close of business|on or before|apply by|submit[^.]{0,80}?\bbefore\b/gi);
  const posted=after(text,/posted date|date of advert|date posted/gi)
   ||String(raw).match(/article:published_time["'][^>]*content=["'](20\d\d-\d\d-\d\d)/i)?.[1]
   ||String(raw).match(/"datePosted"\s*:\s*"(20\d\d-\d\d-\d\d)/)?.[1]

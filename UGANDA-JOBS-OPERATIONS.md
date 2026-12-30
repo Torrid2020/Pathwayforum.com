@@ -95,3 +95,12 @@ At James's request ("I need collectors to be running to collect job roles"), the
 - Watched careers pages (and news feed where the site has one): Posta Uganda, UBC, RHU, NARO, UVRI, UHRC, ActionAid Uganda, Orient Bank, UGAFODE.
 
 Left browse-only, with reasons: Workday sites refuse GitHub's runners (Absa, IRC, and the existing UNHCR, World Vision, Diageo, PATH, FHI 360); DRC refuses automated readers; sign-in needed (UNOC portal, FAO); SmartRecruiters' public API is barred by its robots.txt for new sources (PSI, EGPAF); script-only searches or vendor portals without a readable list (Standard Chartered, WHO, Pathfinder, Medical Teams, Malaria Consortium, CCBA, Liquid, FCDO/UK High Commission, NWSC, Umeme, Bank of Uganda); the Public Service Commission portal returned 502 on Dec 29; the rest show no open adverts or only undated PDFs or email instructions.
+
+## December 30, 2026: closed UIRI adverts were shown as open
+
+UIRI's site shows a banner on every page, "Apply by 11 January 2027", for its Kabale incubation call. The advert-page reader took the first "apply by" date on the page, so all 10 UIRI adverts (closed Nov 27, 2026 or earlier, some archived since April 2025) were listed as closing Jan 11, 2027. Two changes for every advert-page source:
+
+- An advert whose page says the deadline has passed, or that the vacancy, position or advert is closed, is never published.
+- Named deadlines ("closing date", "application deadline", "deadline", "applications close") are read before looser wording ("apply by", "not later than", "on or before", "submit ... before").
+
+The other December 29 advert-page sources (Uganda Tourism Board, Platinum Credit) and Finance Trust Bank were checked against their own pages on Dec 30 and show the right closing dates.

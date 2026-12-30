@@ -139,3 +139,24 @@ test('a watched page with no news feed is still read',async()=>{
   const records=await fetchWatched({url:'https://example.org/careers/'},{request:async()=>({text:async()=>'<main><p>There are no vacancies at the moment.</p></main>'}),feed:()=>Promise.reject(Error('No news feed')),now,pause:0});
   assert.equal(records.length,0);assert.match(records.note,/no open positions|Careers page/);
 });
+// UIRI shows a site-wide banner for another call ("Apply by 11 January 2027") above every advert.
+const UIRI_BANNER='<div class="announcement">Call for applications <a href="/kabale">Kabale Technology Business Incubation Programme</a> Apply by 11 January 2027 Read the call →</div>';
+const uiriAdvert=(title,closes,closed)=>'<html><head><title>'+title+' | UIRI</title></head><body>'+UIRI_BANNER+'<p>Wednesday, December 30, 2026, 14:51:46</p><h1>'+title+'</h1>'
+ +'<p>Submit a cover letter, CV and academic documents before 17:00 hrs EAT on '+closes+'.</p>'+(closed?'<span>Closed</span>':'')
+ +'<h3>Application deadline</h3><p>'+closes+' at 17:00 hrs EAT</p>'+(closed?'<p>This deadline has passed.</p>':'')+'</body></html>';
+test('UIRI adverts marked closed are not published, despite the banner date',()=>{
+  const link={url:'https://uiri.go.ug/opportunities/careers/planning-officer',label:'Planning Officer'};
+  assert.equal(parseAdvert(uiriAdvert('Planning Officer','27 November 2026',true),link,{now}),null);
+  assert.equal(parseAdvert(uiriAdvert('Bakery Technology Supervisor','April 10, 2025',true),{url:'https://uiri.go.ug/opportunities/careers/bakery-technology-supervisor',label:''},{now}),null);
+});
+test('a site-wide "apply by" banner does not replace the advert\'s own deadline',()=>{
+  const job=parseAdvert(uiriAdvert('Planning Officer','20 January 2027',false),{url:'https://uiri.go.ug/opportunities/careers/planning-officer',label:'Planning Officer'},{now});
+  assert.equal(job.deadline,'2027-01-20T20:59:59.000Z');
+});
+test('a UIRI careers page with only closed adverts publishes nothing',async()=>{
+  const listing='<html><body>'+UIRI_BANNER+'<a href="/opportunities/careers/planning-officer">Planning Officer</a><a href="/opportunities/careers/legal-officer">Legal Officer</a></body></html>';
+  const pages={'https://uiri.go.ug/opportunities/careers/planning-officer':uiriAdvert('Planning Officer','27 November 2026',true),'https://uiri.go.ug/opportunities/careers/legal-officer':uiriAdvert('Legal Officer','27 November 2026',true)};
+  const request=async url=>({status:200,text:async()=>url.includes('/careers/')&&pages[url]?pages[url]:listing});
+  const records=await fetchAdvertPages({url:'https://uiri.go.ug/opportunities/careers',adapter:'^/opportunities/careers/[^/]+/?$'},{request,now,pause:0});
+  assert.equal(records.length,0);assert.equal(records.recordsRead,2);
+});

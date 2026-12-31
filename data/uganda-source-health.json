@@ -25,8 +25,7 @@
   "lastSupplied": "2026-12-04"
  },
  "world-vision": {
-  "lastSupplied": "2026-12-23",
-  "failingSince": "2026-12-31T17:31:10.522Z"
+  "lastSupplied": "2026-12-31"
  },
  "givedirectly": {
   "lastSupplied": "2026-12-31"
@@ -50,8 +49,7 @@
   "lastSupplied": "2026-12-11"
  },
  "unhcr": {
-  "lastSupplied": "2026-12-20",
-  "failingSince": "2026-12-27T06:27:55.078Z"
+  "lastSupplied": "2026-12-20"
  },
  "diageo": {
   "lastSupplied": "2026-10-30",
@@ -121,8 +119,7 @@
   "lastSupplied": "2026-12-21"
  },
  "ucu": {
-  "lastSupplied": "2026-12-31",
-  "failingSince": "2026-12-31T17:31:10.522Z"
+  "lastSupplied": "2026-12-31"
  },
  "jcrc": {
   "lastSupplied": "2026-12-18"
@@ -134,7 +131,8 @@
   "lastSupplied": "2026-12-31"
  },
  "opportunity-bank": {
-  "lastSupplied": "2026-12-31"
+  "lastSupplied": "2026-12-31",
+  "failingSince": "2026-12-31T23:54:30.380Z"
  },
  "crs": {
   "lastSupplied": "2026-12-30"
@@ -173,7 +171,8 @@
   "lastSupplied": "2026-12-31"
  },
  "naro": {
-  "lastSupplied": "2026-12-31"
+  "lastSupplied": "2026-12-31",
+  "failingSince": "2026-12-31T23:54:30.380Z"
  },
  "uiri": {
   "lastSupplied": "2026-12-30"

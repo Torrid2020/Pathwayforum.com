@@ -25,7 +25,8 @@
   "lastSupplied": "2026-12-04"
  },
  "world-vision": {
-  "lastSupplied": "2026-12-23"
+  "lastSupplied": "2026-12-23",
+  "failingSince": "2026-12-31T17:31:10.522Z"
  },
  "givedirectly": {
   "lastSupplied": "2026-12-31"
@@ -98,7 +99,8 @@
   "lastSupplied": "2026-12-11"
  },
  "fhi360": {
-  "lastSupplied": "2026-12-22"
+  "lastSupplied": "2026-12-22",
+  "failingSince": "2026-12-31T17:31:10.522Z"
  },
  "uetcl": {
   "lastSupplied": "2026-12-22"
@@ -119,7 +121,8 @@
   "lastSupplied": "2026-12-21"
  },
  "ucu": {
-  "lastSupplied": "2026-12-31"
+  "lastSupplied": "2026-12-31",
+  "failingSince": "2026-12-31T17:31:10.522Z"
  },
  "jcrc": {
   "lastSupplied": "2026-12-18"

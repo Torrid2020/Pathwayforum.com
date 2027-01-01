@@ -53,7 +53,8 @@
   "failingSince": "2027-01-01T07:35:20.365Z"
  },
  "diageo": {
-  "lastSupplied": "2026-10-30"
+  "lastSupplied": "2026-10-30",
+  "failingSince": "2027-01-01T17:43:04.008Z"
  },
  "path": {
   "lastSupplied": "2027-01-01"
